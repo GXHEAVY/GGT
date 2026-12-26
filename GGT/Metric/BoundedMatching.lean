@@ -6,8 +6,7 @@ Authors: GXHI PTY LTD
 module
 
 public import GGT.Metric.QuasiIsometryDoubling
-public import Mathlib.Topology.MetricSpace.Antilipschitz
-public import Mathlib.Topology.MetricSpace.Lipschitz
+public import GGT.Metric.FiniteDistance
 import Mathlib.Combinatorics.Hall.Basic
 import Mathlib.SetTheory.Cardinal.SchroederBernstein
 import Mathlib.Tactic.Linarith
@@ -72,21 +71,6 @@ theorem QuasiIsometry.exists_equiv_near (hf : QuasiIsometry f)
   obtain ⟨v, hv, hdv⟩ := Function.Embedding.schroeder_bernstein_of_rel hp hq
     (fun x y ↦ dist (f x) y ≤ D) (fun x ↦ (hpr x).trans (le_max_left _ _)) hrev
   exact ⟨D, (Nat.cast_nonneg r).trans (le_max_left _ _), Equiv.ofBijective v hv, hdv⟩
-
-/-- Moving every image point a bounded distance preserves quasi-isometric embeddings. -/
-theorem QuasiIsometricEmbedding.of_dist_le (hf : QuasiIsometricEmbedding f)
-    {g : X → Y} {r : ℝ} (hr : 0 ≤ r) (h : ∀ x, dist (f x) (g x) ≤ r) :
-    QuasiIsometricEmbedding g := by
-  obtain ⟨A, B, ha, hb, hd⟩ := hf
-  have ha' := zero_le_one.trans ha
-  refine ⟨A, B + (r + r) + A * (r + r), ha, by positivity, fun x y ↦ ?_⟩
-  have hxy := add_le_add (h x) (h y)
-  constructor
-  · refine (dist_triangle4_left (f x) (f y) _ _).trans ?_
-    linarith only [hxy, (hd x y).1, mul_nonneg ha' (add_nonneg hr hr)]
-  · have hfg := (dist_triangle4_right (f x) (f y) (g x) (g y)).trans
-      (add_le_add_left hxy _)
-    linarith only [(hd x y).2, mul_le_mul_of_nonneg_left hfg ha', hr]
 
 private lemma absorb_additive {A B a d : ℝ} (hb : 0 ≤ B) (ha : 0 < a) (hd : a ≤ d) :
     A * d + B ≤ (A + B / a) * d := by

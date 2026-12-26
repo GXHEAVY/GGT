@@ -19,7 +19,7 @@ public import GGT.Growth.AbelianSubgroup
 **Sources.** Löh,
 [§6.3](https://loeh.app.uni-regensburg.de/teaching/ggt_ss22/lecture_notes.pdf#page=174)
 and Behrstock,
-[Theorem 4.9](https://people.math.osu.edu/davis.12/courses/8800/Behrstock.pdf#page=9).
+[Theorem 4.9](https://people.math.osu.edu/davis.12/courses/8800/Behrstock.pdf#page=8).
 Combine the lattice examples with finite-index invariance and the two-ended criterion.
 -/
 

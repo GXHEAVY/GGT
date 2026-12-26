@@ -1,7 +1,10 @@
 # What does branching tell us about distance?
 
 **Sources.** Tim Riley's [*What is amenability?*, pages 5–7](https://pi.math.cornell.edu/~riley/Talks/What_is_amenability.pdf#page=5)
-motivates measuring boundaries of arbitrary finite sets. Druţu and Kapovich,
+motivates measuring boundaries of arbitrary finite sets.
+[Ceccherini-Silberstein, Grigorchuk and de la Harpe, Example 47](https://people.tamu.edu/~grigorch/publications/zCGH.pdf#page=24)
+give the tree isoperimetric bound for minimum degree at least three.
+We prove the lower bound by rooting the tree. Druţu and Kapovich,
 [*Geometric Group Theory*, §6.1](https://www.math.ucdavis.edu/~kapovich/EPR/ggt.pdf#page=197)
 define median points. Clara Löh's
 [Proposition 6.2.17 and Example 6.3.3](https://loeh.app.uni-regensburg.de/teaching/ggt_ss22/lecture_notes.pdf#page=173)
@@ -37,6 +40,34 @@ No connectedness assumption on $S$ was used. For a free basis of size $d$,
 the degree is $2d$ by the first sphere count. In rank two, the outside
 boundary is at least twice the size of the set. This is a geometric estimate.
 Our [non-amenability proof](FreeGroups.md) uses first letters independently.
+
+## Can two copies of the tree fit within one step?
+
+[Ceccherini-Silberstein, Grigorchuk and de la Harpe, Definition 30 and Theorem 32](https://people.tamu.edu/~grigorch/publications/zCGH.pdf#page=19)
+relate doubling finite sets to matchings. In a locally finite tree of
+minimum degree at least three, take $k=1$ in the boundary estimate.
+The closed one-step neighbourhood contains the disjoint sets $S$ and
+$\partial S$, so it has at least $2|S|$ vertices.
+
+The [matching argument](Doubling.md#two-copies-of-the-vertex-set) now gives
+a bijection from two copies of the vertex set onto one. Each copy of each
+vertex can stay put or move to a neighbour. This is an existence proof.
+The degree assumption matters. Three consecutive vertices on the integer
+line have only five destinations within one step for their six copies.
+
+```lean
+import GGT.Metric.Doubling
+open SimpleGraph
+
+example {V : Type*} {D : SimpleGraph V} [D.LocallyFinite] (h : D.IsTree)
+    (degree : ∀ x, 3 ≤ (D.neighborSet x).ncard) :
+    ∃ f : Bool × V ≃ V, ∀ p, D.dist p.2 (f p) ≤ 1 := by
+  refine (h.connected.doublesAt_iff 1).mp
+    (h.connected.doublesAt_of_expansion (by decide : 0 < 1) ?_)
+  intro s
+  simpa using h.mul_ncard_le_externalBoundary (k := 1) (fun _ ↦ Set.toFinite _)
+    degree s.finite_toSet
+```
 
 ## Where three paths meet
 

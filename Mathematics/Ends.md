@@ -194,7 +194,7 @@ group from the line by ends alone.
 ## How many ends can there be?
 
 [Woess, §21.A, after Proposition 21.5](https://math.bme.hu/~gabor/oktatas/SztoM/Woess.RWonInfinGrGp.pdf#page=246)
-explains the role of isolated ends. [Behrstock, Theorem 4.8](https://people.math.osu.edu/davis.12/courses/8800/Behrstock.pdf#page=9)
+explains the role of isolated ends. [Behrstock, Theorem 4.8](https://people.math.osu.edu/davis.12/courses/8800/Behrstock.pdf#page=8)
 gives the finite-cut argument for groups. We prove the following version of
 the **Freudenthal–Hopf theorem**.
 

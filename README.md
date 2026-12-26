@@ -7,6 +7,24 @@ fields. The mathematical expositions explain the arguments and link to the forma
 You can read them without installing Lean. To check the proofs or use them in your own
 work, see [Build and test](#build-and-test).
 
+## Where to start
+
+- **Which steps count?** Compare [two reduced Coxeter words](Mathematics/CoxeterLength.md)
+  for one element with [root translations](Mathematics/RootGraphs.md) and
+  [neighbours in a honeycomb](Mathematics/PeriodicNets.md).
+- **What survives repetition?** Start with [stable length](Mathematics/StableLength.md),
+  compare the extension tests for [Coxeter words](Mathematics/CoxeterWindows.md)
+  and [integer lamps](Mathematics/LampWindows.md), then see
+  [where finite tests fail](Mathematics/NoWindowBound.md).
+- **How does branching affect distance?** Follow the [tree boundary estimate](Mathematics/Trees.md)
+  to [matching two copies of a graph](Mathematics/Doubling.md).
+
+The articles explain the hypotheses and point to Lean declarations.
+The declaration gives the precise statement checked by Lean. An example
+computed at finitely many radii supports only those radii. When an application
+uses an existence theorem from the literature, check which implication is
+formalised and which input comes from the cited source.
+
 ## What is formalised
 
 ### Group actions and Schreier balls
@@ -35,6 +53,65 @@ Use [`GGT.Growth.WordLength`](GGT/Growth/WordLength.lean) for length bounds unde
 homomorphisms and [`GGT.Growth.ChangeGenerators`](GGT/Growth/ChangeGenerators.lean)
 for the comparison of balls and the growth results.
 
+[Löh, Definition 4.2.7](https://loeh.app.uni-regensburg.de/teaching/ggt_ss22/lecture_notes.pdf#page=102)
+gives comparisons [independent of generators](Mathematics/ChangeGenerators.md#comparing-spaces).
+Use [Group.QuasiIsometric](GGT/Metric/WordComparison.lean) for groups and
+[Group.GeometricProperty](GGT/Metric/GroupInvariant.lean) for properties preserved
+under quasi-isometry, as in [§4.6](https://loeh.app.uni-regensburg.de/teaching/ggt_ss22/lecture_notes.pdf#page=128).
+
+### Stable translation length and periodic words
+
+[Michigan Math 636, §22, Exercise 36](https://public.websites.umich.edu/~alexmw/Math636Notes.pdf#page=71)
+asks about escape rates. [Stable translation length](Mathematics/StableLength.md)
+covers isometric actions on symmetric pseudometric spaces, changes of
+generators, tree automorphisms and a zero-speed infinite-order element.
+Positive speed is equivalent to a quasi-isometrically embedded integer orbit.
+
+[Antolín and Ciobanu, Notation 4.7](https://pure.hw.ac.uk/ws/portalfiles/portal/24091400/AHRivin_26.pdf#page=9)
+use cyclic shifts to study powers. The [finite window check](GGT/Presentation/PeriodicWindow.lean)
+uses one starting point per letter. It detects local geodesicity of all powers
+at the chosen scale. [At every scale](GGT/Presentation/StablePowers.lean)
+this characterises equality between speed and the written period length.
+
+### Periodic geodesics and self-avoiding walks
+
+[Aubrun and Bitar, Proposition 37 and Theorem 72](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v31i4p24/pdf#page=23)
+ask how periodic paths reflect infinite order. The
+[examples and corrected implications](Mathematics/AperiodicGeodesics.md)
+distinguish avoiding repeated vertices from minimising distance.
+An infinite-order element gives a [periodic self-avoiding walk](GGT/Presentation/PeriodicWalk.lean).
+Groups with finitely many conjugacy classes admit no nonempty periodic
+geodesic. [Osin, Corollary 1.2](https://annals.math.princeton.edu/wp-content/uploads/annals-v172-n1-p01-p.pdf#page=3)
+supplies the external existence theorem for a torsion-free example.
+[De Cornulier and Tessera, p. 463](https://msp.org/gt/2008/12-1/gt-v12-n1-p11-p.pdf#page=3)
+already observe that powers in this example have at most logarithmic length.
+
+### Coxeter length
+
+[Mathlib's simple reflections](https://github.com/leanprover-community/mathlib4/blob/v4.37.1/Mathlib/GroupTheory/Coxeter/Basic.lean)
+are involutions. [Coxeter length and signed word length](Mathematics/CoxeterLength.md)
+therefore agree. In type A₂ the distinct reduced expressions sts and tst
+land at [the same point on the third sphere](GGTTest/Coxeter/WordLength.lean).
+
+[Dyer, equations (4.1.1)–(4.1.2)](https://arxiv.org/pdf/1108.5557#page=15)
+gives the inversion cocycle. [Wall crossings](Mathematics/Walls.md)
+recover distance, give integral stable length, and describe lengths of
+powers by an eventual linear term with periodic error, even at infinite
+rank. In finite rank a [diagram bound](GGT/Coxeter/WallCutoff.lean)
+gives a finite straightness test. With decidable equality and a suitable
+wall colouring, [two powers suffice to compute speed](GGT/Coxeter/StableEvaluator.lean).
+
+[Antolín and Minasyan, Proposition 3.13](https://arxiv.org/pdf/1111.2448#page=11)
+describes parabolic normalisers. In right-angled systems we use the
+[single-generator case](GGT/Coxeter/Star.lean) to show that for each
+cyclic geodesic the [one-letter count](Mathematics/CoxeterWindows.md)
+equals stable length. For all Coxeter systems it is an upper bound.
+Compare the power formula for irreducible cyclically reduced graph product
+elements of syllable length greater than one in
+[Berlai and Ferov, Lemma 11.1](https://arxiv.org/pdf/1806.09926#page=34).
+The [right-angled algorithm](GGT/Coxeter/StableReduce.lean) uses the
+matrix and works on arbitrary input words.
+
 ### Linear growth and ends
 
 [Tointon and Yadin, Theorem 1.2](https://arxiv.org/pdf/1608.03727#page=1)
@@ -59,6 +136,12 @@ radius and every finite generating family. Given only a finite-index abelian sub
 such a lattice and degree. [`GGT.Amenability.VirtuallyAbelian`](GGT/Amenability/VirtuallyAbelian.lean)
 deduces amenability in both cases.
 
+[Löh, Corollary 4.4.7](https://loeh.app.uni-regensburg.de/teaching/ggt_ss22/lecture_notes.pdf#page=117)
+extends the comparison to [weakly commensurable groups](Mathematics/Commensurability.md).
+A surjective homomorphism with finite kernel is a quasi-isometry for all
+finite word metrics. The [free-product example](GGTTest/Exercises/FreeProducts.lean)
+shows how amenability can distinguish products of quasi-isometric factors.
+
 ### The wallpaper group p4
 
 [Huang, §2.6, Case 2.6.1](https://digicoll.lib.berkeley.edu/record/313094/files/2025Spring_Huang_Siqi.pdf#page=34)
@@ -75,13 +158,89 @@ For groups with finite-index lattices of ranks `d` and `e`, a quasi-isometric
 embedding from the first to the second exists exactly when `d ≤ e`. A quasi-isometry
 exists exactly when `d = e`. This includes arbitrary finite generating families.
 
+[Löh, Remark 4.1.12 and Definition 4.1.13](https://loeh.app.uni-regensburg.de/teaching/ggt_ss22/lecture_notes.pdf#page=99)
+describe [maps modulo finite distance](Mathematics/QuasiIsometry.md#when-do-maps-have-the-same-effect).
+In [QMet](GGT/Metric/QMet.lean) the invertible arrows are exactly the classes of
+quasi-isometries. Automorphisms give the quasi-isometry group.
+
 Use [`GGT.Metric.QuasiIsometry`](GGT/Metric/QuasiIsometry.lean) for metric spaces,
 [`GGT.Growth.QuasiIsometry`](GGT/Growth/QuasiIsometry.lean) for word growth and
 [`GGT.Growth.LatticeMetric`](GGT/Growth/LatticeMetric.lean) for the classification.
 The [lattice examples](GGT/Examples/LatticeComparison.lean) distinguish ℤ² from
 ℤ³ and compare them with p4.
 
+[Löh and Uschold, sheet 6, exercise 3](https://loeh.app.uni-regensburg.de/teaching/ggt_ss22/lecture_notes.pdf#page=219)
+ask if ℤ and the integer cubes are quasi-isometric in the real metric.
+[They are not](GGTTest/Exercises/IntegerCubes.lean). On a space quasi-isometric
+to ℤ, [some fixed step size](GGT/Metric/IntegerLine.lean) crosses every partition
+into two nonempty sets. The [gaps between successive cubes](Mathematics/QuasiIsometry.md#why-the-gaps-between-cubes-matter)
+are unbounded.
+
+### General growth types
+
+[Löh, Definitions 5.2.1 and 5.2.5](https://loeh.app.uni-regensburg.de/teaching/ggt_ss22/lecture_notes.pdf#page=137)
+lead to the [ordered set of growth types](Mathematics/GrowthTypes.md).
+[Group.growthType](GGT/Growth/Type.lean) is invariant under quasi-isometry.
+[Integer lattices](GGTTest/Exercises/LatticeGrowth.lean) give every natural
+monomial degree, including zero. The [first Grigorchuk group](GGTTest/Growth/Type.lean)
+has intermediate growth in the sense of exclusion of both other classes.
+
+### Isometric actions on metric spaces
+
+[Löh, Proposition 4.4.1 and Corollary 4.4.2](https://loeh.app.uni-regensburg.de/teaching/ggt_ss22/lecture_notes.pdf#page=111)
+give [two forms of Švarc–Milnor](Mathematics/MetricSvarcMilnor.md).
+The [metric proof](GGT/GroupAction/MetricSvarcMilnor.lean) constructs the
+generators from overlaps of enlarged sets. The [topological proof](GGT/GroupAction/ProperSvarcMilnor.lean)
+applies to proper cocompact isometric actions on nonempty proper geodesic spaces.
+Every orbit map is a quasi-isometry for every finite generating family.
+
+### Riemannian universal covers
+
+[Löh, Corollary 4.4.10](https://loeh.app.uni-regensburg.de/teaching/ggt_ss22/lecture_notes.pdf#page=119)
+gives the [fundamental group comparison](Mathematics/UniversalCovers.md).
+For a given [locally isometric universal cover](GGT/Manifold/UniversalCover.lean)
+of a compact base with Riemannian metric upstairs, the fundamental group
+is finitely generated and every deck orbit map is a quasi-isometry.
+
+[Löh, Corollary 4.4.13](https://loeh.app.uni-regensburg.de/teaching/ggt_ss22/lecture_notes.pdf#page=120)
+gives the [flat and hyperbolic obstructions](Mathematics/ManifoldModels.md).
+The [comparison theorems](GGT/Manifold/Models.lean) use the Euclidean,
+integer lattice and upper half-space models.
+
+[Löh, Proposition 5.2.14](https://loeh.app.uni-regensburg.de/teaching/ggt_ss22/lecture_notes.pdf#page=143)
+compares [volume growth with word growth](Mathematics/VolumeGrowth.md).
+[The equality of growth types](GGT/Manifold/VolumeGrowth.lean) uses closed
+balls and normalised Hausdorff measure, at any centre.
+
+[Löh, Corollary 5.2.15](https://loeh.app.uni-regensburg.de/teaching/ggt_ss22/lecture_notes.pdf#page=144)
+bounds [growth under maps of nonzero degree](Mathematics/Degree.md).
+The [two comparisons](GGT/Degree/Growth.lean) take cohomological orientations
+with compatible local representatives and use
+[finite index of the induced image](GGT/Degree/FiniteIndex.lean).
+The comparison with singular homology remains outside the proof.
+
+[Löh, Corollary 5.2.16](https://loeh.app.uni-regensburg.de/teaching/ggt_ss22/lecture_notes.pdf#page=145)
+uses [exponential volume growth](GGT/Manifold/HyperbolicGrowth.lean) to
+exclude nonzero degree maps from sources with polynomial or intermediate
+volume growth upstairs. With the point and line included, the
+[exact threshold](GGT/Degree/Threshold.lean) is dimension two.
+See [the argument and low-dimensional exceptions](Mathematics/HyperbolicDegree.md).
+
+### Commuting actions and uniform lattices
+
+[Löh, Theorem 4.5.6 and Corollary 4.5.9](https://loeh.app.uni-regensburg.de/teaching/ggt_ss22/lecture_notes.pdf#page=124)
+give a [criterion for quasi-isometry](Mathematics/Couplings.md) in terms of
+commuting actions. [Group.dynamic_criterion](GGT/GroupAction/DynamicCriterion.lean)
+covers both set-theoretic and topological couplings. [Uniform lattices](GGT/GroupAction/UniformLattice.lean)
+in one locally compact group are quasi-isometric if both are finitely generated.
+
 ### Graph distances and periodic graphs
+
+[Löh, Definition 4.3.6 and Propositions 4.3.8–9](https://loeh.app.uni-regensburg.de/teaching/ggt_ss22/lecture_notes.pdf#page=108)
+give the [geometric realisation of a graph](Mathematics/GraphRealisation.md).
+[Unit edges](GGT/Metric/GraphIntervals.lean) preserve vertex distances and
+give a [geodesic metric](GGT/Metric/GraphGeodesic.lean). Every quasi-geodesic
+space admits a [geodesic model](GGT/Metric/GeodesicModel.lean) this way.
 
 [Löh, Proposition 4.4.1](https://loeh.app.uni-regensburg.de/teaching/ggt_ss22/lecture_notes.pdf#page=111)
 motivates the [graph case of Švarc–Milnor](Mathematics/PeriodicGraphs.md).
@@ -94,6 +253,21 @@ Use [`GGT.GroupAction.SchreierMetric`](GGT/GroupAction/SchreierMetric.lean) for
 Cayley and Schreier distances, [`GGT.GroupAction.SvarcMilnor`](GGT/GroupAction/SvarcMilnor.lean)
 for the orbit map and [`GGT.Growth.Graph`](GGT/Growth/Graph.lean) for vertex counts.
 The [periodic line](GGT/Examples/PeriodicLine.lean) has two vertex orbits.
+
+### Coordination sequences
+
+[Baake and Grimm, Figure 1 and Table 1](https://arxiv.org/pdf/cond-mat/9706122#page=4)
+compare two [root graphs](Mathematics/RootGraphs.md) on the same lattice.
+The A₂ graph has exactly 6n sites at each positive distance n. The G₂
+coordinate check uses Mathlib's twelve roots. [Tests](GGTTest/Crystallography/RootGraphs.lean)
+enumerate both graphs through radius five.
+
+[Inoue and Nakamura, Definition 2.2](https://alco.centre-mersenne.org/item/10.5802/alco.367.pdf)
+motivate the [periodic net model](Mathematics/PeriodicNets.md). The
+[distance layers](GGT/Graph/BreadthFirst.lean) enumerate each reachable
+vertex at its least distance, including sites in other translation orbits.
+[Graf and Porta, equation (7)](https://arxiv.org/pdf/1207.5989#page=6)
+supply the two-site honeycomb example.
 
 ### Free groups
 
@@ -113,6 +287,14 @@ No nonabelian free group embeds as a subgroup of an amenable group.
 The proof uses [transport of invariant probabilities](GGT/Amenability/InvariantProbability.lean).
 See the [examples](GGTTest/FreeGroup/Nonamenable.lean) for free actions and slow growth.
 
+### Free subgroups from actions
+
+[Löh, Example 3.4.1](https://loeh.app.uni-regensburg.de/teaching/ggt_ss22/lecture_notes.pdf#page=84)
+uses two shears to find a free subgroup. [Ping-pong](Mathematics/PingPong.md)
+explains the disjoint-domain criterion for powers, the integral vector argument
+and the resulting nonamenability of SL₂(ℤ). Import
+[`GGT.FreeGroup.PingPong`](GGT/FreeGroup/PingPong.lean) for the general criterion.
+
 ### Tree geometry and expansion
 
 [Löh, Proposition 6.2.17](https://loeh.app.uni-regensburg.de/teaching/ggt_ss22/lecture_notes.pdf#page=173)
@@ -126,7 +308,8 @@ steps on ℤᵈ with `d ≥ 2`, [no fixed error suffices](GGT/Examples/LatticeHy
 motivates the [boundary estimate](GGT/Tree/Expansion.lean). In a locally finite tree
 of minimum degree at least `k + 2`, every finite vertex set has at least `k` times
 as many distinct outside neighbours. The [rank-two free tree](GGT/FreeGroup/Expansion.lean)
-gives `k = 2`.
+gives `k = 2`. Already at `k = 1`, the [matching example](Mathematics/Trees.md#can-two-copies-of-the-tree-fit-within-one-step)
+gives a bijection from two copies of the vertices onto one with displacement at most one.
 
 ### Hyperbolicity and changes of generators
 
@@ -179,7 +362,7 @@ motivate [counting disjoint cuts](Mathematics/EndExpansion.md). Under the same
 graph hypotheses, three distinct ends imply [positive vertex expansion](GGT/Ends/Expansion.lean).
 This applies to every finite generating family of a group with infinitely many ends.
 
-[Behrstock, Theorem 4.9](https://people.math.osu.edu/davis.12/courses/8800/Behrstock.pdf#page=9)
+[Behrstock, Theorem 4.9](https://people.math.osu.edu/davis.12/courses/8800/Behrstock.pdf#page=8)
 characterises [two-ended groups](Mathematics/TwoEnds.md) as infinite virtually
 cyclic groups. The [index of a cyclic subgroup](GGT/Ends/Nested.lean) can be
 read off from the gap between two nested translates of an end component.
@@ -322,6 +505,13 @@ gives the [two-end obstruction](Mathematics/DoubleRays.md#an-obstruction-from-en
 We prove a general surjection on ends for proper, coarsely onto maps
 with bounded steps between connected locally finite graphs.
 
+[Valette, Theorem 2.3](https://users.fuw.edu.pl/~psoltan/pdf/Affine%20isometric%20actions%20on%20Hilbert%20spaces%20and%20amenability.pdf#page=6)
+motivates our [finite Reiter criterion](Mathematics/Reiter.md) for group actions.
+An invariant probability exists exactly when finitely supported real unit vectors
+can have arbitrarily small ℓ² displacement under any prescribed finite set of moves.
+[Reiter.lean](GGT/Amenability/Reiter.lean) proves the converse by comparing two
+copies of the support.
+
 ### Amenable extensions
 
 [Juschenko, Nekrashevych and de la Salle, Proposition 2.3](https://web.ma.utexas.edu/users/juschenko/files/Juschenko-Nekrashevych-Salle.pdf#page=3)
@@ -360,6 +550,16 @@ motivates the [amalgam criterion](Mathematics/AmalgamAmenability.md). For proper
 embeddings the edge group must be amenable and have index two in both factors.
 These conditions suffice. A [free product of two nontrivial groups](GGT/BassSerre/ProductAmenability.lean)
 is amenable exactly when both groups have order two.
+
+### Local geodesics and powers
+
+[Touikan, Theorem 3.8.4](https://ntouikan.ext.unb.ca/MATH6022/IntroCGGT/html_output/section-20.html)
+motivates the [integer-time estimate](Mathematics/LocalGeodesics.md).
+With product error δ and an integer r > 4δ, shortest subwalks up to length 2r
+force distance at least half the elapsed time on every segment. This gives
+[linear bounds on powers](GGT/Presentation/LocalPowers.lean) under a local
+condition on repetitions. [Square loops](GGT/Examples/SquareLoops.lean)
+explain the role of hyperbolicity.
 
 ### Finite subgroups in hyperbolic groups
 
@@ -420,6 +620,40 @@ gives [finitely many dead ends](Mathematics/Escape.md#finitely-many-dead-ends-in
 for any finite generators of an abelian group. With integer steps 2 and 3
 they occur exactly at ±1, both with escape distance two.
 
+### Integer lamps and the limits of finite window tests
+
+[Mercier, Proposition 2.5 and Corollary 3.2](https://arxiv.org/pdf/1610.07868#page=6)
+separates travel and lamp costs. With integer lamps, move one step or adjust
+the current lamp by one. For a stationary cursor, [one successful extension](Mathematics/LampWindows.md)
+certifies conjugacy minimality. On the line, [the stable length](Mathematics/LampDrift.md)
+of every cyclic geodesic equals the number of successful extensions by one
+letter. The [verified calculator](GGT/Examples/LampCalculator.lean) computes
+speed and tests cyclic geodesicity and shortest powers on arbitrary words.
+
+[Brieussel and Gournay, Proposition 6.1](https://arxiv.org/pdf/1606.02506#page=26)
+motivate the travel bounds. [Two lamps](Mathematics/TwoLamps.md) give exact
+examples with arbitrarily small speed relative to period length. With
+[Button's shift and swap generators](https://arxiv.org/pdf/2603.06139#page=11)
+in the cursor, [the first failure](Mathematics/DelayedShortcuts.md) occurs at
+$L(L+4)/3+1$ letters for a family of periods of length $L=3n+2$.
+
+[Brieussel and Zheng, §2.1](https://archive.ymsc.tsinghua.edu.cn/pacm_download/21/12007-annals.2021.193.1.1_Radom_walks.pdf#page=11)
+provide diagonal products with separated switches. In the three-generator
+cursor we compute [exact lengths of all powers of a pulse](GGT/Examples/PulseSpeed.lean).
+Adding integer lamps gives a [four-generator example](Mathematics/NoWindowBound.md) that
+has an executable word test but admits no computable window bound for detecting
+whether every repetition is shortest.
+
+[Elder and Rechnitzer, §2](https://arxiv.org/pdf/0907.3258#page=2)
+distinguish different geodesic decisions. In the four-generator example the
+[word test is computable](GGT/Examples/UndecidablePowers.lean), and one can
+decide whether a word is shortest. Even on shortest inputs, no algorithm
+decides whether all repetitions stay shortest. It is also undecidable
+whether speed exceeds one. The same example rules out a
+[computable coarse estimate](Mathematics/NoWindowBound.md#can-we-at-least-estimate-speed).
+By contrast, a [finite automaton recognising all geodesics](GGT/Presentation/RegularPowers.lean)
+gives a uniform bound on the number of repetitions to check.
+
 ### First Grigorchuk group
 
 [Vorobets, §7](https://arxiv.org/pdf/1112.4574#page=25) describes the action on the
@@ -432,8 +666,10 @@ In `f * g`, the automorphism `g` acts first.
 establishes relations including `(ad)⁴ = (ac)⁸ = (ab)¹⁶ = 1`. The first-level stabiliser
 has index two. Its restriction homomorphism `psi` into `G × G` is surjective on each factor.
 
-[Lysenok, Myasnikov and Ushakov, §2.2](https://doi.org/10.4171/GGD/108) describe the
-recursive splitting method. [WordProblem.lean](GGT/Grigorchuk/WordProblem.lean)
+[Lysenok, Myasnikov and Ushakov, §2.2, Algorithm 2.4](https://arxiv.org/pdf/0808.2502#page=6)
+describe recursive splitting. Our [word problem algorithm](Mathematics/WordProblem.md)
+accepts an empty reduced word and rejects a single letter before recursing.
+[WordProblem.lean](GGT/Grigorchuk/WordProblem.lean)
 proves the following results.
 
 - `mem_G_iff` characterises elements of `G` as evaluations of words in the four generators.
@@ -456,7 +692,8 @@ lead to [subexponential growth and amenability](Mathematics/Grigorchuk.md#subexp
 `Grigorchuk.amenable` supplies an invariant probability on all subsets.
 
 [Mann, Chapter 10](https://doi.org/10.1017/CBO9781139095129.011)
-motivates the [lower bound and intermediate growth](Mathematics/Grigorchuk.md#the-lower-bound-and-intermediate-growth).
+treats intermediate growth of this group. Our [lower bound](Mathematics/Grigorchuk.md#the-lower-bound-and-intermediate-growth)
+comes from lifting pairs of words with bounded corrections.
 `Grigorchuk.intermediate` proves that every ordinary word growth function
 for a finite generating family eventually exceeds every polynomial and is
 subexponential. The group has one end.
@@ -513,6 +750,13 @@ and [binary tree](GGT/Vendor/Tree/InfiniteBinaryTree.lean) automorphisms and the
 of the first Grigorchuk group. The port redirects local imports, collects two Mathlib lemmas
 in [Supplement.lean](GGT/Vendor/Mathlib/Supplement.lean) and renames two projections
 (`i.2` to `i.isLt` and `h.1` to `h.val`) for the style linter.
+
+[ForwardChart](GGT/Manifold/ForwardChart.lean) and [InverseChart](GGT/Manifold/InverseChart.lean)
+adapt Sébastien Gouëzel’s chart estimates from
+[Mathlib’s Riemannian.Basic](https://github.com/leanprover-community/mathlib4/blob/v4.37.1/Mathlib/Geometry/Manifold/Riemannian/Basic.lean).
+[Computability.List](GGT/Computability/List.lean) adapts Mario Carneiro’s
+[primitive recursive list results](https://github.com/leanprover-community/mathlib4/blob/v4.37.1/Mathlib/Computability/Primrec/List.lean)
+to computable step functions. The source files retain the original credits.
 
 The proofs cover the Lean implementations. The modules outside `GGT/Vendor` and the
 regression tests are released by GXHI PTY LTD under the [Apache 2.0 licence](LICENSE).

@@ -64,9 +64,12 @@ the orbit map. This proves the obstruction directly on the tree.
 
 ## Testing growth against amenability
 
-In [Baumslag–Solitar groups](BaumslagSolitar.md), $G$ is infinite cyclic
-and the two indices are $|m|$ and $|n|$. Thus $BS(m,n)$ is amenable
-exactly when one of these numbers is one.
+For **nonzero integers** $m$ and $n$, the [Baumslag–Solitar group](BaumslagSolitar.md)
+$BS(m,n)$ has infinite cyclic base. Multiplication by $m$ and by $n$ gives
+the two injective edge maps, with image indices $|m|$ and $|n|$. A zero
+multiplier would collapse the entire edge group. Thus
+[`BaumslagSolitar.amenable_iff`](../GGT/Examples/BaumslagSolitarAmenability.lean)
+gives amenability exactly when $|m|=1$ or $|n|=1$.
 
 | Group | Tree degree | Amenable | Reason |
 | --- | --- | --- | --- |

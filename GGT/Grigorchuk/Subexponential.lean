@@ -24,14 +24,6 @@ public section
 
 open Set Filter InfiniteBinaryTree InfiniteBinaryTree.TreeAut
 
-theorem Group.Generators.wordGrowth_le_pow {H ι : Type*} [Group H] [Finite ι]
-    (P : Generators H ι) (n : ℕ) : P.wordGrowth n ≤ P.wordGrowth 1 ^ n := by
-  induction n with
-  | zero => simp [wordGrowth, wordLength_eq_zero_iff]
-  | succ n ih =>
-    rw [pow_succ]
-    exact (P.wordGrowth_add_le n 1).trans (Nat.mul_le_mul_right _ ih)
-
 namespace Grigorchuk
 
 /-- Partition the available combined cost m between the two sections.

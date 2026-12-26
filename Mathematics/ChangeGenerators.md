@@ -38,6 +38,31 @@ The same $C$ works for every centre. The proof makes no assumption about
 stabilisers or transitivity. It compares the two families at the same point.
 Different orbits of one action can have different growth.
 
+## Comparing spaces
+
+[Löh, Proposition 4.2.5 and Definition 4.2.7](https://loeh.app.uni-regensburg.de/teaching/ggt_ss22/lecture_notes.pdf#page=101)
+use the estimates on word lengths to compare metrics. Apply them to the element
+$x^{-1}y$. The identity is bi-Lipschitz between the two word metrics. Composing
+with it changes the constants and keeps every input and output of the original
+map. This works in either direction, including when the other space has no
+group structure. A chosen quasi-inverse still works because bounded distances
+remain bounded.
+
+[WordComparison](../GGT/Metric/WordComparison.lean) defines comparisons using
+some finite generating families. A family of size $n$ can be indexed by
+$\mathrm{Fin}\,n$, including the empty family for the trivial group. The
+comparison lemmas allow any finite index types. Without finiteness even the
+integer line can collapse to diameter one by taking all integers as generators.
+
+[Löh, §4.6](https://loeh.app.uni-regensburg.de/teaching/ggt_ss22/lecture_notes.pdf#page=128)
+asks which assignments to finitely generated groups survive quasi-isometry.
+[GroupInvariant](../GGT/Metric/GroupInvariant.lean) fixes a universe of groups
+and a common type of values. For a property, preservation in one direction
+suffices because a quasi-inverse gives the reverse implication. For instance,
+[an amenable group and a nonamenable group](../GGTTest/Metric/WordComparison.lean)
+cannot be quasi-isometric. Equal values alone give no converse, since a constant
+assignment is also invariant.
+
 ## Why subexponential growth survives
 
 Suppose $|B_P(x,n)|<b^n$ eventually for every real $b>1$. Given $c>1$,

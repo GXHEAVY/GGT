@@ -69,6 +69,7 @@ wallpaper groups.
 | Result | Declaration in `WallpaperP4` |
 | --- | --- |
 | Translation subgroup of index four | `translation_index` |
+| Word ball size at most four times the orbit ball size | `wordGrowth_le_four_mul` |
 | Noncommuting moves | `turn_translation_ne` |
 | Quadratic word growth | `quadratic_growth` |
 | Quadratic orbit growth | `quadratic_orbit_growth` |

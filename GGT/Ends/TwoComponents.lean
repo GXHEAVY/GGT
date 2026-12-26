@@ -12,7 +12,8 @@ public import GGT.Ends.InfiniteComponents
 # Nested components in a two-ended graph
 
 **Source.** Behrstock, *Geometric Group Theory: An Introduction*,
-[Theorem 4.9, Lemma 4.10](https://people.math.osu.edu/davis.12/courses/8800/Behrstock.pdf#page=9).
+[Theorem 4.9](https://people.math.osu.edu/davis.12/courses/8800/Behrstock.pdf#page=8) and
+[Lemma 4.10](https://people.math.osu.edu/davis.12/courses/8800/Behrstock.pdf#page=9).
 We move a separating cut into each of the two infinite components. Composing
 the two moves if needed gives a strictly nested translate.
 -/

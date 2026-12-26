@@ -14,7 +14,7 @@ public import Mathlib.GroupTheory.SpecificGroups.VirtuallyCyclic
 # Infinite virtually cyclic groups have two ends
 
 **Source.** Behrstock, *Geometric Group Theory: An Introduction*,
-[Theorem 4.9](https://people.math.osu.edu/davis.12/courses/8800/Behrstock.pdf#page=9).
+[Theorem 4.9](https://people.math.osu.edu/davis.12/courses/8800/Behrstock.pdf#page=8).
 Apply finite-index invariance to the Cayley graph of the integers.
 -/
 

@@ -61,6 +61,13 @@ theorem wordGrowth_add_le (n m : ℕ) :
   rw [wordGrowth, he]
   exact (ncard_image_le ((P.finite_wordBall n).prod (P.finite_wordBall m))).trans_eq ncard_prod
 
+theorem wordGrowth_le_pow (n : ℕ) : P.wordGrowth n ≤ P.wordGrowth 1 ^ n := by
+  induction n with
+  | zero => simp [wordGrowth, wordLength_eq_zero_iff]
+  | succ n ih =>
+    rw [pow_succ]
+    exact (P.wordGrowth_add_le n 1).trans (Nat.mul_le_mul_right _ ih)
+
 theorem ncard_wordSphere_succ (r : ℕ) :
     (P.wordSphere (r + 1)).ncard = P.wordGrowth (r + 1) - P.wordGrowth r := by
   rw [wordGrowth_succ, Nat.add_sub_cancel_left]

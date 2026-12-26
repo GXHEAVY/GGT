@@ -13,7 +13,10 @@ import Mathlib.Tactic.Positivity
 # Quasi-isometries
 
 **Source.** Clara Löh, *Geometric Group Theory*,
-[§4.1](https://loeh.app.uni-regensburg.de/teaching/ggt_ss22/lecture_notes.pdf#page=97).
+[Definition 4.1.6](https://loeh.app.uni-regensburg.de/teaching/ggt_ss22/lecture_notes.pdf#page=95)
+defines quasi-isometry using a quasi-inverse. We take quasi-density from
+[Proposition 4.1.10](https://loeh.app.uni-regensburg.de/teaching/ggt_ss22/lecture_notes.pdf#page=97)
+as the definition and recover the quasi-inverse criterion in `quasiIsometry_iff`.
 See also the earlier Lean treatment in
 [Appendix A.1](https://loeh.app.uni-regensburg.de/teaching/ggt_ss22/lecture_notes.pdf#page=200).
 Here we use two affine upper bounds, one for each distance in terms of the other.

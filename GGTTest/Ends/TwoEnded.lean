@@ -13,7 +13,7 @@ public import Mathlib.Data.ZMod.Basic
 # Detecting the virtually cyclic case
 
 **Source.** Behrstock, *Geometric Group Theory: An Introduction*,
-[Theorem 4.9](https://people.math.osu.edu/davis.12/courses/8800/Behrstock.pdf#page=9).
+[Theorem 4.9](https://people.math.osu.edu/davis.12/courses/8800/Behrstock.pdf#page=8).
 Recover a cyclic subgroup of finite index from the dihedral splitting.
 -/
 

@@ -12,12 +12,14 @@ public import GGT.Vendor.Grigorchuk.Basic
 
 **Source.** I. Lysenok, A. Myasnikov and A. Ushakov,
 *The conjugacy problem in the Grigorchuk group is polynomial time decidable* (2010),
-[§2.2, Algorithm 2.4](https://doi.org/10.4171/GGD/108), describes the recursive splitting
-test. We prove correctness and termination here and leave time complexity aside.
+[§2.2, Algorithm 2.4](https://arxiv.org/pdf/0808.2502#page=6), builds a decision tree
+using conjugation. We compute a Boolean directly, without conjugation. We prove
+correctness and termination here and leave time complexity aside.
 
 Words in the letters `a, b, c, d` are evaluated in `TreeAut`. To decide whether a word acts
-trivially, we reduce it, check the root permutation and recurse on the two first-level
-sections. For a reduced word of length at least two, both section words are strictly shorter.
+trivially, reduce it. Accept the empty word and reject a single letter. For a longer
+reduced word, reject a root swap. Otherwise test both first-level sections recursively.
+Both section words are strictly shorter in this case.
 
 The same length estimate shows that every element of `G` has all sufficiently deep sections
 in `{1, a, b, c, d}`. We call this set `nucleus` and prove closure under sections.

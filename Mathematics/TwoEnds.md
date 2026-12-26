@@ -1,6 +1,6 @@
 # Which groups have two ends?
 
-[Behrstock, *Geometric Group Theory: An Introduction*, Theorem 4.9](https://people.math.osu.edu/davis.12/courses/8800/Behrstock.pdf#page=9)
+[Behrstock, *Geometric Group Theory: An Introduction*, Theorem 4.9](https://people.math.osu.edu/davis.12/courses/8800/Behrstock.pdf#page=8)
 characterises groups with two ends. We use the same idea of moving a
 separating set to one side. To obtain finite index we count cosets directly.
 

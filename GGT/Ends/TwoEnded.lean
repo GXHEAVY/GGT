@@ -15,7 +15,7 @@ public import GGT.Ends.VirtuallyCyclic
 # Two-ended groups
 
 **Source.** Behrstock, *Geometric Group Theory: An Introduction*,
-[Theorems 4.8 and 4.9](https://people.math.osu.edu/davis.12/courses/8800/Behrstock.pdf#page=9).
+[Theorems 4.8 and 4.9](https://people.math.osu.edu/davis.12/courses/8800/Behrstock.pdf#page=8).
 A finite gap between two translates meets every right coset of a cyclic subgroup.
 -/
 

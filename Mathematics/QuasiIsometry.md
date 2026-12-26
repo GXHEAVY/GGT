@@ -1,8 +1,9 @@
 # Can a change of geometry hide a dimension?
 
 **Sources.** Clara Löh, *Geometric Group Theory*,
-[§4.1 and Proposition 4.1.10](https://loeh.app.uni-regensburg.de/teaching/ggt_ss22/lecture_notes.pdf#page=97)
-for quasi-isometries, [Proposition 5.2.4](https://loeh.app.uni-regensburg.de/teaching/ggt_ss22/lecture_notes.pdf#page=139)
+[Definition 4.1.6](https://loeh.app.uni-regensburg.de/teaching/ggt_ss22/lecture_notes.pdf#page=95)
+for quasi-isometries, [Proposition 4.1.10](https://loeh.app.uni-regensburg.de/teaching/ggt_ss22/lecture_notes.pdf#page=97)
+for the quasi-density criterion, [Proposition 5.2.4](https://loeh.app.uni-regensburg.de/teaching/ggt_ss22/lecture_notes.pdf#page=139)
 for growth, and [Example 5.2.8](https://loeh.app.uni-regensburg.de/teaching/ggt_ss22/lecture_notes.pdf#page=141)
 for lattice rank. [Appendix A.1](https://loeh.app.uni-regensburg.de/teaching/ggt_ss22/lecture_notes.pdf#page=200)
 includes an earlier Lean treatment of the quasi-inverse criterion.
@@ -10,10 +11,11 @@ includes an earlier Lean treatment of the quasi-inverse criterion.
 ## What changes if we allow bounded errors?
 
 The inclusion of the even integers into the integers misses every odd number.
-Still, every integer is at most one unit from the image. Counting double steps
-on the source and single steps on the target changes distances by a factor of two.
-The [formal example](../GGTTest/Growth/EvenIntegers.lean) uses the generators
-obtained by Schreier rewriting for the subgroup.
+Still, every integer is at most one unit from the image. With the inherited
+metric on the even integers, the distance from 0 to 2 is 2. With the word
+metric for the generator 2, it is 1. In the first case inclusion preserves
+distances and in the second it doubles them. The [Lean example](../GGTTest/Growth/EvenIntegers.lean)
+proves quasi-isometry for the subgroup generators obtained by Schreier rewriting.
 
 A **quasi-isometric embedding** $f:X\to Y$ controls distances in both directions.
 Our convention uses constants $A\ge 1$ and $B\ge 0$ such that for all $x,x'$,
@@ -23,16 +25,73 @@ d_Y(fx,fx')\le A\,d_X(x,x')+B,\qquad
 d_X(x,x')\le A\,d_Y(fx,fx')+B.
 $$
 
-The second inequality gives a lower bound on the image distance. For instance,
-a constant map out of the integer line would force all distances to be at most
-$B$. The additive error allows nearby points to have the same image.
+Löh's lower estimate $d_Y\ge d_X/c-b$ rearranges to $d_X\le c d_Y+cb$.
+Together with her upper estimate $d_Y\le c d_X+b$, this gives our bounds
+with $A=\max(1,c)$ and $B=\max(b,cb)$. Conversely, dividing our second
+bound by $A$ gives $d_Y\ge d_X/A-B/A$. Taking $c=A$ and $b=B+1$ works
+in both of Löh's inequalities even when $B=0$, since she requires $b>0$.
 
-A **quasi-isometry** also requires every target point to lie within a fixed
-distance of the image. For each target point, choose a source point whose image
-is that close. The two distance estimates show that this choice defines a
-quasi-isometric embedding in the reverse direction. Both composites move points
-by a bounded amount. Lean proves the converse criterion and closure under
-composition as well.
+The additive error allows nearby points to have the same image. They must
+be at most $B$ apart, so a constant map out of the integer line cannot be a
+quasi-isometric embedding.
+
+Löh calls a quasi-isometric embedding a **quasi-isometry** if it has a quasi-inverse
+which is also a quasi-isometric embedding. Each composite must move points
+by a uniformly bounded distance. We use the equivalent condition in
+Proposition 4.1.10 as our definition. The image must be **quasi-dense**,
+meaning that every target point lies within a fixed distance of the image.
+
+Given quasi-density, choose a nearby image point for each target point and
+send the target point to its chosen preimage. The two estimates above make
+this a quasi-inverse. Conversely, a bound on how far the composite moves
+target points gives the density radius. See
+[`Metric.quasiIsometry_iff`](../GGT/Metric/QuasiIsometry.lean).
+
+## Why the gaps between cubes matter
+
+[Löh and Uschold, sheet 6, exercise 3](https://loeh.app.uni-regensburg.de/teaching/ggt_ss22/lecture_notes.pdf#page=219)
+ask about the integer cubes with distance inherited from the real line.
+If $f$ is a quasi-isometry from the integers with density radius $r$, then
+consecutive images are at most $A+B$ apart. Every point can reach the image
+in one step of length at most $r$. Hence [one bound](../GGT/Metric/IntegerLine.lean)
+$R=\max(A+B,r)$ works for **every** partition into two nonempty parts.
+Some step of length at most $R$ must cross the partition.
+
+For any proposed $R$, choose a positive integer $n$ so large that
+$(n+1)^3-n^3>R$. Partition the cubes at $n^3$. No step of length at most
+$R$ can cross this gap. This proves [the obstruction](../GGTTest/Exercises/IntegerCubes.lean).
+If the bound could depend on the partition, just choosing one point on
+each side would give such a bound in any metric space.
+
+## When do maps have the same effect?
+
+[Löh, Proposition 4.1.11 and Remark 4.1.12](https://loeh.app.uni-regensburg.de/teaching/ggt_ss22/lecture_notes.pdf#page=98)
+identify maps whose corresponding outputs are uniformly close. For example,
+translation by one on the integer line and the identity differ by one everywhere.
+Doubling is also a quasi-isometry, but its distance from the identity at $n$ is
+$|n|$, so the two represent different arrows.
+
+Moving the output of a map by at most $r$ changes the distance between two
+outputs by at most $2r$ and increases a coarse density bound by at most $r$.
+Precomposition preserves the bound $r$. Postcomposition by an embedding
+with constants $A,B$ replaces it by $Ar+B$. Thus [finite distance](../GGT/Metric/FiniteDistance.lean)
+is compatible with composition. This gives [QMet](../GGT/Metric/QMet.lean),
+with metric spaces as objects and classes of quasi-isometric embeddings as arrows.
+We compose $X$ to $Y$ with $Y$ to $Z$, correcting the domain of the second
+map in the displayed composition in Remark 4.1.12.
+
+A quasi-inverse gives an inverse arrow. Conversely, an inverse arrow has a
+representative whose composite with the original map moves every target point
+a bounded distance. This gives coarse density. By [Definition 4.1.13](https://loeh.app.uni-regensburg.de/teaching/ggt_ss22/lecture_notes.pdf#page=100),
+the automorphisms form the quasi-isometry group. On a bounded space all maps
+to itself are at finite distance, so this group is trivial.
+
+[Definition 4.6.9](https://loeh.app.uni-regensburg.de/teaching/ggt_ss22/lecture_notes.pdf#page=131)
+allows functors on QMet or on a subcategory. A functor on all of QMet takes
+quasi-isometric spaces to isomorphic objects. For a restricted domain this
+argument requires both arrows of the isomorphism to belong to it.
+[Lean examples](../GGTTest/Metric/QMet.lean) check restriction to a full
+subcategory and transport of automorphism groups.
 
 ## Counting with collisions
 

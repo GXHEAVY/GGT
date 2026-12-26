@@ -10,12 +10,17 @@ meta import GGT.Grigorchuk.WordProblem
 /-!
 # Regression tests for the word problem in the first Grigorchuk group
 
-**Source.** The tests exercise `Grigorchuk.isTrivial_iff` from `GGT.Grigorchuk.WordProblem`.
+**Source.** The [correctness theorem](../../GGT/Grigorchuk/WordProblem.lean#L399)
+`Grigorchuk.isTrivial_iff` relates the Boolean test to equality with the identity.
 -/
 
 open Grigorchuk
 
 set_option linter.hashCommand false
+#guard isTrivial []
+#guard !isTrivial [.a] && !isTrivial [.b] && !isTrivial [.c] && !isTrivial [.d]
+#guard isTrivial [.a, .a] && !isTrivial [.b, .c]                        -- reduces to [] or [d]
+#guard !isTrivial [.a, .b]                                             -- root swap
 #guard isTrivial [.a, .d, .a, .d, .a, .d, .a, .d]                       -- (ad)⁴ = 1
 #guard !isTrivial [.a, .d, .a, .d]                                     -- (ad)² ≠ 1
 #guard isTrivial (List.flatten (List.replicate 8 [.a, .c]))            -- (ac)⁸ = 1

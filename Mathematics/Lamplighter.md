@@ -49,8 +49,13 @@ force linear growth, so it has one.
 
 A torsion element must have zero displacement, since the integer line is
 torsion-free. Then its square switches each lamp an even number of times.
-Yet [configurations on n fixed sites](../GGT/GroupAction/LampSites.lean)
-form a subgroup of order 2ⁿ. These subgroups rule out word hyperbolicity.
+Fix a set $S$ of $n$ sites. The elements with **cursor at zero** and all
+lamps outside $S$ off form a subgroup. Multiplication adds the lamp states
+at each site modulo two, so this subgroup is a product of $n$ copies of
+$C_2$ and has order $2^n$. See [`mem_sites_iff` and `card_sites`](../GGT/GroupAction/LampSites.lean).
+Allowing arbitrary cursor positions would give infinitely many elements
+even with every lamp off. The unbounded orders of these finite subgroups
+rule out word hyperbolicity.
 The [Lean examples](../GGTTest/Examples/Lamplighter.lean) use ten sites and
 check the general restriction on element orders.
 

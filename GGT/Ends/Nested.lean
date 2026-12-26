@@ -14,7 +14,7 @@ import Mathlib.Order.Int.LeastGreatest
 # A cyclic subgroup from a nested translate
 
 **Source.** Behrstock, *Geometric Group Theory: An Introduction*,
-[Theorem 4.9](https://people.math.osu.edu/davis.12/courses/8800/Behrstock.pdf#page=9).
+[Theorem 4.9](https://people.math.osu.edu/davis.12/courses/8800/Behrstock.pdf#page=8).
 We use a finite difference as a transversal in place of the counting homomorphism.
 -/
 
