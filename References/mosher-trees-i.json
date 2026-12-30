@@ -1,0 +1,23 @@
+{
+  "authors": [
+    "Lee Mosher",
+    "Michah Sageev",
+    "Kevin Whyte"
+  ],
+  "title": "Quasi-actions on trees I. Bounded valence",
+  "year": 2003,
+  "venue": "Annals of Mathematics 158(1), 115–164",
+  "doi": "10.4007/annals.2003.158.115",
+  "url": "https://annals.math.princeton.edu/wp-content/uploads/annals-v158-n1-p02.pdf",
+  "uses": [
+    {
+      "article": "Mathematics/TreeCantor.md",
+      "module": "GGT/Tree/Cantor.lean",
+      "location": "§2.1, p. 118 and §3.1, p. 129",
+      "role": "Compare the Cantor conclusion for bounded-valence bushy trees. Our condition is a lower bound on degree outside a finite set in an infinite locally finite tree.",
+      "declarations": [
+        "cantor_ends_of_cofinite_degree"
+      ]
+    }
+  ]
+}

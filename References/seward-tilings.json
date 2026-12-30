@@ -1,0 +1,35 @@
+{
+  "authors": [
+    "Brandon Seward"
+  ],
+  "title": "Burnside’s Problem, spanning trees, and tilings",
+  "year": 2014,
+  "venue": "Geometry & Topology 18(1), 179–210. Location in arXiv:1104.1231",
+  "doi": "10.2140/gt.2014.18.179",
+  "url": "https://arxiv.org/pdf/1104.1231",
+  "uses": [
+    {
+      "article": "Mathematics/Shortcuts.md",
+      "location": "Proof of Lemma 3.1, preprint p. 7",
+      "role": "The graph power for a path of bounded steps. We add only consecutive pairs of sparse samples to obtain a geodesic in a specified direction.",
+      "module": "GGT/Ends/Shortcuts.lean",
+      "declarations": [
+        "sample",
+        "withSteps",
+        "withSteps_dist",
+        "quasiVisible_iff_shortcuts"
+      ]
+    },
+    {
+      "article": "Mathematics/GraphPower.md",
+      "location": "Proof of Lemma 3.1, preprint p. 7",
+      "role": "All edges of bounded length for Hamiltonian paths. We use the power distance formula and integer shortfalls to recover a geodesic in the original direction.",
+      "module": "GGT/Ends/GraphPower.lean",
+      "declarations": [
+        "stepGraph_dist_le_iff",
+        "visible_of_intervals",
+        "visible_stepGraph_iff"
+      ]
+    }
+  ]
+}

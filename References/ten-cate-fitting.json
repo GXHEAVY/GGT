@@ -1,0 +1,24 @@
+{
+  "authors": [
+    "Balder ten Cate"
+  ],
+  "title": "Fitting and Learning Basis-Restricted Propositional Formulas",
+  "year": 2026,
+  "venue": "arXiv:2609.08961v1, preprint of 8 September 2026",
+  "doi": "10.48550/arXiv.2609.08961",
+  "url": "https://arxiv.org/pdf/2609.08961",
+  "uses": [
+    {
+      "article": "Mathematics/MedianDepth.md",
+      "location": "Proposition 3.1, p. 8, proof p. 9",
+      "role": "Supplies the recursive covering argument for near-unanimity. We use three possibly unequal blocks and count rounds from available pair witnesses in median graphs. We do not formalise the fitting algorithm.",
+      "module": "GGT/Metric/MedianDepth.lean",
+      "declarations": [
+        "medianRound",
+        "medianCapacity",
+        "median_cover",
+        "IsMedianGraph.medianRound_helly"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "authors": [
+    "Andreas W. M. Dress",
+    "Rudolf Scharlau"
+  ],
+  "title": "Gated sets in metric spaces",
+  "year": 1987,
+  "venue": "Aequationes Mathematicae 34, pp. 112–120",
+  "doi": "10.1007/BF01840131",
+  "url": "https://gdz.sub.uni-goettingen.de/download/pdf/PPN356261603_0034/PPN356261603_0034.pdf#page=121",
+  "uses": [
+    {
+      "article": "Mathematics/GateImage.md",
+      "location": "§2, Theorem (a), p. 116",
+      "role": "The projection back recovers a point of the image. We use the gate relation for vertices in a connected graph.",
+      "module": "GGT/Metric/GateImage.lean",
+      "declarations": [
+        "gateImage",
+        "IsGate.return_gate"
+      ]
+    },
+    {
+      "article": "Mathematics/GateImage.md",
+      "location": "§2, Proposition 2, p. 115 and proof of Theorem (c), p. 117",
+      "role": "The two projections in the proof start in the target set. Precomposing with its gate gives the ambient formula.",
+      "module": "GGT/Metric/GateImage.lean",
+      "declarations": [
+        "IsGate.gateImage",
+        "Connected.gateImage_gated"
+      ]
+    },
+    {
+      "article": "Mathematics/GateImage.md",
+      "location": "§2, Theorem (c) and proof, pp. 116–117",
+      "role": "Our example on two disjoint edges of the complete bipartite graph K₂,₃ rules out using the two steps alone on arbitrary inputs.",
+      "module": "GGT/Examples/GateOrder.lean",
+      "declarations": [
+        "gated",
+        "image_eq",
+        "two_steps_fail"
+      ]
+    },
+    {
+      "article": "Mathematics/GateImageWalls.md",
+      "location": "§2, proof of Theorem (c), p. 117",
+      "role": "Compare the relative composition. With exact wall coordinates we deduce the ambient two-step formula assuming just the two indicated gates.",
+      "module": "GGT/Metric/GateImageWalls.lean",
+      "declarations": [
+        "IsWallMap.gateImage_two_steps",
+        "IsMedianGraph.gateImage_two_steps"
+      ]
+    }
+  ]
+}

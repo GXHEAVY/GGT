@@ -1,0 +1,23 @@
+{
+  "authors": [
+    "Matthias Uschold"
+  ],
+  "title": "Torsion homology growth and cheap rebuilding of inner-amenable groups",
+  "year": 2025,
+  "venue": "Groups, Geometry, and Dynamics 19, 1089–1105",
+  "doi": "10.4171/GGD/803",
+  "url": "https://ems.press/content/serial-article-files/51229",
+  "uses": [
+    {
+      "article": "Mathematics/QNormalMap.md",
+      "location": "Lemmas 4.1 and 5.1, pp. 1096–1097, and Appendix A, p. 1101",
+      "role": "Connected graphs on cosets and conjugates. Our chains use representatives and allow repetitions.",
+      "module": "GGT/Ends/OverlapChain.lean",
+      "declarations": [
+        "Overlap",
+        "isQNormal_iff_chains",
+        "IsQNormal.transfer"
+      ]
+    }
+  ]
+}

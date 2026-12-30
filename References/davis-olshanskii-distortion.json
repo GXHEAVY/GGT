@@ -1,0 +1,55 @@
+{
+  "authors": [
+    "Tara C. Davis",
+    "Alexander Yu. Olshanskii"
+  ],
+  "title": "Relative subgroup growth and subgroup distortion",
+  "year": 2015,
+  "venue": "Groups, Geometry, and Dynamics 9, 237–273",
+  "doi": "10.4171/GGD/312",
+  "url": "https://ems.press/content/serial-article-files/29732",
+  "uses": [
+    {
+      "article": "Mathematics/WordDistortion.md",
+      "location": "Definition 1.2 and following discussion, pp. 238–239",
+      "role": "Maximum and linear lower bound for infinite subgroups. We include the converse using bounded distortion of every finite subgroup.",
+      "module": "GGT/Growth/WordDistortion.lean",
+      "declarations": [
+        "wordDistortion",
+        "wordDistortion_bounded",
+        "le_wordDistortion_of_infinite",
+        "wordDistortion_lower_iff"
+      ]
+    },
+    {
+      "article": "Mathematics/WordDistortion.md",
+      "location": "Definition 3.1, p. 244",
+      "role": "Use one constant for multiplicative changes of value and radius, with no additive term.",
+      "module": "GGT/Growth/WordDistortion.lean",
+      "declarations": [
+        "wordDistortion_change",
+        "wordDistortion_lower_iff"
+      ]
+    },
+    {
+      "article": "Mathematics/WordDistortion.md",
+      "location": "Definition 1.2, p. 238",
+      "role": "Apply the maximum to the central embedding of the integer line.",
+      "module": "GGT/Examples/HeisenbergDistortion.lean",
+      "declarations": [
+        "central_wordDistortion"
+      ]
+    },
+    {
+      "article": "Mathematics/QuotientDistortion.md",
+      "location": "Definition 3.1, p. 244",
+      "role": "Use multiplicative bounds at all radii. We show when one positive value suffices to absorb the additive errors.",
+      "module": "GGT/Growth/QuotientDistortion.lean",
+      "declarations": [
+        "GrowthLE.mul_bound_of_pos",
+        "wordDistortion_pos_iff",
+        "wordDistortion_mul_iff"
+      ]
+    }
+  ]
+}

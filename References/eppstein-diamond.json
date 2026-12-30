@@ -1,0 +1,97 @@
+{
+  "authors": [
+    "David Eppstein"
+  ],
+  "title": "Isometric Diamond Subgraphs",
+  "year": 2009,
+  "venue": "Graph Drawing, GD 2008, Lecture Notes in Computer Science 5417, 384–389",
+  "doi": "10.1007/978-3-642-00219-9_37",
+  "url": "https://arxiv.org/pdf/0807.2218",
+  "uses": [
+    {
+      "article": "Mathematics/HoneycombDual.md",
+      "location": "Preprint v1, §2, pp. 2–3",
+      "role": "The stated distance formula motivates the unit-step and progress test. We prove distance equality for any graph satisfying those two conditions.",
+      "module": "GGT/Metric/AxisSteps.lean",
+      "declarations": [
+        "HasAxisSteps",
+        "dist"
+      ]
+    },
+    {
+      "article": "Mathematics/HoneycombDual.md",
+      "location": "Preprint v1, proof of Theorem 1, p. 4",
+      "role": "Names the coordinate thresholds as cuts. We prove the wall-map condition directly from progress and unit moves.",
+      "module": "GGT/Metric/AxisSteps.lean",
+      "declarations": [
+        "axisWalls",
+        "isWallMap"
+      ]
+    },
+    {
+      "article": "Mathematics/HoneycombDual.md",
+      "location": "Preprint v1, §2, pp. 2–3",
+      "role": "Supplies the sum-zero and sum-one layers and their isometric embedding. We give a decreasing move towards any distinct target.",
+      "module": "GGT/Metric/IntegerGrid.lean",
+      "declarations": [
+        "layers",
+        "diamond",
+        "diamond_steps"
+      ]
+    },
+    {
+      "article": "Mathematics/HoneycombDual.md",
+      "location": "Preprint v1, §2, Figure 1, p. 2",
+      "role": "We give the change of coordinates between these layers and the two sites of the honeycomb cell.",
+      "module": "GGT/Crystallography/HoneycombDual.lean",
+      "declarations": [
+        "layerIso",
+        "dist"
+      ]
+    },
+    {
+      "article": "Mathematics/HoneycombOrbits.md",
+      "location": "Preprint v1, §2, Figure 1 and pp. 2–3",
+      "role": "The layer model gives the coordinate sum. We compute distance to the layers by correcting one coordinate.",
+      "module": "GGT/Metric/DiamondHeight.lean",
+      "declarations": [
+        "height",
+        "depth_le",
+        "dist_correct"
+      ]
+    },
+    {
+      "article": "Mathematics/HoneycombRank.md",
+      "location": "Preprint v1, §2, Figure 1 and pp. 2–3",
+      "role": "Layer description and distance formula. We drop one coordinate and extend the calculation to the edge above a point.",
+      "module": "GGT/Metric/GridRank.lean",
+      "declarations": [
+        "drop",
+        "drop_surjective",
+        "drop_bounds",
+        "drop_quasi"
+      ]
+    },
+    {
+      "article": "Mathematics/HoneycombShell.md",
+      "module": "GGT/Crystallography/HoneycombShell.lean",
+      "location": "Preprint, §2, pp. 2–3",
+      "role": "Use the two adjacent coordinate sums and grid distance. Orient the difference by the starting layer.",
+      "declarations": [
+        "displacement",
+        "range_displacement",
+        "mem_shell_iff"
+      ]
+    },
+    {
+      "article": "Mathematics/HoneycombFaces.md",
+      "module": "GGT/Crystallography/HoneycombFaces.lean",
+      "location": "arXiv:0807.2218, §2, pp. 2–3",
+      "role": "The sum of absolute coordinate differences on the two layers is used to verify separation by parity.",
+      "declarations": [
+        "shade_ne",
+        "oneColoring"
+      ]
+    }
+  ]
+}

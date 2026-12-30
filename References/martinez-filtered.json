@@ -1,0 +1,34 @@
+{
+  "authors": [
+    "Eduardo Martínez-Pedroza",
+    "Luis Jorge Sánchez Saldaña"
+  ],
+  "title": "Quasi-isometric rigidity of subgroups and filtered ends",
+  "year": 2022,
+  "venue": "Algebraic & Geometric Topology 22(6), 3023–3057",
+  "doi": "10.2140/agt.2022.22.3023",
+  "url": "https://arxiv.org/pdf/2012.10494",
+  "uses": [
+    {
+      "article": "Mathematics/CosetGeometry.md",
+      "location": "arXiv:2012.10494v3, Proposition 2.16, p. 8",
+      "role": "Transfer finite generation and quasi-isometry of subgroups. We use one matched pair of cosets under a quasi-isometric embedding.",
+      "module": "GGT/Ends/CosetGeometry.lean",
+      "declarations": [
+        "exists_coset_correspondence",
+        "fg_iff_of_coset_match",
+        "quasiIsometric_of_coset_match"
+      ]
+    },
+    {
+      "article": "Mathematics/CosetGeometry.md",
+      "location": "arXiv:2012.10494v3, proof of Proposition 2.16, p. 8",
+      "role": "Coarse connectivity gives finite generation. We generate directly by the finite list of differences across steps.",
+      "module": "GGT/Metric/FiniteDifferences.lean",
+      "declarations": [
+        "ControlsDifferences",
+        "fg"
+      ]
+    }
+  ]
+}

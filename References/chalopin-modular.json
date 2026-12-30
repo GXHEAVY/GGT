@@ -1,0 +1,26 @@
+{
+  "authors": [
+    "Jérémie Chalopin",
+    "Victor Chepoi",
+    "Hiroshi Hirai",
+    "Damian Osajda"
+  ],
+  "title": "Weakly modular graphs and nonpositive curvature",
+  "year": 2020,
+  "venue": "Memoirs of the American Mathematical Society 268(1309). Location in arXiv:1409.3892",
+  "doi": "10.1090/memo/1309",
+  "url": "https://arxiv.org/pdf/1409.3892",
+  "uses": [
+    {
+      "article": "Mathematics/ProductRay.md",
+      "location": "§2.2.2.1, before Lemma 2.8, PDF p. 23",
+      "role": "The verbal definition of modularity by existence of medians. We require a common vertex of all three pairwise intervals and choose a step from a finite interval.",
+      "module": "GGT/Ends/ProductRay.lean",
+      "declarations": [
+        "common_step",
+        "extract_ray",
+        "visible_iff_gromov"
+      ]
+    }
+  ]
+}

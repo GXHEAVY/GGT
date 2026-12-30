@@ -37,13 +37,13 @@ variable [D.LocallyFinite] (c : D.Connected)
 
 include c
 
-/-- Every sequence of ends admits a simultaneous ultrafilter limit at all cuts. -/
-theorem Connected.exists_limit_end (e : ℕ → D.end) :
-    ∃ d : D.end, ∀ K : Finset V, ∀ᶠ n in (hyperfilter ℕ).toFilter,
+/-- Every family of ends admits a simultaneous ultrafilter limit at all cuts. -/
+theorem Connected.exists_ultrafilter_end {α : Type*} (u : Ultrafilter α) (e : α → D.end) :
+    ∃ d : D.end, ∀ K : Finset V, ∀ᶠ n in u.toFilter,
       (e n).val (op K) = d.val (op K) := by
   have : Fact D.Preconnected := ⟨c.preconnected⟩
   have hex (K : Finset V) : ∃ C : D.ComponentCompl K,
-      ∀ᶠ n in (hyperfilter ℕ).toFilter, (e n).val (op K) = C := by
+      ∀ᶠ n in u.toFilter, (e n).val (op K) = C := by
     have : Finite (D.ComponentCompl K) := componentCompl_finite (G := D) K
     exact Ultrafilter.eventually_exists_iff.mp (Eventually.of_forall fun n ↦ ⟨_, rfl⟩)
   choose C hC using hex
@@ -53,6 +53,12 @@ theorem Connected.exists_limit_end (e : ℕ → D.end) :
   change D.componentComplFunctor.map f (C K.unop) = C L.unop
   rw [← hk, ← hl]
   exact (e n).prop f
+
+/-- Every sequence of ends admits a simultaneous ultrafilter limit at all cuts. -/
+theorem Connected.exists_limit_end (e : ℕ → D.end) :
+    ∃ d : D.end, ∀ K : Finset V, ∀ᶠ n in (hyperfilter ℕ).toFilter,
+      (e n).val (op K) = d.val (op K) :=
+  c.exists_ultrafilter_end (hyperfilter ℕ) e
 
 /-- If no finite cut isolates an end, a nonempty end space is uncountable. -/
 theorem Connected.uncountable_end_of_no_isolated [Nonempty D.end]

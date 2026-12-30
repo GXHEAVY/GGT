@@ -1,0 +1,301 @@
+{
+  "authors": [
+    "Cornelia Druţu",
+    "Michael Kapovich"
+  ],
+  "title": "Geometric Group Theory",
+  "year": 2018,
+  "venue": "American Mathematical Society, Colloquium Publications 63, with an appendix by Bogdan Nica",
+  "doi": "10.1090/coll/063",
+  "url": "https://www.math.ucdavis.edu/~kapovich/EPR/ggt.pdf",
+  "uses": [
+    {
+      "article": "Mathematics/QuasiAction.md",
+      "location": "UC Davis PDF, Definitions 8.10 and 8.58, pp. 256 and 273",
+      "role": "Uniform coarse inverses and error bounds. The inverse group elements give uniform estimates from the upper bound and the two approximate laws.",
+      "module": "GGT/Metric/QuasiAction.lean",
+      "declarations": [
+        "QuasiAction",
+        "inverse_bound",
+        "bounds",
+        "quasiIsometry"
+      ]
+    },
+    {
+      "article": "Mathematics/QuasiAction.md",
+      "location": "UC Davis PDF, Equation (8.9), Lemma 8.63(1), p. 274",
+      "role": "Conjugate by a quasi-isometry and a coarse inverse. We derive a bound for the chosen inverse and keep the original product error in the pseudometric proof.",
+      "module": "GGT/Metric/QuasiAction.lean",
+      "declarations": [
+        "QuasiInverse.upper",
+        "transport"
+      ]
+    },
+    {
+      "article": "Mathematics/QuasiAction.md",
+      "location": "UC Davis PDF, Definition 8.60 and Lemma 8.63(2), p. 274",
+      "role": "Transport of metric properness and coboundedness. We spell out the argument for the orbit centre.",
+      "module": "GGT/Metric/QuasiAction.lean",
+      "declarations": [
+        "MetricallyProper",
+        "Cobounded",
+        "MetricallyProper.transport",
+        "Cobounded.transport"
+      ]
+    },
+    {
+      "article": "Mathematics/QuasiActionClass.md",
+      "location": "UC Davis PDF, Exercise 8.61 and following kernel definition, p. 274",
+      "role": "Asks for the homomorphism into the quasi-isometry group. We use QMet and express kernel membership by bounded displacement.",
+      "module": "GGT/Metric/QuasiActionClass.lean",
+      "declarations": [
+        "toQI",
+        "mem_ker_toQI"
+      ]
+    },
+    {
+      "article": "Mathematics/QuasiActionClass.md",
+      "location": "UC Davis PDF, Definition 8.60 and Exercise 8.62, p. 274",
+      "role": "Asks for a geometric quasi-action on the real line with full kernel. We choose integer translations and verify injectivity at every point before taking classes.",
+      "module": "GGT/Examples/IntegerTranslations.lean",
+      "declarations": [
+        "shift",
+        "action",
+        "displacement",
+        "injective",
+        "proper",
+        "cobounded",
+        "full_kernel"
+      ]
+    },
+    {
+      "article": "Mathematics/Isoperimetry.md",
+      "location": "UC Davis PDF, Definition 1.43, p. 16",
+      "role": "Both vertex boundaries are included, using the same endpoint convention on every edge.",
+      "module": "GGT/Growth/Isoperimetry.lean",
+      "declarations": [
+        "IsVertexBoundary"
+      ]
+    },
+    {
+      "article": "Mathematics/Isoperimetry.md",
+      "location": "UC Davis PDF, Proposition 8.90, p. 283",
+      "role": "The right translate by an element one step longer than the diameter moves the whole set outside. We allow any diameter upper bound.",
+      "module": "GGT/Growth/Isoperimetry.lean",
+      "declarations": [
+        "ncard_le_diameter_boundary"
+      ]
+    },
+    {
+      "article": "Mathematics/Isoperimetry.md",
+      "location": "UC Davis PDF, Proposition 8.91, pp. 283–284",
+      "role": "First radius with strictly more than twice the volume, for a nonempty finite set in an infinite group. We use a sharper constant from Correia and Troyanov.",
+      "module": "GGT/Growth/Isoperimetry.lean",
+      "declarations": [
+        "existsUnique_growth_boundary"
+      ]
+    },
+    {
+      "article": "Mathematics/BoundaryGrowth.md",
+      "module": "GGT/Growth/BoundaryGrowth.lean",
+      "declarations": [
+        "exists_power_boundary",
+        "exists_log_boundary"
+      ],
+      "location": "Corollary 8.93, p. 284",
+      "role": "Recover the two orders for finite sets using lower growth comparisons. Use integer powers in positive integral degree and the log quotient from size two."
+    },
+    {
+      "article": "Mathematics/Distortion.md",
+      "module": "GGT/Metric/Distortion.lean",
+      "location": "Definition 8.94 and following observation, p. 285",
+      "role": "Two-point distortion and the affine bound characterising quasi-isometric embeddings. We separate out a fixed first input and allow pseudometric spaces.",
+      "declarations": [
+        "distortion",
+        "distortionAt",
+        "distortion_ne_top_iff",
+        "quasiIsometricEmbedding_iff_distortion"
+      ]
+    },
+    {
+      "article": "Mathematics/Distortion.md",
+      "module": "GGT/Examples/SqrtDistortion.lean",
+      "location": "Definition 8.5, p. 254",
+      "role": "Check the coarse Lipschitz hypothesis directly on the nonnegative ray.",
+      "declarations": [
+        "sqrt_coarse"
+      ]
+    },
+    {
+      "article": "Mathematics/Distortion.md",
+      "module": "GGT/Examples/SqrtDistortion.lean",
+      "location": "Example 8.95 compared with Definition 8.94, p. 285",
+      "role": "Test the square root on the nonnegative ray. Fixing zero gives the quadratic value. With both points free the value is infinite at positive radii.",
+      "declarations": [
+        "distortionAt_sqrt_zero",
+        "distortion_sqrt_zero",
+        "distortion_sqrt"
+      ]
+    },
+    {
+      "article": "Mathematics/WordDistortion.md",
+      "location": "Equation (8.12), p. 285",
+      "role": "Reduce the two-point supremum at integer radii to a maximum over an ambient ball for an injective homomorphism.",
+      "module": "GGT/Growth/WordDistortion.lean",
+      "declarations": [
+        "wordDistortion_max",
+        "distortion_eq_wordDistortion"
+      ]
+    },
+    {
+      "article": "Mathematics/WordDistortion.md",
+      "location": "Proposition 8.98(1–3, 5), p. 286 and Definition 1.4, p. 2",
+      "role": "Compare generating families and chained embeddings. Require an infinite source for two-sided linearity at finite index. Separate the upper criterion valid for finite sources.",
+      "module": "GGT/Growth/WordDistortion.lean",
+      "declarations": [
+        "wordDistortion_change",
+        "wordDistortion_comp_le",
+        "wordDistortion_finiteIndex",
+        "isQuasiIsometricEmbedding_iff_wordDistortion"
+      ]
+    },
+    {
+      "article": "Mathematics/QuotientDistortion.md",
+      "location": "UC Davis PDF, Definition 1.4 and Proposition 8.98(4), pp. 2 and 286",
+      "role": "Compare the projections by quasi-isometry. We take the subgroup image and isolate the exception for multiplicative comparison when a nontrivial subgroup has trivial image.",
+      "module": "GGT/Growth/QuotientDistortion.lean",
+      "declarations": [
+        "wordDistortion_quotient",
+        "wordDistortion_finiteKer",
+        "wordDistortion_finiteKer_iff"
+      ]
+    },
+    {
+      "article": "Mathematics/EndTopology.md",
+      "location": "UC Davis PDF, Definition 9.8 and Exercise 9.9, p. 290",
+      "role": "Use discrete component coordinates. We work with finite vertex cuts and prove compactness for connected locally finite graphs by ultrafilter convergence.",
+      "module": "GGT/Ends/EndTopology.lean",
+      "declarations": [
+        "isOpen_ends_iff",
+        "compactSpace_ends"
+      ]
+    },
+    {
+      "article": "Mathematics/EndTopology.md",
+      "location": "UC Davis PDF, Proposition 9.18 and Corollary 9.20, p. 294",
+      "role": "Adapt continuity to graph ends by comparing the images of two components through a common vertex. A quasi-isometry of connected locally finite graphs induces a homeomorphism.",
+      "module": "GGT/Ends/EndTopology.lean",
+      "declarations": [
+        "MapsEnd.continuous",
+        "exists_continuous_end_map",
+        "exists_ends_homeomorph",
+        "changeGenerators_ends_homeomorph"
+      ]
+    },
+    {
+      "article": "Mathematics/CantorEnds.md",
+      "module": "GGT/Ends/Cantor.lean",
+      "location": "UC Davis PDF, Theorem 9.22(1), p. 295",
+      "role": "Perfectness and Cantor space for the infinite end space of a finitely generated group. The graph argument uses three ends and finitely many vertex orbits.",
+      "declarations": [
+        "secondCountable_ends",
+        "cantor_ends_of_perfect",
+        "perfect_ends",
+        "SimpleGraph.InvariantUnder.cantor_ends",
+        "Group.Generators.cantor_ends"
+      ]
+    },
+    {
+      "article": "Mathematics/TreeCantor.md",
+      "module": "GGT/Tree/Cantor.lean",
+      "location": "UC Davis PDF, Exercise 9.21, pp. 294–295",
+      "role": "Cantor ends of trees of eventually constant degree. We require infinitude, use finite vertex cuts and allow varying degrees at least three outside a finite set.",
+      "declarations": [
+        "infinite_of_two_higher",
+        "eq_of_adj_mem_component",
+        "card_componentCompl_singleton",
+        "perfect_ends_of_cofinite_degree",
+        "cantor_ends_of_cofinite_degree"
+      ]
+    },
+    {
+      "article": "Mathematics/CountingEnds.md",
+      "module": "GGT/Ends/Number.lean",
+      "location": "UC Davis PDF, Definition 9.3, p. 288 and Exercise 9.16, p. 293",
+      "role": "Compare the numerical definition and compatible choices for compact cuts. We treat finite vertex cuts and also prove eventual bijectivity for finitely many ends.",
+      "declarations": [
+        "exists_cut_injective",
+        "exists_cut_bijective",
+        "endNumber_eq_card"
+      ]
+    },
+    {
+      "article": "Mathematics/RipsComplex.md",
+      "module": "GGT/Metric/RipsComplex.lean",
+      "location": "UC Davis PDF, §9.2.1, Lemma 9.28 and Proposition 9.32, pp. 297–299",
+      "role": "Closed Rips faces, scale inclusions, coarse Lipschitz images and the face estimate for two close simplicial maps. We also bound the images of quasi-inverse composites. We do not construct the geometric homotopy.",
+      "declarations": [
+        "Metric.ripsComplex",
+        "mem_ripsComplex",
+        "monotone_ripsComplex",
+        "ripsComplex_map_le",
+        "ripsComplex_union_image",
+        "ripsComplex_union_self",
+        "QuasiInverse.ripsComplex"
+      ]
+    },
+    {
+      "article": "Mathematics/RipsFaces.md",
+      "module": "GGT/GroupAction/RipsFaces.lean",
+      "location": "UC Davis PDF, Exercise 9.27(1), p. 297",
+      "role": "Simplicial action by left translations. Prove finiteness of face stabilisers and, for finite generating families, of face orbits. The geometric realisation is separate.",
+      "declarations": [
+        "smul_mem_wordRips",
+        "finite_wordRips_orbits",
+        "finite_wordRips_stabilizer"
+      ]
+    },
+    {
+      "article": "Mathematics/QuasiActionFaces.md",
+      "module": "GGT/Metric/QuasiActionFaces.lean",
+      "location": "UC Davis PDF, Definition 5.119 and (5.16), p. 167, Definition 8.58 and Example 8.59, p. 273, and Lemma 9.28, p. 298",
+      "role": "Uniform quasi-action bounds, the real translation criterion and coarse images of faces. We characterise the laws by two face unions and test squared translations.",
+      "declarations": [
+        "quasiAction_iff_rips_union",
+        "mem_ker_iff_rips_union",
+        "quasiAction_translation_iff"
+      ]
+    },
+    {
+      "article": "Mathematics/RipsChains.md",
+      "module": "GGT/Metric/RipsChains.lean",
+      "location": "UC Davis PDF, Definition 9.29(1), p. 298, and Corollary 9.36, p. 300",
+      "role": "Closed steps, connectedness at all sufficiently large scales and invariance under quasi-isometry in degree zero. We use nonempty graphs.",
+      "declarations": [
+        "CoarselyConnected",
+        "coarselyConnected_iff_eventually",
+        "QuasiIsometry.coarselyConnected_iff"
+      ]
+    },
+    {
+      "article": "Mathematics/EdgeBounds.md",
+      "module": "GGT/Metric/EdgeBounds.lean",
+      "location": "UC Davis PDF, §§2.3 and 2.5.1, pp. 27 and 30, and §9.3, Axioms 1–4 and Exercise 9.40(2), pp. 300–301",
+      "role": "The chain conclusion for graphs. A given edge bound controls the map from graph distance to the vertex metric. The three-vertex test checks why the same constant can fail in the displayed direction.",
+      "declarations": [
+        "Reachable.proximityGraph",
+        "dist_le_mul_vertexDist",
+        "edge_bound_iff"
+      ]
+    },
+    {
+      "article": "Mathematics/HoneycombFaces.md",
+      "module": "GGT/Metric/RipsClique.lean",
+      "location": "UC Davis PDF, §9.2.1, p. 297",
+      "role": "Diameter convention. We identify faces on graph vertices with nonempty finite cliques in graph powers.",
+      "declarations": [
+        "mem_ripsComplex_iff_clique"
+      ]
+    }
+  ]
+}

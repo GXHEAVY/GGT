@@ -1,0 +1,44 @@
+{
+  "authors": [
+    "Lee Mosher",
+    "Michah Sageev",
+    "Kevin Whyte"
+  ],
+  "title": "Quasi-actions on trees II: Finite depth Bass-Serre trees",
+  "year": 2011,
+  "venue": "Memoirs of the American Mathematical Society 214(1008), 1–111",
+  "doi": "10.1090/S0065-9266-2011-00585-X",
+  "url": "https://arxiv.org/pdf/math/0405237",
+  "uses": [
+    {
+      "article": "Mathematics/CosetIntersection.md",
+      "location": "arXiv:math/0405237v2, Lemma 2.2, p. 16",
+      "role": "Coarse intersections of finite families of subgroups. Iterate the two-subgroup estimate using finite word balls.",
+      "module": "GGT/Ends/CosetIntersection.lean",
+      "declarations": [
+        "coarselyContained_inf",
+        "subgroup_coarseIntersection"
+      ]
+    },
+    {
+      "article": "Mathematics/CoarseIndex.md",
+      "location": "arXiv:math/0405237v2, Corollary 2.4, p. 17",
+      "role": "Directed coarse inclusion detects finite relative index. Both inclusions detect commensurability.",
+      "module": "GGT/Ends/CoarseIndex.lean",
+      "declarations": [
+        "coarselyContained_iff_finiteRelIndex",
+        "coarselyEqual_iff_commensurable"
+      ]
+    },
+    {
+      "article": "Mathematics/CoarseIndex.md",
+      "location": "arXiv:math/0405237v2, Corollary 2.4, p. 17",
+      "role": "Transfer the directed comparison through two matched cosets under a quasi-isometric embedding.",
+      "module": "GGT/Ends/CommensuratorMap.lean",
+      "declarations": [
+        "finiteRelIndex_iff_of_matches",
+        "commensurable_iff_of_matches"
+      ]
+    }
+  ]
+}

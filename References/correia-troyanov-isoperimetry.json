@@ -1,0 +1,50 @@
+{
+  "authors": [
+    "Bruno Luiz Santos Correia",
+    "Marc Troyanov"
+  ],
+  "title": "Isoperimetry in Finitely Generated Groups",
+  "year": 2024,
+  "venue": "Surveys in Geometry II, Springer, Cham, 361–386",
+  "doi": "10.1007/978-3-031-43510-2_12",
+  "url": "https://arxiv.org/pdf/2308.15376",
+  "uses": [
+    {
+      "article": "Mathematics/Isoperimetry.md",
+      "location": "Preprint of 29 August 2023, (3.11)–(3.12), p. 9 and (3.22), p. 13",
+      "role": "Count points escaping under a translate with either vertex boundary. Inversion changes the left steps to right steps.",
+      "module": "GGT/Growth/Isoperimetry.lean",
+      "declarations": [
+        "ncard_right_escape_le"
+      ]
+    },
+    {
+      "article": "Mathematics/Isoperimetry.md",
+      "location": "Preprint, proof of Theorem 3.6, (3.13)–(3.15), p. 9",
+      "role": "Double count with an arbitrary finite subset of the ball. We bound all lengths by the radius.",
+      "module": "GGT/Growth/Isoperimetry.lean",
+      "declarations": [
+        "ncard_mul_sub_le_boundary"
+      ]
+    },
+    {
+      "article": "Mathematics/Isoperimetry.md",
+      "location": "Preprint, Corollary 3.5, p. 8 and (3.22), p. 13",
+      "role": "Use the factor two case with any radius attaining the threshold and include the empty set without division.",
+      "module": "GGT/Growth/Isoperimetry.lean",
+      "declarations": [
+        "ncard_le_growth_boundary"
+      ]
+    },
+    {
+      "article": "Mathematics/BoundaryGrowth.md",
+      "module": "GGT/Growth/BoundaryGrowth.lean",
+      "declarations": [
+        "exists_power_boundary",
+        "exists_log_boundary"
+      ],
+      "location": "Preprint, Corollaries 3.7–8, p. 10",
+      "role": "Compare lower growth hypotheses and domains. Our elementary radius choices give the orders for integral degree and ordinary exponential growth only."
+    }
+  ]
+}

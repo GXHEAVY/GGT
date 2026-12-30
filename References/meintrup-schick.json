@@ -1,0 +1,24 @@
+{
+  "authors": [
+    "David Meintrup",
+    "Thomas Schick"
+  ],
+  "title": "A model for the universal space for proper actions of a hyperbolic group",
+  "year": 2002,
+  "venue": "New York Journal of Mathematics 8, 1–7",
+  "doi": null,
+  "url": "https://nyjm.albany.edu/j/2002/8-1.pdf",
+  "uses": [
+    {
+      "article": "Mathematics/RipsFaces.md",
+      "module": "GGT/GroupAction/RipsFaces.lean",
+      "location": "Definitions 3–4, Lemma 6(a) and proof of Proposition 7, pp. 2–4",
+      "role": "The word metric Rips complex and the use of a small orbit as a face. Here the centre estimate gives a real scale and the orbit has the subgroup as its exact setwise stabiliser.",
+      "declarations": [
+        "wordRips",
+        "mem_wordRips",
+        "finite_iff_wordRips_stabilizer"
+      ]
+    }
+  ]
+}

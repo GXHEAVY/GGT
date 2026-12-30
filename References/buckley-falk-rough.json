@@ -1,0 +1,24 @@
+{
+  "authors": [
+    "Stephen M. Buckley",
+    "Kurt Falk"
+  ],
+  "title": "The Boundary at Infinity of a Rough CAT(0) Space",
+  "year": 2014,
+  "venue": "Analysis and Geometry in Metric Spaces 2(1), 53–80",
+  "doi": "10.2478/agms-2014-0002",
+  "url": "https://www.degruyterbrill.com/document/doi/10.2478/agms-2014-0002/pdf",
+  "uses": [
+    {
+      "article": "Mathematics/ProductBoundary.md",
+      "location": "Proposition 5.20, p. 72",
+      "role": "Map from the Gromov boundary to ends. In a connected graph we use vertex components outside closed balls and describe the image under modularity and finite intervals.",
+      "module": "GGT/Ends/ProductBoundary.lean",
+      "declarations": [
+        "toBallEnd",
+        "reaches",
+        "exists_iff_visible"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "authors": [
+    "Alexander Margolis"
+  ],
+  "title": "The geometry of groups containing almost normal subgroups",
+  "year": 2021,
+  "venue": "Geometry & Topology 25(5), 2405–2468",
+  "doi": "10.2140/gt.2021.25.2405",
+  "url": "https://arxiv.org/pdf/1905.03062",
+  "uses": [
+    {
+      "article": "Mathematics/CosetGeometry.md",
+      "location": "arXiv:1905.03062v1, Lemma 2.7 and Proposition 2.10, pp. 8–9",
+      "role": "Compare intrinsic metrics of coarsely embedded images at finite Hausdorff distance. Our quasi-isometry stays within a fixed ambient distance after translating to the two cosets.",
+      "module": "GGT/Ends/CosetGeometry.lean",
+      "declarations": [
+        "exists_intrinsic_quasiIsometry"
+      ]
+    }
+  ]
+}

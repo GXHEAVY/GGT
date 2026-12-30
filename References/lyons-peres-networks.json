@@ -1,0 +1,34 @@
+{
+  "authors": [
+    "Russell Lyons",
+    "Yuval Peres"
+  ],
+  "title": "Probability on Trees and Networks",
+  "year": 2016,
+  "venue": "Cambridge University Press. Location in the corrected text",
+  "doi": "10.1017/9781316672815",
+  "url": "https://rdlyons.pages.iu.edu/prbtree/book_corr.pdf",
+  "uses": [
+    {
+      "article": "Mathematics/FactorGate.md",
+      "location": "Exercise 7.5, corrected PDF p. 259",
+      "role": "Asks for one end in a product of infinite connected graphs. We reuse the stronger cofinite component argument and deduce the test for projections.",
+      "module": "GGT/Ends/FactorGate.lean",
+      "declarations": [
+        "approachesEnd_boxProd",
+        "not_mapsEnd_fst",
+        "sliceGate_mapsEnd_iff"
+      ]
+    },
+    {
+      "article": "Mathematics/CountingEnds.md",
+      "module": "GGT/Ends/Number.lean",
+      "location": "p. 242, definition and Exercise 7.4, and (2.20) on p. 45, corrected PDF pp. 259 and 62",
+      "role": "Supremum of infinite component counts over finite cuts and the invariance question. We use connected locally finite graphs and the existing quasi-isometry bijection.",
+      "declarations": [
+        "endNumber",
+        "endNumber_eq_of_quasiIsometry"
+      ]
+    }
+  ]
+}

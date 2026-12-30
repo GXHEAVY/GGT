@@ -1,0 +1,23 @@
+{
+  "authors": [
+    "Sam Hughes",
+    "Eduardo Martínez-Pedroza",
+    "Luis Jorge Sánchez Saldaña"
+  ],
+  "title": "Quasi-isometry invariance of relative filling functions",
+  "year": 2023,
+  "venue": "Groups, Geometry, and Dynamics 17, 1483–1515. Appendix by Ashot Minasyan",
+  "doi": "10.4171/GGD/737",
+  "url": "https://samhughesmaths.github.io/Preprints/2021SHEMPLJSS.pdf",
+  "uses": [
+    {
+      "article": "Mathematics/MatchFibres.md",
+      "location": "Lemma 6.11, p. 1503",
+      "role": "Earlier direction for a quasi-isometry of pairs with reduced target. Here one subgroup on each side and finite partner sets suffice under an embedding with source coverage.",
+      "module": "GGT/Ends/MatchFibres.lean",
+      "declarations": [
+        "source_index_iff_finite_partners"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "authors": [
+    "Sebastian Hensel",
+    "Damian Osajda",
+    "Piotr Przytycki"
+  ],
+  "title": "Realisation and dismantlability",
+  "year": 2014,
+  "venue": "Geometry & Topology 18, 2079–2126",
+  "doi": "10.2140/gt.2014.18.2079",
+  "url": "https://msp.org/gt/2014/18-4/gt-v18-n4-p05-p.pdf",
+  "uses": [
+    {
+      "article": "Mathematics/RipsFaces.md",
+      "module": "GGT/GroupAction/RipsFaces.lean",
+      "location": "§12, pp. 2122–2123, proof of Lemma 12.1",
+      "role": "Compare the quasi-centre argument in the thin-triangle convention. Our small orbit bound uses a four-point inequality.",
+      "declarations": [
+        "finite_iff_wordRips_stabilizer"
+      ]
+    }
+  ]
+}

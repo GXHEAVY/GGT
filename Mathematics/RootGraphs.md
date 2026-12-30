@@ -62,5 +62,6 @@ compare the first five positive shells to the published counts.
 | A₂ | 1 | 6 | 12 | 18 | 24 | 30 |
 | G₂ | 1 | 12 | 30 | 48 | 66 | 84 |
 
-For G₂ these are finite checks. A formula for every radius would require
-a further argument.
+[Baake and Grimm, p. 5](https://arxiv.org/pdf/cond-mat/9706122#page=5)
+give the G₂ count. The [three-layer calculation](G2Shell.md) proves
+$18n-6$ at every positive radius.

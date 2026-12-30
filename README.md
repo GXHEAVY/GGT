@@ -101,6 +101,15 @@ rank. In finite rank a [diagram bound](GGT/Coxeter/WallCutoff.lean)
 gives a finite straightness test. With decidable equality and a suitable
 wall colouring, [two powers suffice to compute speed](GGT/Coxeter/StableEvaluator.lean).
 
+[Dyer, §1.3](https://arxiv.org/pdf/1108.5557#page=3) describes right weak
+order. The [rooted graph](Mathematics/ReflectionSides.md) recovers that
+order and the sides corresponding to each reflection, at any rank.
+
+[Gaetz and Gao, Proposition 5.1](https://escholarship.org/content/qt0hz0g20z/qt0hz0g20z.pdf#page=12)
+identifies the [right weak meet](Mathematics/CoxeterMedians.md) by intersecting
+left inversion sets for right-angled systems. We prove this via medians
+in the standard Cayley graph and check the failure of intersection in type A₂.
+
 [Antolín and Minasyan, Proposition 3.13](https://arxiv.org/pdf/1111.2448#page=11)
 describes parabolic normalisers. In right-angled systems we use the
 [single-generator case](GGT/Coxeter/Star.lean) to show that for each
@@ -150,6 +159,12 @@ points](Mathematics/WallpaperP4.md) explains the difference between counting gro
 elements and counting images of the origin. [`GGT.Examples.WallpaperP4`](GGT/Examples/WallpaperP4.lean)
 proves the translation subgroup has index four and both counts grow quadratically.
 
+[Tidmore, p. 1432](https://ems.press/content/serial-article-files/29893#page=4)
+recalls the grid arising from several slopes on a torus. For
+[four directions on the square lattice](Mathematics/SquareSlopes.md),
+the dual is a four-dimensional grid. In this example the wall distance
+can be arbitrarily large even across a single Schreier edge.
+
 ### Quasi-isometries and rank
 
 [Löh, Proposition 5.2.4 and Example 5.2.8](https://loeh.app.uni-regensburg.de/teaching/ggt_ss22/lecture_notes.pdf#page=139)
@@ -158,10 +173,57 @@ For groups with finite-index lattices of ranks `d` and `e`, a quasi-isometric
 embedding from the first to the second exists exactly when `d ≤ e`. A quasi-isometry
 exists exactly when `d = e`. This includes arbitrary finite generating families.
 
+[Nica, Example 4.12](https://msp.org/agt/2004/4-1/agt-v4-n1-p16-p.pdf#page=12)
+identifies the honeycomb dual with the cubic grid. Applying Löh's growth
+comparison to [the two layers](Mathematics/HoneycombRank.md) rules out
+every quasi-isometric embedding of the dual back into the honeycomb.
+This holds for every exact wall representation and basepoint.
+
 [Löh, Remark 4.1.12 and Definition 4.1.13](https://loeh.app.uni-regensburg.de/teaching/ggt_ss22/lecture_notes.pdf#page=99)
 describe [maps modulo finite distance](Mathematics/QuasiIsometry.md#when-do-maps-have-the-same-effect).
 In [QMet](GGT/Metric/QMet.lean) the invertible arrows are exactly the classes of
 quasi-isometries. Automorphisms give the quasi-isometry group.
+
+[Druţu and Kapovich, Lemma 9.28 and Proposition 9.32](https://www.math.ucdavis.edu/~kapovich/EPR/ggt.pdf#page=318)
+motivate [Rips complexes and close maps](Mathematics/RipsComplex.md).
+A coarse Lipschitz bound gives a simplicial map after changing scale.
+For two simplicial maps at distance at most $c$, increasing the
+target scale by $c$ makes the union of the images of each face a face.
+
+[Druţu and Kapovich, Definition 9.29 and Corollary 9.36](https://www.math.ucdavis.edu/~kapovich/EPR/ggt.pdf#page=318)
+lead to [coarse connectedness by chains](Mathematics/RipsChains.md)
+and its invariance under quasi-isometry. In
+[Exercise 9.40(2)](https://www.math.ucdavis.edu/~kapovich/EPR/ggt.pdf#page=321)
+a [bound on edges](Mathematics/EdgeBounds.md) controls distances
+from the graph metric to the given vertex metric. A three-vertex
+path shows why the same bound can fail in the reverse direction.
+
+[Druţu and Kapovich, Definition 8.94 and Example 8.95](https://www.math.ucdavis.edu/~kapovich/EPR/ggt.pdf#page=305)
+motivate the [two-point distortion test](Mathematics/Distortion.md).
+On the nonnegative ray the square root gives a quadratic value from
+zero and infinite two-point distortion at every positive radius.
+[Davis and Olshanskii, pp. 238–239](https://ems.press/content/serial-article-files/29732#page=2)
+explain the [linear lower bound for subgroup distortion](Mathematics/WordDistortion.md).
+It holds exactly for infinite subgroups of finitely generated groups
+when the subgroup is finitely generated. We compute the exact function
+for the standard inclusion of the Heisenberg centre.
+[Druţu and Kapovich, Proposition 8.98(4)](https://www.math.ucdavis.edu/~kapovich/EPR/ggt.pdf#page=306)
+motivates the [finite kernel test](Mathematics/QuotientDistortion.md).
+Multiplicative comparison fails precisely when a nontrivial subgroup
+maps to the identity. Affine comparison always holds.
+
+[Druţu and Kapovich, Lemma 8.63](https://www.math.ucdavis.edu/~kapovich/EPR/ggt.pdf#page=294)
+transport [quasi-actions](Mathematics/QuasiAction.md) across quasi-isometries.
+We prove preservation of metric properness and coboundedness and test
+translation followed by rounding on the integer line.
+For [Exercises 8.61–62](https://www.math.ucdavis.edu/~kapovich/EPR/ggt.pdf#page=294),
+[integer translations on the real line](Mathematics/QuasiActionClass.md)
+distinguish every element at each point, yet all represent the identity
+in the quasi-isometry group.
+[Definition 8.58 and Example 8.59](https://www.math.ucdavis.edu/~kapovich/EPR/ggt.pdf#page=293)
+lead to a [Rips face criterion](Mathematics/QuasiActionFaces.md).
+A single affine rule must work for the identity and every product.
+Translation by the square of the index fails this test.
 
 Use [`GGT.Metric.QuasiIsometry`](GGT/Metric/QuasiIsometry.lean) for metric spaces,
 [`GGT.Growth.QuasiIsometry`](GGT/Growth/QuasiIsometry.lean) for word growth and
@@ -261,6 +323,10 @@ compare two [root graphs](Mathematics/RootGraphs.md) on the same lattice.
 The A₂ graph has exactly 6n sites at each positive distance n. The G₂
 coordinate check uses Mathlib's twelve roots. [Tests](GGTTest/Crystallography/RootGraphs.lean)
 enumerate both graphs through radius five.
+[Bacher, de la Harpe and Venkov, Proposition 5(i)](https://aif.centre-mersenne.org/item/10.5802/aif.1689.pdf#page=31)
+give the G₂ length. A [three-layer count](Mathematics/G2Shell.md) proves the
+formula of [Baake and Grimm, p. 5](https://arxiv.org/pdf/cond-mat/9706122#page=5)
+for every positive distance n in G₂. There are 18n − 6 sites.
 
 [Inoue and Nakamura, Definition 2.2](https://alco.centre-mersenne.org/item/10.5802/alco.367.pdf)
 motivate the [periodic net model](Mathematics/PeriodicNets.md). The
@@ -268,6 +334,13 @@ motivate the [periodic net model](Mathematics/PeriodicNets.md). The
 vertex at its least distance, including sites in other translation orbits.
 [Graf and Porta, equation (7)](https://arxiv.org/pdf/1207.5989#page=6)
 supply the two-site honeycomb example.
+[Nakamura et al., Example 3.2](https://journals.iucr.org/a/issues/2021/02/00/pl5008/index.html)
+give the [coordination sequence](Mathematics/HoneycombShell.md).
+From any site there are exactly 3n sites at each positive distance n.
+[Jacko and Jendrol’, Theorem 1.1](https://www.lancaster.ac.uk/staff/jacko/publications/2005_JackoJendrol_hexagonal.pdf#page=2)
+give the distance chromatic numbers at one and two. We use
+[parity colours](Mathematics/HoneycombFaces.md) to show that the
+largest Rips faces at those scales have two and four sites respectively.
 
 ### Free groups
 
@@ -311,6 +384,256 @@ as many distinct outside neighbours. The [rank-two free tree](GGT/FreeGroup/Expa
 gives `k = 2`. Already at `k = 1`, the [matching example](Mathematics/Trees.md#can-two-copies-of-the-tree-fit-within-one-step)
 gives a bijection from two copies of the vertices onto one with displacement at most one.
 
+### Median graphs
+
+[Cashen, Definition 1.3.1, p. 179](https://www.mat.univie.ac.at/~cashen/Notes_on_Coxeter_groups.pdf#page=179)
+asks for a unique vertex on shortest routes between all three pairs.
+[Graph medians](Mathematics/Medians.md) explains why trees and their
+[Cartesian products](GGT/Metric/MedianProduct.lean) have this property.
+Given wall coordinates recovering distances in a connected graph,
+[`IsWallMap.isMedianGraph_iff`](GGT/Metric/WallMedian.lean) reduces existence
+to closure under coordinatewise majority. The [six-cycle](GGT/Examples/MedianCycle.lean)
+has exact wall distances but misses the majority of three alternate vertices.
+
+[Cashen, Propositions 1.3.21 and 1.3.23](https://www.mat.univie.ac.at/~cashen/Notes_on_Coxeter_groups.pdf#page=185)
+motivate [projection to nonempty convex sets](Mathematics/Gates.md) in median
+graphs. Gates are unique nearest points and projection is nonexpansive.
+An [embedding test](GGT/Metric/ProductEmbedding.lean) for maps into Cartesian
+products explains how a line can turn a corner in the grid and still
+preserve all distances.
+
+[Dress and Scharlau, §2, pp. 115–117](https://gdz.sub.uni-goettingen.de/download/pdf/PPN356261603_0034/PPN356261603_0034.pdf#page=125)
+give the argument for [projecting one gated set onto another](Mathematics/GateImage.md).
+On a connected graph three projections give the ambient gate to the image.
+Two suffice inside the target. A five-vertex example distinguishes the domains.
+This also yields [Cashen's boundary convexity lemma](https://www.mat.univie.ac.at/~cashen/Notes_on_Coxeter_groups.pdf#page=193)
+for halfspaces in median graphs.
+
+[Cashen, Lemmas 1.3.45–46](https://www.mat.univie.ac.at/~cashen/Notes_on_Coxeter_groups.pdf#page=193)
+identify [edges at a vertex](Mathematics/IncidentWalls.md) of a median graph
+with the minimal proper halfspaces containing that vertex.
+[Cashen, proof of Proposition 1.3.47](https://www.mat.univie.ac.at/~cashen/Notes_on_Coxeter_groups.pdf#page=195)
+shows how [opposite edges of squares](Mathematics/SquareWalls.md)
+recover the relation of crossing the same wall.
+
+[Behrstock, Hagen and Sisto, proof of Lemma 2.6](https://msp.org/gt/2017/21-3/gt-v21-n3-p06-p.pdf#page=15)
+identify the hyperplanes crossing the projected set. With exact wall
+coordinates [two projections suffice from any input](Mathematics/GateImageWalls.md)
+whenever both steps exist. The five-vertex graph admits no such coordinates.
+
+[Nica, §4](https://msp.org/agt/2004/4-1/agt-v4-n1-p16-p.pdf#page=7)
+motivates the [dual graph](Mathematics/WallDual.md) of consistent side
+choices differing finitely from a base vertex. For connected graphs
+with exact wall coordinates, the principal
+map preserves distance and the dual graph is median. The six-cycle
+acquires two opposite corners of a cube.
+
+[Behrstock, Hagen and Sisto, §2.1](https://msp.org/gt/2017/21-3/gt-v21-n3-p06-p.pdf#page=13)
+describe [the walls crossed to a gate](Mathematics/GateWalls.md). In a
+connected graph with exact wall coordinates, projection to a chosen side
+shows that the finite-change dual adds no vertices exactly when the graph is median.
+
+[Chen, Poulin, Tao and Tserunyan, Proposition 2.59](https://arxiv.org/pdf/2308.13010v2#page=19)
+motivate comparing [choices of sides with ends](Mathematics/WallEnds.md). In a
+locally finite median graph with exact wall coordinates, the consistent choices
+unrealised by vertices map onto the graph ends. The map is bijective exactly
+when each label has a finite set of vertices meeting all its crossing edges.
+
+[Ovchinnikov, Lemmas 5.1–5.2](https://arxiv.org/pdf/0704.0010#page=14)
+identify the cuts behind the coordinates. [Changing labels](Mathematics/BoundaryCoordinates.md)
+preserves consistent choices on a connected graph with exact wall maps.
+For boundary choices the comparison preserves finite sectors and, in a
+median graph, the associated ends.
+
+[Nica, §4](https://msp.org/agt/2004/4-1/agt-v4-n1-p16-p.pdf#page=7)
+counts complementary sides in pairs. On the same connected graph,
+changing exact labels and the base vertex gives an
+[isomorphism of the dual graphs](Mathematics/DualRelabel.md).
+It fixes the copy of the original graph and compares the two added
+corners for the six-cycle.
+
+[Nica, Example 4.12](https://msp.org/agt/2004/4-1/agt-v4-n1-p16-p.pdf#page=12)
+identifies the [honeycomb dual](Mathematics/HoneycombDual.md) with the
+cubic grid. We match the periodic moves to
+[Eppstein's two layers](https://arxiv.org/pdf/0807.2218#page=2) and
+prove the distance formula. For any finite number of coordinates
+at least three, the finite-change dual of the two layers recovers
+the entire integer grid.
+
+[Nica, Proposition 4.9](https://msp.org/agt/2004/4-1/agt-v4-n1-p16-p.pdf#page=10)
+gives generation by medians. In the [honeycomb dual](Mathematics/HoneycombOrbits.md)
+each grid point is a median of three nearest sites even though their distance
+from the point can be arbitrarily large. The coordinate sum classifies
+cell translation orbits.
+
+[Bandelt, Chepoi and Eppstein, after Proposition 6](https://arxiv.org/pdf/0905.4537#page=10)
+recall how two halfspaces at a time detect [median closure](Mathematics/MedianClosure.md).
+The criterion applies to infinite median graphs. In four coordinates we give
+an example requiring two rounds of medians.
+
+For [four slopes on the square lattice](Mathematics/SquareRadius.md),
+the same halfspace test bounds the distance needed to generate a given
+vertex. One triple attains the bound, but three nearest sites suffice
+only when the vertex is itself a site.
+
+[The proof of ten Cate's Proposition 3.1](https://arxiv.org/pdf/2609.08961#page=9)
+suggests how to combine pair witnesses. We compute the
+[sharp number of requests](Mathematics/MedianDepth.md) that can always
+be met after a given number of median rounds.
+[Bowditch, Example 11.5](https://bhbowditch.com/papers/median-algebras.pdf#page=113)
+identifies the [boundary of the cube](Mathematics/CubeEnd.md) with
+infinite subsets. The graph has one end when there are infinitely many
+labels. Meeting its components can miss whole sectors.
+
+[Bürger and Kurkofka, Part III, preprint Lemmas 3.5–3.6](https://arxiv.org/pdf/2004.00592#page=12)
+describe [contraction of finite connected sets](Mathematics/Contraction.md).
+It preserves ends, approach by subsets and domination, even in infinite
+degree. Combining the component tests with
+[Bowditch's Lemma 11.12.2](https://bhbowditch.com/papers/median-algebras.pdf#page=113)
+identifies [undominated ends](Mathematics/Undominated.md) as precisely
+those for which every approaching set meets all sectors of some
+boundary choice over the end in a median graph.
+
+[Fioravanti, proof of Lemma 4.17](https://arxiv.org/pdf/1708.01005#page=30),
+gives the halfspace rule for [projection at infinity](Mathematics/GateEnd.md).
+A nonprincipal image determines the same ambient end. In locally finite
+median graphs, every boundary choice stays nonprincipal exactly when
+[all gate fibres are finite](Mathematics/GateFibres.md).
+
+[Bürger and Kurkofka, Part I, §3](https://doi.org/10.1002/jgt.22706),
+describe dispersed sets. A gate fixes a [single end](Mathematics/LocalGate.md)
+exactly when no individual fibre approaches it. Compare
+[Lyons and Peres, Exercise 7.5](https://rdlyons.pages.iu.edu/prbtree/book_corr.pdf#page=259),
+for the [product test](Mathematics/FactorGate.md) and
+[Krön, Example 5](https://arxiv.org/pdf/math/0010033#page=12),
+for a precedent to the [star product](Mathematics/StarProduct.md).
+There a gate moves every vertex by at most one step and sends each
+nonprincipal choice to a nonprincipal choice. It fails to fix the
+unique vertex end.
+
+[Krön, §§5 and 7](https://arxiv.org/pdf/math/0010033#page=9) compares
+proper metric ends under quasi-isometry. We prove a bijection on
+[compatible components outside balls](Mathematics/BallEnd.md).
+A vertex end is [fixed by every bounded move](Mathematics/BallEscape.md)
+exactly when undominated. Compare [Bürger and Kurkofka I, Lemma 2.6](https://arxiv.org/pdf/2004.00594#page=6)
+for the ray criterion credited to Carmesin. The [star products and the
+complete graph](Mathematics/StarBall.md) show that a vertex end can have
+zero, one or two ball directions above it.
+
+[Genevois, proof of Proposition A.2](https://arxiv.org/pdf/1610.07791#page=54),
+relates wall choices to geodesic rays under countability assumptions.
+For median graphs with exact wall coordinates, the
+[map to ball directions](Mathematics/WallBall.md) has image exactly
+the directions containing [geodesic rays](Mathematics/Visible.md)
+from the basepoint, with no countability restriction.
+[Bandelt and van de Vel, Proposition 2.2](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1112/plms/s3-58.3.439#page=6),
+give the [simplex graph construction](Mathematics/Simplex.md).
+A [chain of growing cliques](Mathematics/CliqueChain.md) gives a
+median graph with a ball direction and no wall boundary.
+
+[Krön and Möller, Example 3.12](https://www.sciencedirect.com/science/article/pii/S0095895607001396/pdf#page=12),
+give a strip with a metric end and no quasi-geodesic. Compare two
+median graphs. The [interval cliques](Mathematics/CliqueSpeed.md)
+give a quasi-isometric embedding of the natural numbers reaching
+a direction with no geodesic from the empty clique. In the
+[layer example](Mathematics/Sublinear.md) a ball direction exists
+but every bounded-step sequence escaping all balls has sublinear
+distance from the root.
+
+[Seward, Lemma 3.1](https://arxiv.org/pdf/1104.1231#page=7),
+uses graph powers for Hamiltonian paths. We compare
+[adding selected edges](Mathematics/Shortcuts.md) with taking a
+[full graph power](Mathematics/GraphPower.md). A direction becomes
+geodesically visible after suitable bounded additions exactly when
+it admits a quasi-isometric ray. Full powers preserve geodesic
+visibility in both directions.
+
+[Buckley and Falk, §2](https://archive.maths.nuim.ie/staff/sbuckley/Papers/CAT0_natural.pdf#page=3),
+recall the assignment of ends to Gromov sequences.
+In [modular graphs](https://arxiv.org/pdf/1409.3892#page=23)
+with finite intervals, [Gromov sequences](Mathematics/ProductRay.md)
+reach exactly the directions with geodesic rays. Applying
+[Gouëzel's finite stability comparison](https://isa-afp.org/browser_info/current/AFP/Gromov_Hyperbolicity/outline.pdf#page=73)
+to successive prefixes gives [two-sided control of infinite rays](Mathematics/MorseRay.md)
+under a uniform thin-triangle bound. In particular quasi-isometries
+between hyperbolic median graphs preserve geodesic visibility.
+
+Following [Buckley and Falk](https://archive.maths.nuim.ie/staff/sbuckley/Papers/CAT0_natural.pdf#page=3),
+take the equivalence generated by joint divergence of mixed products.
+Each [Gromov boundary class](Mathematics/ProductBoundary.md) in a
+modular graph with finite intervals contains a geodesic ray from the
+basepoint. Compare [Buckley and Kokkendorff, Theorem 2.2(b)](https://mural.maynoothuniversity.ie/id/eprint/1571/1/SBFloyd.pdf#page=8).
+Using [Gouëzel's product comparison](https://isa-afp.org/browser_info/current/AFP/Gromov_Hyperbolicity/outline.pdf#page=105)
+as a guide, we show that [transport of boundary classes](Mathematics/BoundaryMap.md)
+under quasi-isometric embeddings into graphs with thin triangles
+commutes with taking ball directions.
+
+[Beyrer and Fioravanti's product formula](https://arxiv.org/pdf/1810.08087#page=18)
+counts shared separating labels. In any median graph with exact wall
+coordinates [wall choices map onto Gromov classes](Mathematics/WallClass.md).
+Compare [Oyakawa, Lemma 5.3](https://arxiv.org/pdf/2509.04613v2#page=21),
+for the hyperbolic case. With $C$-thin triangles,
+[choices in a common fibre](Mathematics/WallFibre.md) differ on at most
+$C$ labels. The fibre can still be infinite.
+
+For [Cashen's gates](https://www.mat.univie.ac.at/~cashen/Notes_on_Coxeter_groups.pdf#page=185)
+in graphs with uniformly thin triangles, [unbounded projection](Mathematics/GateSequence.md)
+of a Gromov sequence is equivalent to having a representative in
+the target. Under [Fioravanti's projection rule](https://arxiv.org/pdf/1708.01005#page=30)
+the same criterion detects [surviving wall choices](Mathematics/GateClass.md)
+in that class for median graphs with exact wall coordinates.
+
+For [quasiconvex subsets](Mathematics/Quasiconvex.md) in these
+hyperbolic graphs, a [detour estimate after Gouëzel](https://isa-afp.org/browser_info/current/AFP/Gromov_Hyperbolicity/outline.pdf#page=66)
+lets us test the class with [approximate nearest choices](Mathematics/CoarseProjection.md).
+Compare [Dey and Kapovich, Corollary 2.7](https://arxiv.org/pdf/2301.02354v3#page=11),
+for accumulation in hyperbolic groups. The [image comparison](Mathematics/LimitSet.md)
+for quasi-isometric embeddings into hyperbolic graphs applies to
+representatives in arbitrary subsets.
+
+[Minasyan, Lemma 9.1 after Swenson](https://www.personal.soton.ac.uk/am4x07/rs/pdfthesis.pdf#page=48),
+motivates a [common neighbourhood test](Mathematics/LimitIntersection.md)
+for two quasiconvex subsets. For quasiconvex subgroups in a
+hyperbolic Cayley graph with a finite generating family,
+[the intersection carries every common class](Mathematics/SubgroupLimit.md).
+See also [Short's intersection property as stated by Minasyan](https://www.personal.soton.ac.uk/am4x07/rs/pdfthesis.pdf#page=19)
+for quasiconvexity defined using every shortest path.
+
+In locally finite connected graphs a [Gromov subsequence
+and a ray](Mathematics/ProperRay.md) can be extracted from any
+unbounded sequence. See [Buckley and Kokkendorff, proofs of
+Theorems 2.1(b) and 2.2(b)](https://mural.maynoothuniversity.ie/id/eprint/1571/1/SBFloyd.pdf#page=12)
+and compare
+[Hull, Proposition 6.8](https://homepages.math.uic.edu/~mbhull/hyperbolic%20lecture%20notes.pdf#page=32).
+With uniformly thin triangles this gives a version of
+[Dey and Kapovich, Corollary 2.7](https://arxiv.org/pdf/2301.02354v3#page=11),
+for [arbitrary inputs](Mathematics/Accumulation.md).
+For quasiconvex subgroups of hyperbolic groups the criterion
+tests [infinite intersection](Mathematics/InfiniteIntersection.md)
+by unbounded projection of the first subgroup onto the second.
+
+[Bowditch, §15](https://msp.org/pjm/2018/293-1/pjm-v293-n1-p01-s.pdf#page=70),
+describes [coarse intersection](Mathematics/CoarseMeet.md) for two sets.
+We give a criterion for families and transport it under quasi-isometric
+embeddings for nonempty families. In finitely generated groups, compare
+[Mosher, Sageev and Whyte, Lemma 2.2](https://arxiv.org/pdf/math/0405237#page=16),
+for subgroups. For finitely many [left cosets](Mathematics/CosetIntersection.md)
+the intersection of their stabilisers represents the coarse intersection.
+Matching a nonempty finite family at finite Hausdorff distance preserves
+infinitude of that intersection.
+
+[Dixon, Examples 1 and 2](https://doi.org/10.1017/S0004972700034055)
+motivate an [intersection test](Mathematics/RootedMedians.md) for connected
+Cayley graphs with exact wall coordinates empty at the identity.
+In the dihedral group of order eight, the three reflections from Example 2
+give a cube. The generator list in Example 1(iii) gives an odd closed walk.
+
+[Ovchinnikov, Theorem 3.4](https://arxiv.org/pdf/0704.0010#page=9)
+supplies the idea for [recovering coordinates from edges](Mathematics/MedianTest.md).
+From exact neighbour lists and a root the tests decide whether a finite
+graph embeds isometrically in a cube and whether it is median.
+Every median graph, even an infinite one, admits these coordinates.
+
 ### Hyperbolicity and changes of generators
 
 [Gouëzel, pp. 59–60](https://isa-afp.org/browser_info/current/AFP/Gromov_Hyperbolicity/outline.pdf#page=59)
@@ -350,12 +673,29 @@ motivate [counting ends by finite cuts](Mathematics/Ends.md).
 induce bijections on Mathlib's graph ends. For any finite generating family,
 the [rank-one integer lattice](GGT/Examples/LineEnds.lean) has two ends and the
 [free group of finite rank at least two](GGT/FreeGroup/Ends.lean) has uncountably many.
+[Kurkofka and Pitz, §2.1](https://arxiv.org/pdf/2111.12670#page=4)
+give the [topology on ends](Mathematics/EndTopology.md). The bijections
+are homeomorphisms, a graph version of
+[Druţu and Kapovich, Proposition 9.18](https://www.math.ucdavis.edu/~kapovich/EPR/ggt.pdf#page=314).
+[Lyons and Peres, p. 242](https://rdlyons.pages.iu.edu/prbtree/book_corr.pdf#page=259)
+count infinite components after finite vertex deletions. For connected
+locally finite graphs [the supremum equals the end count](Mathematics/CountingEnds.md)
+with all infinite cardinalities identified, as in
+[Cameron, §9, p. 15](https://vlsicad.eecs.umich.edu/BK/SAUCY/papers/Cameron2001.pdf#page=15).
 
 [Woess, §21.A](https://math.bme.hu/~gabor/oktatas/SztoM/Woess.RWonInfinGrGp.pdf#page=246)
 motivates the [trichotomy for ends](Mathematics/Ends.md#how-many-ends-can-there-be).
 Infinite connected locally finite graphs with finitely many vertex orbits have
 [one, two or uncountably many ends](GGT/Ends/Hopf.lean). This includes Cayley
 graphs of infinite groups with a finite generating family.
+[Druţu and Kapovich, Theorem 9.22(1)](https://www.math.ucdavis.edu/~kapovich/EPR/ggt.pdf#page=315)
+gives the [Cantor space conclusion](Mathematics/CantorEnds.md) for groups.
+We prove it for connected locally finite graphs with finitely many
+vertex orbits and three distinct ends.
+For [branching trees](Mathematics/TreeCantor.md) we treat
+[Druţu and Kapovich, Exercise 9.21](https://www.math.ucdavis.edu/~kapovich/EPR/ggt.pdf#page=314)
+without a group action. It suffices that the tree be infinite and locally
+finite with degree at least three outside a finite set.
 
 [Lyons and Peres, Exercise 7.3 and Theorem 7.6](https://rdlyons.pages.iu.edu/prbtree/book_pb.pdf)
 motivate [counting disjoint cuts](Mathematics/EndExpansion.md). Under the same
@@ -433,6 +773,62 @@ define [q-normality](GGT/Ends/QNormal.lean). Our [HNN application](GGT/BassSerre
 gives one end when the base has one end and the associated subgroups
 are infinite, including [two distinct axes in the plane](GGTTest/BassSerre/Gluing.lean).
 
+[Martínez-Pedroza and Wise, Lemma 2.2](https://msp.org/agt/2011/11-1/agt-v11-n1-p12-s.pdf#page=5),
+prove that distinct vertices have finite common stabiliser in a
+fine graph with finite edge stabilisers. Keeping the edge assumption,
+[one finite interval](Mathematics/VertexStabilizers.md) suffices
+for its two distinct endpoints. Applied to
+[Yang's HNN tree, Theorem 4.10](https://faculty.bicmr.pku.edu.cn/~wyang/ggt/BassSerre.pdf#page=5),
+this gives a [converse](Mathematics/HNNOverlap.md). The base is
+q-normal exactly when the associated subgroup is infinite.
+For a one-ended base this also characterises one-ended extensions.
+
+[Abbott and Martínez-Pedroza, Lemma 4.6](https://arxiv.org/pdf/2404.16628#page=16),
+compare infinite intersections for quasi-isometries of pairs.
+For finitely generated groups a quasi-isometric embedding
+[preserves and reflects q-normality](Mathematics/QNormalMap.md)
+when every left coset of the chosen subgroup on either side has a
+match on the other. The distance bound may depend on the match.
+
+[Martínez-Pedroza and Sánchez Saldaña, Proposition 2.16](https://arxiv.org/pdf/2012.10494#page=8),
+compare the subgroups themselves for quasi-isometries of pairs.
+Under a quasi-isometric embedding between finitely generated groups,
+[a single matched pair of cosets](Mathematics/CosetGeometry.md)
+transfers finite generation and, when the subgroups are finitely
+generated, gives a quasi-isometry for their own word metrics.
+With matches covering both sides, a one-ended q-normal subgroup of
+the source therefore gives one end for the target group.
+
+[Mosher, Sageev and Whyte, Corollary 2.4](https://arxiv.org/pdf/math/0405237#page=17),
+identify [finite relative index](Mathematics/CoarseIndex.md) with coarse
+containment. [Conner and Mihalik, Corollary 2.4](https://cdn.vanderbilt.edu/t2-my/my-prd/wp-content/uploads/sites/3054/2019/01/Commensurated2.pdf#page=6),
+characterise commensuration by distances to cosets. To transfer it
+under a quasi-isometric embedding, covering the target cosets suffices.
+Using [Yang's two families of neighbours](https://faculty.bicmr.pku.edu.cn/~wyang/ggt/BassSerre.pdf#page=5),
+an [HNN base](Mathematics/HNNIndex.md) is commensurated exactly when
+both associated subgroups have finite index. Matching the endpoints
+of the standard edge in order tests finiteness of each index separately.
+
+[Abbott and Martínez-Pedroza, Theorem 3.9](https://arxiv.org/pdf/2404.16628#page=11),
+study finite index inside the commensurator. For a quasi-isometric
+embedding, suppose the source subgroup has this property and every
+target coset has a selected match. The target subgroup has it exactly
+when [each source coset has finitely many partners](Mathematics/MatchFibres.md).
+The horizontal inclusion in a product shows why this condition matters.
+
+[Hruska and Wise, Definition 4.1](https://msp.org/gt/2009/13-4/gt-v13-n4-p03-s.pdf#page=16),
+count cosets whose stabilisers have infinite common intersection
+or infinite intersections in pairs. Both [height and width](Mathematics/HeightWidth.md)
+scale exactly. In a fixed ambient group, passing to a subgroup of
+index $d$ multiplies each count by $d$.
+
+[Abbott and Martínez-Pedroza, Lemmas 5.4–5.6](https://arxiv.org/pdf/2404.16628#page=22),
+compare height and width by passing to commensurators. For a
+quasi-isometric embedding matching every coset on both sides,
+[the counts agree after dividing by the respective indices](Mathematics/HeightComparison.md)
+when both subgroups have finite index in their commensurators.
+Each match may have its own Hausdorff bound.
+
 [Forester, §4](https://math.ou.edu/~forester/papers/lattices10.pdf) describes
 the [Baumslag–Solitar tree](Mathematics/BaumslagSolitar.md). For nonzero
 integer exponents its degree is `|m| + |n|`. The group always has one end.
@@ -465,6 +861,16 @@ give the [geometric criterion](Mathematics/Doubling.md#the-geometric-criterion).
 For a nonempty transitive action of a finitely generated group,
 [nonamenability is equivalent to positive vertex expansion](GGT/Amenability/Geometric.lean)
 of its simple Schreier graph.
+
+[Druţu and Kapovich, Propositions 8.90–91](https://www.math.ucdavis.edu/~kapovich/EPR/ggt.pdf#page=303)
+compare [a finite set and its vertex boundary](Mathematics/Isoperimetry.md)
+in a Cayley graph. The [Correia and Troyanov count](https://arxiv.org/pdf/2308.15376#page=9)
+works with the inner or the outer vertex boundary. A ball of radius r with
+at least twice the size of the set gives a bound with factor 2r.
+[Druţu and Kapovich, Corollary 8.93](https://www.math.ucdavis.edu/~kapovich/EPR/ggt.pdf#page=304)
+gives [power and logarithmic bounds](Mathematics/BoundaryGrowth.md).
+Lower growth estimates suffice for both boundary conventions. Examples
+include the integral Heisenberg group and restricted wreath products.
 
 [Revised Proposition 38](https://arxiv.org/pdf/1603.04212#page=22)
 gives [quasi-isometry invariance of amenability](Mathematics/Doubling.md#quasi-isometry-invariance)
@@ -567,6 +973,11 @@ explain the role of hyperbolicity.
 gives [finiteness up to conjugacy](Mathematics/FiniteSubgroups.md). A single
 ball contains a conjugate of every finite subgroup. This bounds subgroup
 orders and the orders of torsion elements.
+The small orbit in the [proof of Proposition 7](https://nyjm.albany.edu/j/2002/8-1.pdf#page=4)
+suggests a [Rips face criterion](Mathematics/RipsFaces.md).
+For a word metric with four-point error $2\delta$ and any scale at least
+$4\delta+1$, the finite subgroups are exactly the setwise stabilisers of
+faces under left translation.
 
 ### Shortening words in hyperbolic groups
 

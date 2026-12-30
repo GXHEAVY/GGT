@@ -1,0 +1,41 @@
+{
+  "authors": [
+    "Brian H. Bowditch"
+  ],
+  "title": "Large-scale rigidity properties of the mapping class groups",
+  "year": 2018,
+  "venue": "Pacific Journal of Mathematics 293(1), 1–73",
+  "doi": "10.2140/pjm.2018.293.1",
+  "url": "https://msp.org/pjm/2018/293-1/pjm-v293-n1-p01-s.pdf",
+  "uses": [
+    {
+      "article": "Mathematics/CoarseMeet.md",
+      "location": "§15, pp. 68–69",
+      "role": "Order on sets up to finite distance. The vertex version uses a witness in each direction.",
+      "module": "GGT/Ends/CoarseContainment.lean",
+      "declarations": [
+        "CoarselyContained",
+        "CoarselyEqual"
+      ]
+    },
+    {
+      "article": "Mathematics/CoarseMeet.md",
+      "location": "§15, p. 69",
+      "role": "Stabilisation and preservation for pairs. We use greatest lower bounds for arbitrary nonempty families and compare the definitions for finite families.",
+      "module": "GGT/Ends/CoarseMeet.lean",
+      "declarations": [
+        "isCoarseIntersection_iff",
+        "IsCoarseIntersection.image"
+      ]
+    },
+    {
+      "article": "Mathematics/CosetIntersection.md",
+      "location": "§15, p. 69",
+      "role": "Apply preservation under embeddings to a finite nonempty family of matched cosets.",
+      "module": "GGT/Ends/IntersectionMap.lean",
+      "declarations": [
+        "coset_intersection_image"
+      ]
+    }
+  ]
+}

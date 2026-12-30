@@ -1,0 +1,42 @@
+{
+  "authors": [
+    "G. Christopher Hruska",
+    "Daniel T. Wise"
+  ],
+  "title": "Finiteness properties of cubulated groups",
+  "year": 2014,
+  "venue": "Compositio Mathematica 150(3), 453–506",
+  "doi": "10.1112/S0010437X13007112",
+  "url": "https://arxiv.org/pdf/1209.1074",
+  "uses": [
+    {
+      "article": "Mathematics/SquareSlopes.md",
+      "location": "Preprint v3, Construction 3.2(2), pp. 15–16",
+      "role": "Their condition concerns every point. With finitely many forms, checking one basepoint suffices because any two rows differ on only finitely many thresholds.",
+      "module": "GGT/Metric/IntegerSlopes.lean",
+      "declarations": [
+        "point",
+        "dualIso_point"
+      ]
+    },
+    {
+      "article": "Mathematics/SquareSlopes.md",
+      "location": "Preprint v3, Remark 3.5, p. 17",
+      "role": "Explains the finite-change restriction. The grid model here uses the component based at a group element.",
+      "module": "GGT/Metric/IntegerSlopes.lean",
+      "declarations": [
+        "dualIso",
+        "point"
+      ]
+    },
+    {
+      "article": "Mathematics/SquareSlopes.md",
+      "location": "Preprint v3, discussion after Proposition 3.8, p. 17",
+      "role": "Warns about duplicate walls. Our criterion tests preservation of threshold pairs and excludes repeated forms.",
+      "module": "GGT/Metric/IntegerSlopes.lean",
+      "declarations": [
+        "of_pairs"
+      ]
+    }
+  ]
+}

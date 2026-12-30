@@ -1,0 +1,22 @@
+{
+  "authors": [
+    "M. Hull"
+  ],
+  "title": "Hyperbolic groups",
+  "year": null,
+  "venue": "Lecture notes",
+  "doi": null,
+  "url": "https://homepages.math.uic.edu/~mbhull/hyperbolic%20lecture%20notes.pdf",
+  "uses": [
+    {
+      "article": "Mathematics/ProperRay.md",
+      "location": "Corollary 6.2 and proof of Proposition 6.8, pp. 31–32",
+      "role": "Diagonal selection on rays and segments in a proper hyperbolic space. Here unbounded input suffices for a Gromov subsequence in a locally finite connected graph.",
+      "module": "GGT/Ends/ProperRay.lean",
+      "declarations": [
+        "subsequence_ray",
+        "exists_ray_of_locallyFinite"
+      ]
+    }
+  ]
+}

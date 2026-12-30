@@ -1,0 +1,34 @@
+{
+  "authors": [
+    "Anthony Genevois"
+  ],
+  "title": "Contracting isometries of CAT(0) cube complexes and acylindrical hyperbolicity of diagram groups",
+  "year": 2020,
+  "venue": "Algebraic & Geometric Topology 20(1), 49–134. Locations refer to arXiv:1610.07791",
+  "doi": "10.2140/agt.2020.20.49",
+  "url": "https://arxiv.org/pdf/1610.07791",
+  "uses": [
+    {
+      "article": "Mathematics/WallBall.md",
+      "location": "Appendix A, assumption p. 53 and proof of Proposition A.2, pp. 54–55",
+      "role": "Infinitely many separating hyperplanes distinguish a nonprincipal choice. We select finite sectors outside balls without enumerating the labels.",
+      "module": "GGT/Ends/WallBall.lean",
+      "declarations": [
+        "infinite_diff",
+        "sector_outside",
+        "exists_ballEnd"
+      ]
+    },
+    {
+      "article": "Mathematics/Visible.md",
+      "location": "Appendix A, pp. 53–55, proof of Proposition A.2",
+      "role": "Realising a prescribed choice by a geodesic ray with countably many hyperplanes. Our ray need only lie in the same ball direction. No countability assumption is required.",
+      "module": "GGT/Ends/Visible.lean",
+      "declarations": [
+        "BallEnd.Visible",
+        "visible",
+        "exists_iff_visible"
+      ]
+    }
+  ]
+}

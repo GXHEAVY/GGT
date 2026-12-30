@@ -1,0 +1,22 @@
+{
+  "authors": [
+    "Kolja Knauer",
+    "Tilen Marc"
+  ],
+  "title": "On Tope Graphs of Complexes of Oriented Matroids",
+  "year": 2020,
+  "venue": "Discrete & Computational Geometry 63(2), 377–417",
+  "doi": "10.1007/s00454-019-00111-z",
+  "url": "https://www.ub.edu/comb/koljaknauer/topegraphs_rev2dcg.pdf",
+  "uses": [
+    {
+      "article": "Mathematics/GateImageWalls.md",
+      "location": "Author version of 28 May 2019, Lemma 4.6, p. 18",
+      "role": "Compare sign composition for a convex subgraph of a partial cube. We use the coordinate preservation rule for a single gate to an arbitrary set.",
+      "module": "GGT/Metric/GateImageWalls.lean",
+      "declarations": [
+        "IsGate.agree_of_cut"
+      ]
+    }
+  ]
+}

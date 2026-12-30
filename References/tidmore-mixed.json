@@ -1,0 +1,49 @@
+{
+  "authors": [
+    "Joseph Tidmore"
+  ],
+  "title": "Cocompact cubulations of mixed 3-manifolds",
+  "year": 2018,
+  "venue": "Groups, Geometry, and Dynamics 12(4), 1429–1460",
+  "doi": "10.4171/GGD/474",
+  "url": "https://ems.press/content/serial-article-files/29893",
+  "uses": [
+    {
+      "article": "Mathematics/SquareSlopes.md",
+      "location": "Introduction, p. 1432",
+      "role": "The torus example relates distinct slopes to independent grid directions. We give a criterion for threshold pairs on an additive group and identify the finite-change dual graph when the criterion holds.",
+      "module": "GGT/Metric/IntegerSlopes.lean",
+      "declarations": [
+        "IndependentPairs",
+        "pairs_iff",
+        "dualIso",
+        "dualIso_point",
+        "dist_point"
+      ]
+    },
+    {
+      "article": "Mathematics/SquareSlopes.md",
+      "location": "Introduction, p. 1432",
+      "role": "The same slope count motivates the four-direction example. We work with integer points and their coordinate cuts.",
+      "module": "GGT/Examples/SquareSlopes.lean",
+      "declarations": [
+        "forms",
+        "four_pairs",
+        "missing_values",
+        "fourIso"
+      ]
+    },
+    {
+      "article": "Mathematics/SquareRadius.md",
+      "location": "Introduction, p. 1432",
+      "role": "The torus example motivates our choice of sites in the four-grid. The distances and optimal witness radius are calculated here.",
+      "module": "GGT/Examples/SquareRadius.lean",
+      "declarations": [
+        "depth",
+        "radius",
+        "nearest",
+        "triple"
+      ]
+    }
+  ]
+}

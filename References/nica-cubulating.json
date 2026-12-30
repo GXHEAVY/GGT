@@ -1,0 +1,132 @@
+{
+  "authors": [
+    "Bogdan Nica"
+  ],
+  "title": "Cubulating spaces with walls",
+  "year": 2004,
+  "venue": "Algebraic & Geometric Topology 4(1), 297–309",
+  "doi": "10.2140/agt.2004.4.297",
+  "url": "https://msp.org/agt/2004/4-1/agt-v4-n1-p16-p.pdf",
+  "uses": [
+    {
+      "article": "Mathematics/GateWalls.md",
+      "location": "Corollary 4.10, p. 306",
+      "role": "Recovery of a discrete median algebra motivates the equivalence for any exact wall map in the finite-change component.",
+      "module": "GGT/Metric/DualGates.lean",
+      "declarations": [
+        "SimpleGraph.WallDual.principal_surjective",
+        "SimpleGraph.WallDual.surjective_iff",
+        "SimpleGraph.WallDual.principalIso"
+      ]
+    },
+    {
+      "article": "Mathematics/GateWalls.md",
+      "location": "§4, pp. 303–304",
+      "role": "The finite-change restriction on ultrafilters is tested by the forward tails of the integer line.",
+      "module": "GGT/Examples/LineOrientation.lean",
+      "declarations": [
+        "PeriodicLine.forward_consistent",
+        "PeriodicLine.forward_missing",
+        "PeriodicLine.forward_infinite"
+      ]
+    },
+    {
+      "article": "Mathematics/DualRelabel.md",
+      "location": "§4, pp. 303–304, before and including Lemma 4.3",
+      "role": "Count complementary sides in pairs. Our bijection uses the side selected by the first choice and works for infinite disagreements too.",
+      "module": "GGT/Metric/DualRelabel.lean",
+      "declarations": [
+        "bijOn_diff",
+        "diffEquiv",
+        "finite_diff_relabel",
+        "relabel_edgeSides"
+      ]
+    },
+    {
+      "article": "Mathematics/DualRelabel.md",
+      "location": "Proposition 4.11, p. 307",
+      "role": "Functoriality motivates the comparison. We prove a graph isomorphism in the special case of the identity between two exact coordinate systems, allowing different basepoints.",
+      "module": "GGT/Metric/DualRelabel.lean",
+      "declarations": [
+        "changeIso",
+        "changeIso_principal",
+        "dist_moveVertex"
+      ]
+    },
+    {
+      "article": "Mathematics/HoneycombDual.md",
+      "location": "§4, pp. 303–304 and Example 4.12, p. 308",
+      "role": "Consistency and independence in the honeycomb motivate a criterion for restricting rows without changing the dual graph.",
+      "module": "GGT/Metric/DualRestriction.lean",
+      "declarations": [
+        "realizesPairs_iff",
+        "RealizesPairs.iso",
+        "RealizesPairs.completion"
+      ]
+    },
+    {
+      "article": "Mathematics/HoneycombDual.md",
+      "location": "Example 4.12, p. 308",
+      "role": "We extend the three-coordinate comparison to any finite set of at least three axes and test failure of the pair condition on two axes.",
+      "module": "GGT/Metric/DiamondDual.lean",
+      "declarations": [
+        "realizesPairs",
+        "dualIso",
+        "not_realizesPairs_two"
+      ]
+    },
+    {
+      "article": "Mathematics/HoneycombDual.md",
+      "location": "Figure 3 and Example 4.12, p. 308",
+      "role": "Identifies the honeycomb dual with the cubic grid. Our isomorphism agrees with the explicit coordinates on original sites.",
+      "module": "GGT/Crystallography/HoneycombDual.lean",
+      "declarations": [
+        "dualIso",
+        "dualIso_principal"
+      ]
+    },
+    {
+      "article": "Mathematics/HoneycombDual.md",
+      "location": "Figure 3 and Example 4.12, p. 308",
+      "role": "The grid description motivates our explicit missing majority rows of one hexagon.",
+      "module": "GGT/Examples/HoneycombCorners.lean",
+      "declarations": [
+        "majority_A",
+        "majority_B",
+        "missing_corners",
+        "not_median"
+      ]
+    },
+    {
+      "article": "Mathematics/HoneycombOrbits.md",
+      "location": "Proposition 4.9, p. 306",
+      "role": "Gives generation by medians. For the two layers we realise every point by one median of three nearest points and prove matching pair bounds.",
+      "module": "GGT/Metric/DiamondHeight.lean",
+      "declarations": [
+        "pair_lower",
+        "nearest_triple",
+        "no_gate"
+      ]
+    },
+    {
+      "article": "Mathematics/HoneycombOrbits.md",
+      "location": "Example 4.12, p. 308",
+      "role": "We use the cubic grid model to classify translation orbits and compute the least distance between orbits.",
+      "module": "GGT/Crystallography/HoneycombOrbits.lean",
+      "declarations": [
+        "same_orbit",
+        "orbit_distance",
+        "nearest_distance"
+      ]
+    },
+    {
+      "article": "Mathematics/HoneycombRank.md",
+      "location": "Example 4.12, PDF p. 12",
+      "role": "Identifies the honeycomb dual with the cubic grid. We transport the obstruction by changing wall coordinates and basepoint.",
+      "module": "GGT/Crystallography/HoneycombRank.lean",
+      "declarations": [
+        "no_dual_embedding"
+      ]
+    }
+  ]
+}

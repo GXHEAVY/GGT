@@ -47,6 +47,9 @@ contributes twice to the sum of the two distances and cancels from the
 symmetric difference. In particular, if $W(x)$ is empty, the test is
 $W(y)\subseteq W(z)$.
 
+Applying the test to three intervals gives the [majority criterion](Medians.md#what-can-the-walls-tell-us).
+The six-cycle shows why an exact wall count alone cannot guarantee a median.
+
 ## Tree edges
 
 Choose a root and orient each edge away from it. Its positive side consists
@@ -59,6 +62,8 @@ with infinite degrees. On the integer line the vertices $-2$ and $3$ are
 separated by five edges for [every choice of root](../GGTTest/Tree/Walls.lean).
 
 ## Coxeter walls
+
+For the application to common prefixes see [right weak meets](CoxeterMedians.md).
 
 Take a Coxeter system with simple reflections $S$, and write $\ell$ for
 [Coxeter length](CoxeterLength.md). Use **right** steps $w\mapsto ws$

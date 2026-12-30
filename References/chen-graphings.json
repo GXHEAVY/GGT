@@ -1,0 +1,108 @@
+{
+  "authors": [
+    "Ruiyuan Chen",
+    "Antoine Poulin",
+    "Ran Tao",
+    "Anush Tserunyan"
+  ],
+  "title": "Tree-like graphings, wallings, and median graphings of equivalence relations",
+  "year": 2025,
+  "venue": "Forum of Mathematics, Sigma 13, e64",
+  "doi": "10.1017/fms.2025.22",
+  "url": "https://arxiv.org/pdf/2308.13010v2",
+  "uses": [
+    {
+      "article": "Mathematics/WallEnds.md",
+      "location": "Preprint v2, Corollary 2.21, p. 11",
+      "role": "Finite Helly for convex sets. We use successive gates to exhibit a common vertex.",
+      "module": "GGT/Ends/WallChoice.lean",
+      "declarations": [
+        "IsMedianGraph.finite_helly"
+      ]
+    },
+    {
+      "article": "Mathematics/WallEnds.md",
+      "location": "Preprint v2, §2.G, Definitions 2.56–2.57 and footnote 9, p. 18",
+      "role": "Motivates nonprincipal choices of sides. We construct an end using components after finite vertex deletions.",
+      "module": "GGT/Ends/WallChoice.lean",
+      "declarations": [
+        "Boundary",
+        "toEnd"
+      ]
+    },
+    {
+      "article": "Mathematics/WallEnds.md",
+      "location": "Preprint v2, Lemma 2.58, Proposition 2.59 and Remark 2.60, p. 19",
+      "role": "Compares compactifications for finite hyperplanes. Our set map separates the hypotheses and we prove necessity in locally finite graphs using the two endpoints of each escaping crossing edge.",
+      "module": "GGT/Ends/WallEnd.lean",
+      "declarations": [
+        "toEnd_injective",
+        "toEnd_surjective",
+        "same_end_of_escaping_edges",
+        "toEnd_bijective_iff"
+      ]
+    },
+    {
+      "article": "Mathematics/WallEnds.md",
+      "location": "Preprint v2, Proposition 2.59, p. 19",
+      "role": "We give a one-vertex cover for each edge label and specialise the set comparison to locally finite trees.",
+      "module": "GGT/Tree/WallEnds.lean",
+      "declarations": [
+        "finiteCrossingCover_edgeWalls",
+        "toEnd_bijective"
+      ]
+    },
+    {
+      "article": "Mathematics/WallEnds.md",
+      "location": "Preprint v2, Proposition 2.59, p. 19",
+      "role": "Our integer line example counts the threshold choices and separates the two directions.",
+      "module": "GGT/Examples/LineWallEnds.lean",
+      "declarations": [
+        "thresholdEnds_ne",
+        "card_boundary_thresholds"
+      ]
+    },
+    {
+      "article": "Mathematics/BoundaryCoordinates.md",
+      "location": "Preprint v2, Definition 2.57 and footnote 9, p. 18",
+      "role": "Gives the intrinsic model by convex orientations. We compare two coordinate systems by matching sectors, then show equality of the graph ends.",
+      "module": "GGT/Ends/BoundaryCoordinates.lean",
+      "declarations": [
+        "equiv",
+        "equiv_eq_iff",
+        "sector_of_chosen_subset",
+        "toEnd_equiv"
+      ]
+    },
+    {
+      "article": "Mathematics/MedianDepth.md",
+      "location": "Preprint v2, Corollary 2.21, p. 11",
+      "role": "Finite Helly for convex sets. We start with pair witnesses restricted to one nonempty set and bound the depth of a median expression.",
+      "module": "GGT/Metric/MedianDepth.lean",
+      "declarations": [
+        "IsMedianGraph.medianRound_helly"
+      ]
+    },
+    {
+      "article": "Mathematics/CubeEnd.md",
+      "location": "Preprint v2, §2.G, pp. 18–19",
+      "role": "Motivates the comparison with ends under a finite-hyperplane assumption. We use the associated end to locate generated vertices after any finite deletion without this assumption.",
+      "module": "GGT/Ends/SectorDepth.lean",
+      "declarations": [
+        "meets_component"
+      ]
+    },
+    {
+      "article": "Mathematics/CubeEnd.md",
+      "location": "Preprint v2, §2.G, Proposition 2.59, p. 19",
+      "role": "Motivates the comparison with ends. Our cube has infinite degree and lies outside the finite-hyperplane setting. A fresh coordinate bypasses any finite deletion.",
+      "module": "GGT/Ends/CubeEnd.lean",
+      "declarations": [
+        "mem_component",
+        "one_end",
+        "singleton_in_component",
+        "misses_some_sector"
+      ]
+    }
+  ]
+}

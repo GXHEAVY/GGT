@@ -1,0 +1,97 @@
+{
+  "authors": [
+    "Christopher H. Cashen"
+  ],
+  "title": "Notes on Coxeter groups",
+  "year": 2023,
+  "venue": "University of Vienna lecture notes, version of 31 October 2023",
+  "doi": null,
+  "url": "https://www.mat.univie.ac.at/~cashen/Notes_on_Coxeter_groups.pdf",
+  "uses": [
+    {
+      "article": "Mathematics/ReflectionSides.md",
+      "location": "Chapter 4, Definitions 1.2.16 and 1.2.19, Figure 3, pp. 102–103",
+      "role": "The wall orientation and conjugated crossing sequence supply the conventions and the dihedral example. The graph rows use the side opposite the positive side.",
+      "module": "GGT/Coxeter/ReflectionSides.lean",
+      "declarations": [
+        "CoxeterSystem.mem_inversions_iff_separated",
+        "CoxeterSystem.edgeSides_one"
+      ]
+    },
+    {
+      "article": "Mathematics/GateWalls.md",
+      "location": "Proposition 1.3.21, p. 185",
+      "role": "A gate to the newly requested halfspace realizes a consistent single change.",
+      "module": "GGT/Metric/DualGates.lean",
+      "declarations": [
+        "SimpleGraph.WallDual.principal_flip"
+      ]
+    },
+    {
+      "article": "Mathematics/GateWalls.md",
+      "location": "Proof of Proposition 1.3.36, pp. 194–195",
+      "role": "Compare extension along paths to all dual vertices. We use finite disagreement with a base row in place of the descending chain hypothesis.",
+      "module": "GGT/Metric/DualGates.lean",
+      "declarations": [
+        "SimpleGraph.WallDual.principal_surjective"
+      ]
+    },
+    {
+      "article": "Mathematics/GateSequence.md",
+      "location": "Definition 1.3.20, p. 185",
+      "role": "The gate identity gives the mixed product comparison and the criterion for a projected sequence to remain Gromov.",
+      "module": "GGT/Ends/GateSequence.lean",
+      "declarations": [
+        "product_le",
+        "dist_le_product",
+        "shares_iff_projected",
+        "projected_iff"
+      ]
+    },
+    {
+      "article": "Mathematics/GateImage.md",
+      "location": "Definition 1.3.43 and Lemma 1.3.44, pp. 192–193",
+      "role": "Internal boundary and its convexity in median graphs. We use the vertex set and deduce convexity from gated images, allowing empty and full sides.",
+      "module": "GGT/Metric/GateImage.lean",
+      "declarations": [
+        "innerBoundary",
+        "Connected.innerBoundary_eq_gateImage",
+        "IsHalfspace.innerBoundary_convex"
+      ]
+    },
+    {
+      "article": "Mathematics/IncidentWalls.md",
+      "module": "GGT/Metric/IncidentWalls.lean",
+      "location": "Definition 1.3.37 and Proposition 1.3.38, pp. 191–192",
+      "role": "Orient the unique separating wall of an edge. We use semicubes for existence and convexity for uniqueness.",
+      "declarations": [
+        "IsMedianGraph.semicube_halfspace",
+        "IsHalfspace.eq_semicube",
+        "IsMedianGraph.unique_halfspace"
+      ]
+    },
+    {
+      "article": "Mathematics/IncidentWalls.md",
+      "module": "GGT/Metric/IncidentWalls.lean",
+      "location": "Lemmas 1.3.45–46, pp. 193–194 and Definition 1.2.1, p. 174",
+      "role": "Identify incident edges with boundary sides and minimal proper halfspaces. Incomparability excludes trivial sides. Our converse takes a first step towards the opposite gate.",
+      "declarations": [
+        "IsHalfspace.gate_of_crossing",
+        "IsMedianGraph.bijOn_semicube",
+        "IsHalfspace.exists_semicube_subset",
+        "IsHalfspace.minimal_iff_mem_innerBoundary"
+      ]
+    },
+    {
+      "article": "Mathematics/SquareWalls.md",
+      "module": "GGT/Metric/SquareWalls.lean",
+      "location": "Proof of Proposition 1.3.47, p. 195",
+      "role": "Compare square moves and crossing a common wall on unordered edges. We use two gate inequalities along the boundary and stop at the graph statement.",
+      "declarations": [
+        "IsHalfspace.crossesCut_iff_of_eqvGen",
+        "IsHalfspace.eqvGen_of_crossing",
+        "IsMedianGraph.eqvGen_oppositeInSquare_iff"
+      ]
+    }
+  ]
+}

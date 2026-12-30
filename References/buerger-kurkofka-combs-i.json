@@ -1,0 +1,35 @@
+{
+  "authors": [
+    "Carl Bürger",
+    "Jan Kurkofka"
+  ],
+  "title": "Duality theorems for stars and combs I: Arbitrary stars and combs",
+  "year": 2022,
+  "venue": "Journal of Graph Theory 99(4), 525–554",
+  "doi": "10.1002/jgt.22706",
+  "url": "https://arxiv.org/pdf/2004.00594",
+  "uses": [
+    {
+      "article": "Mathematics/LocalGate.md",
+      "location": "§3, p. 538, preprint p. 12",
+      "role": "Dispersed sets have no end in their closure. We use the component condition at one end and prove the test for gate fibres.",
+      "module": "GGT/Ends/LocalGate.lean",
+      "declarations": [
+        "MapsEnd.not_approaches_fibre",
+        "IsGate.mapsEnd_iff_fibres"
+      ]
+    },
+    {
+      "article": "Mathematics/BallEscape.md",
+      "location": "Lemma 2.6, preprint pp. 6–7, attributed to Carmesin",
+      "role": "An undominated end in the closure of a connected subgraph has a representative ray in that subgraph. Apply this to the breadth-first tree of a ball. We use induction on the radius and finite separators in Lean.",
+      "module": "GGT/Ends/BallEscape.lean",
+      "declarations": [
+        "not_approaches_ball",
+        "escapesBalls_iff_undominated",
+        "undominated_iff_bounded",
+        "undominated_iff_one"
+      ]
+    }
+  ]
+}

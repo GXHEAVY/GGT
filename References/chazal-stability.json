@@ -1,0 +1,24 @@
+{
+  "authors": [
+    "Frédéric Chazal",
+    "Vin de Silva",
+    "Steve Oudot"
+  ],
+  "title": "Persistence stability for geometric complexes",
+  "year": 2014,
+  "venue": "Geometriae Dedicata 173, 193–214",
+  "doi": "10.1007/s10711-013-9937-z",
+  "url": "https://arxiv.org/pdf/1207.3885",
+  "uses": [
+    {
+      "article": "Mathematics/RipsComplex.md",
+      "module": "GGT/Metric/RipsComplex.lean",
+      "location": "arXiv:1207.3885, proof of Proposition 3.3 and §4.2.1, PDF pp. 5 and 7",
+      "role": "Unions of images as the test for contiguity and the closed Vietoris–Rips filtration. We apply this to close maps and use pairs for a finite distance criterion. No induced homology maps are asserted.",
+      "declarations": [
+        "finiteDistance_iff_ripsComplex",
+        "ripsComplex_union_image"
+      ]
+    }
+  ]
+}

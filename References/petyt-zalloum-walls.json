@@ -1,0 +1,22 @@
+{
+  "authors": [
+    "Harry Petyt",
+    "Abdul Zalloum"
+  ],
+  "title": "Constructing metric spaces from systems of walls",
+  "year": 2026,
+  "venue": "Mathematische Annalen 396, article 38. Appendix with Davide Spriano",
+  "doi": "10.1007/s00208-026-03534-1",
+  "url": "https://arxiv.org/pdf/2404.12057",
+  "uses": [
+    {
+      "article": "Mathematics/GateWalls.md",
+      "location": "Preprint p. 9, before Lemma 2.1",
+      "role": "Compare the descriptions of a cubical gate. We derive the condition for keeping a value at one label.",
+      "module": "GGT/Metric/GateWalls.lean",
+      "declarations": [
+        "SimpleGraph.IsGate.agree_iff"
+      ]
+    }
+  ]
+}

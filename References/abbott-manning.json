@@ -1,0 +1,22 @@
+{
+  "authors": [
+    "Carolyn R. Abbott",
+    "Jason F. Manning"
+  ],
+  "title": "Acylindrically hyperbolic groups and their quasi-isometrically embedded subgroups",
+  "year": 2024,
+  "venue": "Michigan Mathematical Journal 74, 357–402. Location in arXiv:2105.02333v2",
+  "doi": "10.1307/mmj/20216112",
+  "url": "https://arxiv.org/pdf/2105.02333",
+  "uses": [
+    {
+      "article": "Mathematics/MorseRay.md",
+      "location": "Theorem 2.5, p. 5",
+      "role": "Uniform control for existing quasi-geodesics with matching endpoints. Our graph proof constructs a ray and controls the second direction by radius.",
+      "module": "GGT/Ends/InfiniteMorse.lean",
+      "declarations": [
+        "infinite_morse"
+      ]
+    }
+  ]
+}

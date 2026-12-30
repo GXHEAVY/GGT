@@ -1,0 +1,21 @@
+{
+  "authors": [
+    "Sébastien Blachère"
+  ],
+  "title": "Word distance on the discrete Heisenberg group",
+  "year": 2003,
+  "venue": "Colloquium Mathematicum 95 (1), 21–36",
+  "doi": "10.4064/cm95-1-2",
+  "url": "https://www.impan.pl/shop/en/publication/transaction/download/product/87092",
+  "uses": [
+    {
+      "article": "Mathematics/WordDistortion.md",
+      "location": "Theorem 2.2, I.1, p. 23",
+      "role": "Compare the central length formula for positive exponents. The proof uses the existing rectangle area test in GGT.",
+      "module": "GGT/Examples/HeisenbergDistortion.lean",
+      "declarations": [
+        "central_wordDistortion"
+      ]
+    }
+  ]
+}

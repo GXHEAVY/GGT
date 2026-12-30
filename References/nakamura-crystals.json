@@ -1,0 +1,27 @@
+{
+  "authors": [
+    "Yusuke Nakamura",
+    "Ryotaro Sakamoto",
+    "Takafumi Mase",
+    "Junichi Nakagawa"
+  ],
+  "title": "Coordination sequences of crystals are of quasi-polynomial type",
+  "year": 2021,
+  "venue": "Acta Crystallographica Section A 77 (2), 138–148",
+  "doi": "10.1107/S2053273320016769",
+  "url": "https://journals.iucr.org/a/issues/2021/02/00/pl5008/index.html",
+  "uses": [
+    {
+      "article": "Mathematics/HoneycombShell.md",
+      "module": "GGT/Crystallography/HoneycombShell.lean",
+      "location": "Example 3.2, Figure 2",
+      "role": "The two cosets and the shell formula. We count from both site types by rotating triples in two adjacent layers.",
+      "declarations": [
+        "shellTriple",
+        "displacement_shell",
+        "shell_zero",
+        "shell_card"
+      ]
+    }
+  ]
+}

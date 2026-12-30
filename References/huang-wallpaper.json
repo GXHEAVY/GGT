@@ -1,0 +1,23 @@
+{
+  "authors": [
+    "Siqi Huang"
+  ],
+  "title": "Applications of Group Actions in Coloring Problems and Wallpaper Groups",
+  "year": 2025,
+  "venue": "MA thesis, University of California, Berkeley",
+  "doi": null,
+  "url": "https://digicoll.lib.berkeley.edu/record/313094/files/2025Spring_Huang_Siqi.pdf",
+  "uses": [
+    {
+      "article": "Mathematics/SquareSlopes.md",
+      "location": "§2.6, Case 2.6.1, PDF p. 34",
+      "role": "Supplies the p4 example with square lattice and quarter-turns. We choose the four forms and compare wall, grid and Schreier distances.",
+      "module": "GGT/Examples/SquareSlopes.lean",
+      "declarations": [
+        "coords_turn",
+        "distance_bounds",
+        "turn_distances"
+      ]
+    }
+  ]
+}

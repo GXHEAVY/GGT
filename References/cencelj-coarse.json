@@ -1,0 +1,36 @@
+{
+  "authors": [
+    "Matija Cencelj",
+    "Jerzy Dydak",
+    "Aleš Vavpetič",
+    "Žiga Virk"
+  ],
+  "title": "A combinatorial approach to coarse geometry",
+  "year": 2012,
+  "venue": "Topology and its Applications 159(3), 646–658",
+  "doi": "10.1016/j.topol.2011.10.012",
+  "url": "https://arxiv.org/pdf/0906.1372",
+  "uses": [
+    {
+      "article": "Mathematics/QuasiActionFaces.md",
+      "module": "GGT/Metric/QuasiActionFaces.lean",
+      "location": "arXiv:0906.1372, Definitions 4.8–4.9 and Example 4.10, p. 11",
+      "role": "Contiguity and comparing close maps after increasing scale. Our criterion uses a common affine scale change for every product.",
+      "declarations": [
+        "finiteDistance_id_iff_rips_union",
+        "quasiAction_iff_rips_union"
+      ]
+    },
+    {
+      "article": "Mathematics/RipsChains.md",
+      "module": "GGT/Metric/RipsChains.lean",
+      "location": "arXiv:0906.1372, Definition 1.1, p. 3, Corollary 6.3 and Proposition 6.4, p. 13",
+      "role": "Compare the graph at a fixed scale with chain connectivity. We use closed steps and prove an explicit bound for a coarsely dense map.",
+      "declarations": [
+        "proximityGraph_adj_iff",
+        "reachable_iff",
+        "connected_of_dense"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "authors": [
+    "Peter J. Cameron"
+  ],
+  "title": "Automorphisms of graphs",
+  "year": 2001,
+  "doi": null,
+  "venue": "April draft, Queen Mary, University of London",
+  "url": "https://vlsicad.eecs.umich.edu/BK/SAUCY/papers/Cameron2001.pdf",
+  "uses": [
+    {
+      "article": "Mathematics/CountingEnds.md",
+      "module": "GGT/Ends/Number.lean",
+      "location": "§9, p. 15, before Theorem 9.1",
+      "role": "Numerical equality for locally finite graphs with all infinite cardinalities identified. We work with compatible choices in connected locally finite graphs. The lower bound holds for any graph.",
+      "declarations": [
+        "card_end_le_endNumber",
+        "endNumber_eq_card"
+      ]
+    }
+  ]
+}

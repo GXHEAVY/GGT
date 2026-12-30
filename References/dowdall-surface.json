@@ -1,0 +1,25 @@
+{
+  "authors": [
+    "Spencer Dowdall",
+    "Matthew Gentry Durham",
+    "Chris Leininger",
+    "Jacob Russell",
+    "Alessandro Sisto"
+  ],
+  "title": "Hierarchically Hyperbolic Surface-by-surface Groups",
+  "year": 2026,
+  "venue": "Preprint, arXiv:2609.40240. Locations in the authors’ PDF",
+  "doi": null,
+  "url": "https://www.math.vanderbilt.edu/~dowdalsd/papers/HHG_surface-by-surface.pdf",
+  "uses": [
+    {
+      "article": "Mathematics/Quasiconvex.md",
+      "location": "Lemma 2.5, p. 6",
+      "role": "Quasiconvexity of the image under a quasi-isometric embedding into a hyperbolic graph. We reuse the graph Morse estimate.",
+      "module": "GGT/Ends/Quasiconvex.lean",
+      "declarations": [
+        "image"
+      ]
+    }
+  ]
+}

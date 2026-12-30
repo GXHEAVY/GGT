@@ -1,0 +1,26 @@
+{
+  "authors": [
+    "Rita Gitik",
+    "Mahan Mitra",
+    "Eliyahu Rips",
+    "Michah Sageev"
+  ],
+  "title": "Widths of subgroups",
+  "year": 1998,
+  "venue": "Transactions of the American Mathematical Society 350(1), 321–329",
+  "doi": "10.1090/S0002-9947-98-01792-9",
+  "url": "https://mathweb.tifr.res.in/~mahan/width.pdf",
+  "uses": [
+    {
+      "article": "Mathematics/HeightWidth.md",
+      "location": "Author manuscript, Definitions 0.1–0.3, p. 1",
+      "role": "Count essentially distinct conjugates. Invert right cosets to get our left cosets with the same conjugate stabilisers.",
+      "module": "GGT/GroupAction/HeightWidth.lean",
+      "declarations": [
+        "stabilizer_coset",
+        "HeightLE",
+        "WidthLE"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "authors": [
+    "Hans-Jürgen Bandelt",
+    "Victor Chepoi",
+    "David Eppstein"
+  ],
+  "title": "Combinatorics and geometry of finite and infinite squaregraphs",
+  "year": 2010,
+  "venue": "SIAM Journal on Discrete Mathematics 24(4), 1399–1440",
+  "doi": "10.1137/090760301",
+  "url": "https://arxiv.org/pdf/0905.4537",
+  "uses": [
+    {
+      "article": "Mathematics/MedianClosure.md",
+      "location": "Preprint v1, p. 10, paragraph following Proposition 6",
+      "role": "Gives the halfspace-pair characterization for general median graphs. We prove it via nearest generated points and express it in terms of a chosen wall map.",
+      "module": "GGT/Metric/MedianClosure.lean",
+      "declarations": [
+        "MedianClosure",
+        "MedianClosure.pair",
+        "MedianClosure.gate",
+        "IsWallMap.medianClosure_iff",
+        "IsMedianGraph.medianClosure_iff",
+        "WallDual.realizesPairs_iff_medianClosure"
+      ]
+    },
+    {
+      "article": "Mathematics/MedianClosure.md",
+      "location": "Preprint v1, p. 10, example preceding Proposition 6",
+      "role": "A squaregraph example requires a second round. Our separate example uses binary rows in the four-grid and the general halfspace test.",
+      "module": "GGT/Examples/MedianRounds.lean",
+      "declarations": [
+        "generated",
+        "no_single"
+      ]
+    },
+    {
+      "article": "Mathematics/SquareRadius.md",
+      "location": "Preprint v1, p. 10, paragraph following Proposition 6",
+      "role": "Necessity in the pair test gives two lower bounds even for iterated medians. We match both by an explicit triple.",
+      "module": "GGT/Examples/SquareRadius.lean",
+      "declarations": [
+        "radius_le",
+        "least_radius",
+        "nearest_triple_iff"
+      ]
+    },
+    {
+      "article": "Mathematics/CubeEnd.md",
+      "location": "Preprint v1, p. 10, paragraph following Proposition 6",
+      "role": "The halfspace-pair criterion gives the necessary condition for reaching all sectors. We combine it with a finite round bound for sufficiency.",
+      "module": "GGT/Ends/SectorDepth.lean",
+      "declarations": [
+        "PairWitnesses",
+        "pairWitnesses_iff"
+      ]
+    }
+  ]
+}

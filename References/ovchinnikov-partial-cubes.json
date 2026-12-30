@@ -1,0 +1,111 @@
+{
+  "authors": [
+    "Sergei Ovchinnikov"
+  ],
+  "title": "Partial cubes: structures, characterizations, and constructions",
+  "year": 2008,
+  "venue": "Discrete Mathematics 308(23), 5597–5621",
+  "doi": "10.1016/j.disc.2007.10.025",
+  "url": "https://arxiv.org/pdf/0704.0010",
+  "uses": [
+    {
+      "article": "Mathematics/ReflectionSides.md",
+      "location": "Preprint Theorem 3.4, (iii) ⇒ (i), pp. 9–10",
+      "role": "Use a side of each cut as a coordinate. The comparison proves that replacing labels by these sets preserves realization of pair intersections.",
+      "module": "GGT/Metric/WallLabels.lean",
+      "declarations": [
+        "SimpleGraph.IsWallMap.labelSide_mem_iff",
+        "SimpleGraph.IsWallMap.edgeSides_eq_image",
+        "SimpleGraph.IsWallMap.edgeSides_inter_iff"
+      ]
+    },
+    {
+      "article": "Mathematics/ReflectionSides.md",
+      "location": "Preprint Theorem 3.4, (iii) ⇒ (i), pp. 9–10",
+      "role": "Specialize the side comparison to left inversions. Realizability of the intersection is the same for the graph rows.",
+      "module": "GGT/Coxeter/ReflectionSides.lean",
+      "declarations": [
+        "CoxeterSystem.edgeSides_inter_one_iff"
+      ]
+    },
+    {
+      "article": "Mathematics/BoundaryCoordinates.md",
+      "location": "Preprint §5, Proposition 5.1 and Lemmas 5.1–5.2, pp. 14–15",
+      "role": "Supplies removal of constant labels, unordered semicube partitions and a crossing for each active label. We compare arbitrary exact rows, retaining constants and allowing infinite rows.",
+      "module": "GGT/Metric/WallRelabel.lean",
+      "declarations": [
+        "IsWallMap.exists_crossing",
+        "chosen_relabel",
+        "relabel_relabel"
+      ]
+    },
+    {
+      "article": "Mathematics/BoundaryCoordinates.md",
+      "location": "Preprint §8, p. 34, formula for opposite semicubes",
+      "role": "Fixes the orientation when crossing an edge adds a label. Our transfer preserves vertices and composes through intermediate coordinates.",
+      "module": "GGT/Metric/WallRelabel.lean",
+      "declarations": [
+        "relabel_vertex",
+        "relabel_trans"
+      ]
+    },
+    {
+      "article": "Mathematics/MedianDepth.md",
+      "location": "Preprint, §2, pp. 2–3, Definition 2.1 and (2.1)",
+      "role": "Defines the cube on finite subsets and its metric. We verify the graph distance and median operation.",
+      "module": "GGT/Metric/FiniteSupportCube.lean",
+      "declarations": [
+        "graph",
+        "distance",
+        "walls",
+        "median_iff",
+        "median"
+      ]
+    },
+    {
+      "article": "Mathematics/MedianDepth.md",
+      "location": "Preprint, §2, pp. 2–3",
+      "role": "Provides the example on which counting label occurrences gives a sharp bound. The calculation of each round is ours.",
+      "module": "GGT/Metric/FiniteSupportCube.lean",
+      "declarations": [
+        "weight",
+        "sparse",
+        "round_iff"
+      ]
+    },
+    {
+      "article": "Mathematics/CubeEnd.md",
+      "location": "Preprint, §2, pp. 2–3",
+      "role": "Supplies the graph on finite subsets. We use it to compare singletons with the vertices of weight at most two.",
+      "module": "GGT/Ends/CubeEnd.lean",
+      "declarations": [
+        "singletons",
+        "missing_sector"
+      ]
+    },
+    {
+      "article": "Mathematics/GateEnd.md",
+      "location": "Preprint, Example 6.1 and Corollary 6.1, p. 17",
+      "role": "Disjoint coordinate families give a wall map on the product. We also project arbitrary rows towards products of nonempty sets.",
+      "module": "GGT/Ends/WallProduct.lean",
+      "declarations": [
+        "sumRow",
+        "productWalls",
+        "IsWallMap.boxProd",
+        "sumRow_mem_range",
+        "Consistent.boxProd",
+        "gateRow_product"
+      ]
+    },
+    {
+      "article": "Mathematics/GateEnd.md",
+      "location": "Preprint, Example 6.1, p. 17",
+      "role": "Applied to the two threshold families in the axial grid.",
+      "module": "GGT/Examples/GridGateEnd.lean",
+      "declarations": [
+        "gridWalls",
+        "gridWalls_exact"
+      ]
+    }
+  ]
+}

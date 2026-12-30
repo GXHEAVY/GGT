@@ -1,0 +1,56 @@
+{
+  "authors": [
+    "Jason Behrstock",
+    "Mark F. Hagen",
+    "Alessandro Sisto"
+  ],
+  "title": "Hierarchically hyperbolic spaces, I: Curve complexes for cubical groups",
+  "year": 2017,
+  "venue": "Geometry & Topology 21(3), 1731–1804",
+  "doi": "10.2140/gt.2017.21.1731",
+  "url": "https://msp.org/gt/2017/21-3/gt-v21-n3-p06-p.pdf",
+  "uses": [
+    {
+      "article": "Mathematics/GateWalls.md",
+      "location": "§2.1, p. 1743",
+      "role": "The hyperplanes crossed on projecting to a convex subcomplex are precisely the separating hyperplanes. We use exact labels and a pointwise gate, then count the labels.",
+      "module": "GGT/Metric/GateWalls.lean",
+      "declarations": [
+        "SimpleGraph.IsWallMap.isGate_iff",
+        "SimpleGraph.IsGate.dist_eq_forcedWalls"
+      ]
+    },
+    {
+      "article": "Mathematics/GateWalls.md",
+      "location": "§2.1, p. 1743",
+      "role": "The eight-cycle tests the limit of the cubical gate description for a convex set in a graph with an exact wall map.",
+      "module": "GGT/Examples/GateCycle.lean",
+      "declarations": [
+        "GateCycle.convex",
+        "GateCycle.nearest",
+        "GateCycle.forced",
+        "GateCycle.no_gate"
+      ]
+    },
+    {
+      "article": "Mathematics/GateImageWalls.md",
+      "location": "Proof of Lemma 2.6, pp. 1745–1746",
+      "role": "Hyperplanes crossing the projection cross both sets. For graph labels the converse uses gate existence from the source into the target.",
+      "module": "GGT/Metric/GateImageWalls.lean",
+      "declarations": [
+        "wallCuts",
+        "IsWallMap.cuts_of_gateImage",
+        "IsWallMap.cuts_gateImage_iff"
+      ]
+    },
+    {
+      "article": "Mathematics/GateImageWalls.md",
+      "location": "Proof of Lemma 2.6, pp. 1745–1746",
+      "role": "We apply the two-step consequence of the crossing rule to exclude exact wall coordinates on the five-vertex example.",
+      "module": "GGT/Examples/GateOrder.lean",
+      "declarations": [
+        "no_wallMap"
+      ]
+    }
+  ]
+}

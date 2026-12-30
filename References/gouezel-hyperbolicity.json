@@ -1,0 +1,101 @@
+{
+  "authors": [
+    "Sébastien Gouëzel"
+  ],
+  "title": "Gromov Hyperbolicity",
+  "year": 2018,
+  "venue": "Archive of Formal Proofs. Locations in the proof outline",
+  "doi": null,
+  "url": "https://isa-afp.org/browser_info/current/AFP/Gromov_Hyperbolicity/outline.pdf",
+  "uses": [
+    {
+      "article": "Mathematics/MorseRay.md",
+      "location": "§11, pp. 68–74",
+      "role": "Finite Morse stability. We apply the graph version to every finite prefix and deduce divergence of products.",
+      "module": "GGT/Ends/MorseRay.lean",
+      "declarations": [
+        "gromovSequence_of_prefixes",
+        "visible_iff_quasiVisible",
+        "visible_iff_of_quasiIsometry"
+      ]
+    },
+    {
+      "article": "Mathematics/MorseRay.md",
+      "location": "§11, pp. 73–74",
+      "role": "The two-sided finite estimate applied to paths through chosen vertices gives uniform control on the infinite ray.",
+      "module": "GGT/Ends/InfiniteMorse.lean",
+      "declarations": [
+        "of_close",
+        "radial_bound",
+        "infinite_morse"
+      ]
+    },
+    {
+      "article": "Mathematics/BoundaryMap.md",
+      "location": "§16, pp. 105–106",
+      "role": "Comparison of Gromov products. We transfer joint divergence by integer thresholds and finite stability on shortest walks.",
+      "module": "GGT/Ends/ProductMap.lean",
+      "declarations": [
+        "near_of_low_product",
+        "sharesProducts_iff_of_embedding"
+      ]
+    },
+    {
+      "article": "Mathematics/BoundaryMap.md",
+      "location": "§16, pp. 106–109",
+      "role": "Boundary extension, composition and homeomorphism for geodesic Gromov-hyperbolic spaces. We prove set-level transport for graphs and its compatibility with ball directions.",
+      "module": "GGT/Ends/BoundaryMap.lean",
+      "declarations": [
+        "map",
+        "map_injective",
+        "map_eq_of_close",
+        "map_comp",
+        "map_bijective",
+        "mapsBallEnd",
+        "naturality"
+      ]
+    },
+    {
+      "article": "Mathematics/GateSequence.md",
+      "location": "§10, p. 66, dist-along-quasiconvex",
+      "role": "An approximate gate inequality for nearest projections. Here we use exact gates and the hyperbolic product bound to derive a criterion by unboundedness.",
+      "module": "GGT/Ends/GateSequence.lean",
+      "declarations": [
+        "shares_of_represented",
+        "represented_iff_unbounded"
+      ]
+    },
+    {
+      "article": "Mathematics/Quasiconvex.md",
+      "location": "§10, pp. 65–66, dist-along-quasiconvex",
+      "role": "One geodesic per pair and a detour estimate for nearest points. We allow an additive error in the minimisation and round the product to a vertex threshold.",
+      "module": "GGT/Ends/Quasiconvex.lean",
+      "declarations": [
+        "IsQuasiconvex",
+        "IsNearMinimizer",
+        "detour",
+        "near_diameter"
+      ]
+    },
+    {
+      "article": "Mathematics/CoarseProjection.md",
+      "location": "§10, p. 66, dist-along-quasiconvex",
+      "role": "The detour inequality motivates the bounds relating projection distances and Gromov products.",
+      "module": "GGT/Ends/CoarseProjection.lean",
+      "declarations": [
+        "escapes_of_represented",
+        "shares_of_represented"
+      ]
+    },
+    {
+      "article": "Mathematics/LimitSet.md",
+      "location": "§16, pp. 105–109",
+      "role": "Boundary maps and invariance under bounded perturbations motivate the comparison of ambient sequence classes.",
+      "module": "GGT/Ends/LimitSet.lean",
+      "declarations": [
+        "of_near",
+        "represented_image_iff"
+      ]
+    }
+  ]
+}

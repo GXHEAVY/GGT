@@ -55,19 +55,22 @@ namespace HNN
 
 open HNNExtension
 
-theorem nontrivial_ends {A B : Subgroup G} (φ : A ≃* B) [Finite A]
-    (P : Group.Generators (HNNExtension G A B φ) ι) :
-    Nontrivial (mulCayley (Set.range P.val)).end := by
+theorem finite_adj_stabilizer {A B : Subgroup G} (φ : A ≃* B) [Finite A]
+    (u v : Vertex φ) (huv : (graph φ).Adj u v) :
+    Finite (stabilizer (HNNExtension G A B φ) (u, v)) := by
   have : Finite B := Finite.of_equiv _ φ.toEquiv
   have : Finite (B.map (of : G →* HNNExtension G A B φ)) :=
     ((Set.toFinite (B : Set G)).image _).to_subtype
-  apply (stable_translates φ).nontrivial_ends (isTree φ) _ P
-  intro u v huv
   obtain ⟨g, hg⟩ := exists_edge φ (e := s(u, v)) huv
   apply finite_pair_stabilizer u v g (B.map of)
   intro k hu hv
   rw [← fixes_edge_iff, ← map_edge, hg, Sym2.map_mk]
   exact congrArg₂ Sym2.mk hu hv
+
+theorem nontrivial_ends {A B : Subgroup G} (φ : A ≃* B) [Finite A]
+    (P : Group.Generators (HNNExtension G A B φ) ι) :
+    Nontrivial (mulCayley (Set.range P.val)).end :=
+  (stable_translates φ).nontrivial_ends (isTree φ) (finite_adj_stabilizer φ) P
 
 end HNN
 

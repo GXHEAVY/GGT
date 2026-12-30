@@ -1,0 +1,24 @@
+{
+  "authors": [
+    "Roland Bacher",
+    "Pierre de la Harpe",
+    "Boris Venkov"
+  ],
+  "title": "Séries de croissance et polynômes d’Ehrhart associés aux réseaux de racines",
+  "year": 1999,
+  "venue": "Annales de l’Institut Fourier 49(3), 727–762",
+  "doi": "10.5802/aif.1689",
+  "url": "https://aif.centre-mersenne.org/item/10.5802/aif.1689.pdf",
+  "uses": [
+    {
+      "article": "Mathematics/G2Shell.md",
+      "location": "Proposition 5(i), pp. 755–756",
+      "role": "G₂ word length as the ceiling of one third of the largest pair sum of absolute coordinates in the sum-zero plane. We also use the equivalent scaled A₂ length.",
+      "module": "GGT/Crystallography/G2Length.lean",
+      "declarations": [
+        "g2_length",
+        "g2_length_pair_sums"
+      ]
+    }
+  ]
+}

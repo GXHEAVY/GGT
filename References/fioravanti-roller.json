@@ -1,0 +1,90 @@
+{
+  "authors": [
+    "Elia Fioravanti"
+  ],
+  "title": "Roller boundaries for median spaces and algebras",
+  "year": 2020,
+  "venue": "Algebraic & Geometric Topology 20(3), 1325–1370",
+  "doi": "10.2140/agt.2020.20.1325",
+  "url": "https://arxiv.org/pdf/1708.01005",
+  "uses": [
+    {
+      "article": "Mathematics/GateEnd.md",
+      "location": "Preprint v4, Lemma 4.8, pp. 26–27 and Theorem 4.14(3), p. 29",
+      "role": "Gives the completion of a gated subset and the identification with its closure. We use consistent rows and finite tests for nonempty convex sets of vertices.",
+      "module": "GGT/Ends/GateEnd.lean",
+      "declarations": [
+        "gateRow_finite",
+        "gateRow_consistent",
+        "gateRow_eq_vertex",
+        "gateRow_fixed_iff"
+      ]
+    },
+    {
+      "article": "Mathematics/GateEnd.md",
+      "location": "Preprint v4, proof of Lemma 4.17(2), p. 30",
+      "role": "Gives the halfspace rule for projection. The comparison of ambient graph ends uses our finite-cut argument when the image remains nonprincipal.",
+      "module": "GGT/Ends/GateEnd.lean",
+      "declarations": [
+        "gateRow",
+        "agree_gateRow",
+        "gateRow_vertex",
+        "toEnd_gateRow"
+      ]
+    },
+    {
+      "article": "Mathematics/GateEnd.md",
+      "location": "Preprint v4, Theorem 4.14(3), p. 29",
+      "role": "We calculate the images of three square-grid directions under projection to the horizontal axis.",
+      "module": "GGT/Examples/GridGateEnd.lean",
+      "declarations": [
+        "project_north",
+        "project_east",
+        "project_northEast",
+        "same_end"
+      ]
+    },
+    {
+      "article": "Mathematics/GateFibres.md",
+      "location": "Preprint v4, proof of Lemma 4.17(2), p. 30",
+      "role": "Its projection rule gives the row calculation. We relate absence of principal images of boundary choices to finiteness of gate fibres in locally finite median graphs.",
+      "module": "GGT/Ends/GateFibres.lean",
+      "declarations": [
+        "gateRow_notMem_iff"
+      ]
+    },
+    {
+      "article": "Mathematics/LocalGate.md",
+      "location": "Proof of Lemma 4.17(2), preprint p. 30",
+      "role": "Rule for a gate on the completion. We detect a principal image by the sectors meeting a fibre, then compare the result with approach to a graph end.",
+      "module": "GGT/Ends/LocalGate.lean",
+      "declarations": [
+        "gateRow_eq_iff_adherent",
+        "nonprincipal_of_mapsEnd",
+        "mapsEnd_iff_nonprincipal"
+      ]
+    },
+    {
+      "article": "Mathematics/WallBall.md",
+      "location": "Proof of Lemma 4.17(2), preprint p. 30",
+      "role": "Gate rule on halfspaces. We show that a nonprincipal image gives the same direction outside balls and also test gate maps on whole components.",
+      "module": "GGT/Ends/BallGate.lean",
+      "declarations": [
+        "IsGate.mem_of_far",
+        "IsGate.mapsBallEnd_iff",
+        "toBallEnd_gateRow"
+      ]
+    },
+    {
+      "article": "Mathematics/GateClass.md",
+      "location": "Theorem 4.14(3), p. 29 and proof of Lemma 4.17(2), p. 30",
+      "role": "The gate to a closure acts on halfspaces. We compare finite tests for adherence with representatives in a subset and use the rule on labels for convex sets.",
+      "module": "GGT/Ends/GateClass.lean",
+      "declarations": [
+        "represented_iff_adherent",
+        "toGromov_gateRow",
+        "gateRow_notMem_iff_represented"
+      ]
+    }
+  ]
+}

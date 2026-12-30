@@ -45,6 +45,9 @@ indices land on the appropriate inverse translates.
 
 ## Why the axis is unique
 
+The tree hypothesis matters here. See the [grid translation](Gates.md#does-an-isometric-image-have-to-be-convex)
+for an automorphism with the same displacement on every parallel line.
+
 Let $a$ be the nearest vertex on this line to a vertex $v$. It exists by the
 [projection theorem](Trees.md), since the line is convex. The nearest vertex
 to $gv$ is $ga$. Write $r=d(v,a)$. Both cross distances $d(v,ga)$ and

@@ -1,0 +1,33 @@
+{
+  "authors": [
+    "Matthew Dyer"
+  ],
+  "title": "On the Weak Order of Coxeter Groups",
+  "year": 2019,
+  "venue": "Canadian Journal of Mathematics 71(2), 299–336",
+  "doi": "10.4153/CJM-2017-059-0",
+  "url": "https://arxiv.org/pdf/1108.5557",
+  "uses": [
+    {
+      "article": "Mathematics/ReflectionSides.md",
+      "location": "Preprint §1.3, p. 3",
+      "role": "The length and inclusion criteria for right weak order give the comparison with rooted distances and recovered rows.",
+      "module": "GGT/Coxeter/ReflectionSides.lean",
+      "declarations": [
+        "CoxeterSystem.weakPrefix_iff_edgeSides",
+        "CoxeterSystem.weakPrefix_iso_iff"
+      ]
+    },
+    {
+      "article": "Mathematics/ReflectionSides.md",
+      "location": "Preprint equations (4.1.1) and (4.1.2), p. 15",
+      "role": "Specialize the reflection inversion cocycle to a right step. The graph test tracks the changed reflection.",
+      "module": "GGT/Coxeter/ReflectionSides.lean",
+      "declarations": [
+        "CoxeterSystem.changed_reflection",
+        "CoxeterSystem.mem_step_semicube",
+        "CoxeterSystem.reflectionSide_injective"
+      ]
+    }
+  ]
+}

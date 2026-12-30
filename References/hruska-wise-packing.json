@@ -1,0 +1,25 @@
+{
+  "authors": [
+    "G. Christopher Hruska",
+    "Daniel T. Wise"
+  ],
+  "title": "Packing subgroups in relatively hyperbolic groups",
+  "year": 2009,
+  "venue": "Geometry & Topology 13(4), 1945–1988",
+  "doi": "10.2140/gt.2009.13.1945",
+  "url": "https://msp.org/gt/2009/13-4/gt-v13-n4-p03-s.pdf",
+  "uses": [
+    {
+      "article": "Mathematics/HeightWidth.md",
+      "location": "Definition 4.1, p. 1960",
+      "role": "Left cosets and the all-pairs convention for width. We record all natural upper bounds and check the finite subgroup case.",
+      "module": "GGT/GroupAction/HeightWidth.lean",
+      "declarations": [
+        "HeightLE",
+        "WidthLE",
+        "WidthLE.heightLE",
+        "widthLE_of_finite"
+      ]
+    }
+  ]
+}

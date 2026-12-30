@@ -1,0 +1,50 @@
+{
+  "authors": [
+    "Stephen M. Buckley",
+    "Kurt Falk"
+  ],
+  "title": "Natural maps between CAT(0) boundaries",
+  "year": 2013,
+  "venue": "New York Journal of Mathematics 19, 13–22. Locations in the authors’ PDF",
+  "doi": null,
+  "url": "https://archive.maths.nuim.ie/staff/sbuckley/Papers/CAT0_natural.pdf",
+  "uses": [
+    {
+      "article": "Mathematics/ProductRay.md",
+      "location": "§2, pp. 3–4",
+      "role": "The joint Gromov product test and assignment of an end to each sequence. We use graph components outside integer balls and prove agreement for related sequences before quotienting.",
+      "module": "GGT/Ends/ProductEnd.lean",
+      "declarations": [
+        "SharesProducts",
+        "IsGromovSequence",
+        "sharesProducts_iff",
+        "mem_of_product",
+        "exists_ballEnd",
+        "ballEnd_eq"
+      ]
+    },
+    {
+      "article": "Mathematics/ProductRay.md",
+      "location": "§2, pp. 3–4",
+      "role": "We recover a geodesic in the same direction when medians exist and intervals are finite.",
+      "module": "GGT/Ends/ProductRay.lean",
+      "declarations": [
+        "extract_ray",
+        "visible",
+        "visible_iff_gromov"
+      ]
+    },
+    {
+      "article": "Mathematics/ProductBoundary.md",
+      "location": "§2, pp. 3–4",
+      "role": "Generated equivalence of Gromov sequences. On graphs with thin triangles we also prove the direct criterion.",
+      "module": "GGT/Ends/ProductBoundary.lean",
+      "declarations": [
+        "GromovSeq",
+        "GromovBoundary",
+        "sound",
+        "exact_iff"
+      ]
+    }
+  ]
+}

@@ -71,6 +71,8 @@ example {V : Type*} {D : SimpleGraph V} [D.LocallyFinite] (h : D.IsTree)
 
 ## Where three paths meet
 
+For the corresponding projection in a median graph see [gates](Gates.md).
+
 Let $[x,y]$ be the set of vertices on shortest paths from $x$ to $y$.
 In a tree there is exactly one simple path between them. Going by way of
 a third vertex and erasing detours must recover this same path. Hence
@@ -105,6 +107,8 @@ $$
 $$
 
 In this example it is one. The formula includes repeated endpoints.
+The [median graph theorem](Medians.md#start-with-a-tree-and-a-grid)
+extends the meeting point construction to Cartesian products of trees.
 
 ## A distance test that distinguishes the tree from a lattice
 

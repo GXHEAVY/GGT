@@ -1,0 +1,106 @@
+{
+  "authors": [
+    "Bernhard Krön"
+  ],
+  "title": "End compactifications in non-locally-finite graphs",
+  "year": 2001,
+  "venue": "Mathematical Proceedings of the Cambridge Philosophical Society 131(3), 427–443. Location in arXiv:math/0010033v2",
+  "doi": "10.1017/S0305004101005321",
+  "url": "https://arxiv.org/pdf/math/0010033",
+  "uses": [
+    {
+      "article": "Mathematics/StarProduct.md",
+      "location": "Example 5, Figure 5d, preprint p. 12",
+      "role": "An integer chain of infinite cliques separates vertex ends from proper metric ends. Our median example uses stars and computes only finite-vertex-cut ends.",
+      "module": "GGT/Examples/StarProduct.lean",
+      "declarations": [
+        "no_end",
+        "no_boundary",
+        "project_boundary",
+        "dominates_center",
+        "displacement",
+        "ends_differ"
+      ]
+    },
+    {
+      "article": "Mathematics/BallEnd.md",
+      "location": "§5 and Theorem 5, case 1 of the proof, pp. 9 and 11 in the preprint",
+      "role": "Bounded cuts and nested components motivate our compatible selections. We compare with finite deletions directly, leaving the identification with metric rays separate.",
+      "module": "GGT/Ends/BallEnd.lean",
+      "declarations": [
+        "BallEnd",
+        "LiesOver",
+        "exists_liesOver",
+        "toEnd"
+      ]
+    },
+    {
+      "article": "Mathematics/BallEnd.md",
+      "location": "§7, Theorem 6, preprint p. 13",
+      "role": "Homeomorphism theorem for proper metric ends. We prove a set bijection for compatible components using the graph metric and our affine quasi-isometry bounds.",
+      "module": "GGT/Ends/BallMap.lean",
+      "declarations": [
+        "MapsBallEnd",
+        "exists_mapsBallEnd_of_embedding",
+        "exists_ballEnds_equiv"
+      ]
+    },
+    {
+      "article": "Mathematics/BallEscape.md",
+      "location": "§5, preprint p. 9",
+      "role": "Metric rays leave every bounded set. Here an entire component selected after some finite deletion must avoid each given ball.",
+      "module": "GGT/Ends/BallEscape.lean",
+      "declarations": [
+        "EscapesBalls",
+        "exists_tracks_iff",
+        "unique_of_escapesBalls",
+        "bijective_toEnd"
+      ]
+    },
+    {
+      "article": "Mathematics/StarBall.md",
+      "location": "Example 5, Figures 5a and 5d, preprint p. 12",
+      "role": "Precedent for the countable clique and a chain of infinite cliques. We compare finite and ball cuts and substitute Cartesian products of stars with the line and the square grid.",
+      "module": "GGT/Examples/StarBall.lean",
+      "declarations": [
+        "no_ballEnds_complete",
+        "complete_one_end",
+        "complete_not_surjective",
+        "star_equiv",
+        "star_card",
+        "star_not_injective",
+        "grid_star_unique"
+      ]
+    },
+    {
+      "article": "Mathematics/WallBall.md",
+      "location": "Preprint Theorem 5, case 1 of the proof, p. 11",
+      "role": "Nested components of complements of balls. We use wall sectors to choose them and compare the resulting direction with a vertex end.",
+      "module": "GGT/Ends/WallBall.lean",
+      "declarations": [
+        "toBallEnd",
+        "toEnd_toBallEnd",
+        "exists_toBallEnd"
+      ]
+    },
+    {
+      "article": "Mathematics/Sublinear.md",
+      "location": "Proof of Theorem 5, case 1, preprint p. 11",
+      "role": "Nested components outside balls. We construct them using an explicit overlap condition on finite cliques.",
+      "module": "GGT/Ends/Overlap.lean",
+      "declarations": [
+        "ofOverlap"
+      ]
+    },
+    {
+      "article": "Mathematics/Shortcuts.md",
+      "location": "Theorem 6, preprint p. 13",
+      "role": "Invariance of proper metric ends. We use compatible components and prove that admitting a quasi-isometric ray is invariant under the induced correspondence.",
+      "module": "GGT/Ends/QuasiVisible.lean",
+      "declarations": [
+        "MapsBallEnd.quasiVisible",
+        "MapsBallEnd.quasiVisible_iff"
+      ]
+    }
+  ]
+}

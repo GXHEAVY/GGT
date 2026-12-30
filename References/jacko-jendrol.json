@@ -1,0 +1,25 @@
+{
+  "authors": [
+    "Peter Jacko",
+    "Stanislav Jendrol’"
+  ],
+  "title": "Distance Coloring of the Hexagonal Lattice",
+  "year": 2005,
+  "venue": "Discussiones Mathematicae Graph Theory 25(1–2), 151–166",
+  "doi": "10.7151/dmgt.1269",
+  "url": "https://www.lancaster.ac.uk/staff/jacko/publications/2005_JackoJendrol_hexagonal.pdf",
+  "uses": [
+    {
+      "article": "Mathematics/HoneycombFaces.md",
+      "module": "GGT/Crystallography/HoneycombFaces.lean",
+      "location": "Lancaster PDF, Theorem 1.1(i–ii), p. 2, §3, p. 4, Lemmas 4.7–4.8, p. 11 and discussion after Lemma 4.12, p. 15",
+      "role": "Distance chromatic numbers at one and two and the four-site lower bound. We use a parity colouring in cell coordinates to bound Rips faces.",
+      "declarations": [
+        "chromatic_one",
+        "chromatic_two",
+        "starAt_face",
+        "card_le_at_two"
+      ]
+    }
+  ]
+}

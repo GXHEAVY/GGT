@@ -1,0 +1,52 @@
+{
+  "authors": [
+    "Jonas Beyrer",
+    "Elia Fioravanti"
+  ],
+  "title": "Cross ratios and cubulations of hyperbolic groups",
+  "year": 2022,
+  "venue": "Mathematische Annalen 384, 1547–1592. Location in arXiv:1810.08087",
+  "doi": "10.1007/s00208-021-02330-3",
+  "url": "https://arxiv.org/pdf/1810.08087",
+  "uses": [
+    {
+      "article": "Mathematics/MorseRay.md",
+      "location": "Proposition 2.8, preprint p. 16",
+      "role": "Combinatorial rays from CAT(0) rays in finite-dimensional cube complexes. Our comparison of geodesic and quasi-isometric visibility is a graph argument.",
+      "module": "GGT/Ends/MorseRay.lean",
+      "declarations": [
+        "visible_iff_quasiVisible"
+      ]
+    },
+    {
+      "article": "Mathematics/WallClass.md",
+      "location": "§2.4, preprint p. 18",
+      "role": "Counting common separating hyperplanes. For vertices we use majority coordinates to identify the finite set counted by the Gromov product.",
+      "module": "GGT/Ends/CommonWalls.lean",
+      "declarations": [
+        "common_count",
+        "common_bound",
+        "Samples"
+      ]
+    },
+    {
+      "article": "Mathematics/WallClass.md",
+      "location": "§2.4, preprint p. 18",
+      "role": "Common separating labels force large products. We combine finite requests to compare samples in the generated equivalence.",
+      "module": "GGT/Ends/WallClass.lean",
+      "declarations": [
+        "toGromov_eq_of_infinite",
+        "toGromov_eq_of_finite"
+      ]
+    },
+    {
+      "article": "Mathematics/WallFibre.md",
+      "location": "Corollary 3.12, preprint p. 24 and standing assumptions on p. 20",
+      "role": "Topological comparison in the locally finite finite-dimensional case. We prove a criterion for equality of classes as sets, allowing infinite degrees.",
+      "module": "GGT/Ends/WallFibre.lean",
+      "declarations": [
+        "toGromov_eq_iff"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "authors": [
+    "Yves Cornulier",
+    "Pierre de la Harpe"
+  ],
+  "title": "Metric Geometry of Locally Compact Groups",
+  "year": 2016,
+  "venue": "EMS Tracts in Mathematics 25",
+  "doi": "10.4171/166",
+  "url": "https://arxiv.org/pdf/1403.3796",
+  "uses": [
+    {
+      "article": "Mathematics/CosetGeometry.md",
+      "location": "arXiv:1403.3796v4, Proposition 3.B.9(1)–(2), pp. 74–75",
+      "role": "Coarse equivalence between large-scale geodesic spaces implies quasi-isometry. For groups we bound differences along a shortest word.",
+      "module": "GGT/Metric/FiniteDifferences.lean",
+      "declarations": [
+        "word_bound",
+        "isQuasiIsometry"
+      ]
+    }
+  ]
+}

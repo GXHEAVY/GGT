@@ -1,0 +1,31 @@
+{
+  "authors": [
+    "Jesse Peterson",
+    "Andreas Thom"
+  ],
+  "title": "Group cocycles and the ring of affiliated operators",
+  "year": 2011,
+  "venue": "Inventiones Mathematicae 185, 561–592",
+  "doi": "10.1007/s00222-011-0310-2",
+  "url": "https://math.vanderbilt.edu/peters10/petersonthom.pdf",
+  "uses": [
+    {
+      "article": "Mathematics/QNormalMap.md",
+      "location": "§5.1, pp. 578–579",
+      "role": "Generating condition and infinitude convention. Nonempty chains retain the latter even in a group with just one element.",
+      "module": "GGT/Ends/OverlapChain.lean",
+      "declarations": [
+        "isQNormal_iff_chains"
+      ]
+    },
+    {
+      "article": "Mathematics/VertexStabilizers.md",
+      "location": "§5.1, Lemma 5.2, p. 579",
+      "role": "Compare the weak q-normality criterion for countable discrete groups. The fixed point result uses only the generating condition for q-normality.",
+      "module": "GGT/GroupAction/VertexStabilizers.lean",
+      "declarations": [
+        "fixed_of_qNormal"
+      ]
+    }
+  ]
+}

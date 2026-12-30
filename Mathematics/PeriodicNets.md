@@ -35,7 +35,9 @@ open Honeycomb
 ```
 
 The counts are $1,3,6,9,12,15$. These [finite checks](../GGTTest/Crystallography/Honeycomb.lean)
-include the centre. They do not establish a linear formula at every radius.
+include the centre. [Nakamura et al., Example 3.2](https://journals.iucr.org/a/issues/2021/02/00/pl5008/index.html)
+give the general formula. A [separate count](HoneycombShell.md) proves
+it from either site type for every radius.
 
 ## Why is the count exact?
 

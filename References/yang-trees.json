@@ -1,0 +1,35 @@
+{
+  "authors": [
+    "Wenyuan Yang"
+  ],
+  "title": "Notes on Geometric Group Theory",
+  "year": null,
+  "venue": "Lecture notes, Groups acting on trees",
+  "doi": null,
+  "url": "https://faculty.bicmr.pku.edu.cn/~wyang/ggt/BassSerre.pdf",
+  "uses": [
+    {
+      "article": "Mathematics/HNNOverlap.md",
+      "location": "§4.4, Theorem 4.10, pp. 24–25",
+      "role": "HNN tree and conjugate edge stabilisers. For the edge from gG to gtG use the conjugate of the target associated subgroup.",
+      "module": "GGT/BassSerre/Splitting.lean",
+      "declarations": [
+        "finite_adj_stabilizer"
+      ]
+    },
+    {
+      "article": "Mathematics/HNNIndex.md",
+      "location": "§4.4, Theorem 4.10, pp. 24–25",
+      "role": "Read the initial and terminal relative indices from the two families of neighbours. Apply the comparison of matched stabilisers to the two endpoints.",
+      "module": "GGT/BassSerre/HNNIndex.lean",
+      "declarations": [
+        "comap_stabilizer_forward",
+        "comap_stabilizer_backward",
+        "relIndex_forward",
+        "relIndex_reverse",
+        "indices_iff_of_edge_matches",
+        "indices_iff_of_base_matches"
+      ]
+    }
+  ]
+}

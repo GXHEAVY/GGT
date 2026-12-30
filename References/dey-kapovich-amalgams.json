@@ -1,0 +1,64 @@
+{
+  "authors": [
+    "Subhadip Dey",
+    "Michael Kapovich"
+  ],
+  "title": "Klein–Maskit combination theorem for Anosov subgroups: Amalgams",
+  "year": 2025,
+  "venue": "Journal für die reine und angewandte Mathematik 819, 1–43. Locations in arXiv:2301.02354v3",
+  "doi": "10.1515/crelle-2024-0080",
+  "url": "https://arxiv.org/pdf/2301.02354v3",
+  "uses": [
+    {
+      "article": "Mathematics/GateSequence.md",
+      "location": "§2.5, Lemma 2.6 and Corollary 2.7, pp. 10–11",
+      "role": "Unbounded nearest projections detect accumulation in a quasiconvex limit set in a hyperbolic group. Here the input is a Gromov sequence and the subset is gated in a graph of possibly infinite degree.",
+      "module": "GGT/Ends/GateSequence.lean",
+      "declarations": [
+        "represented_iff_unbounded",
+        "projected_iff"
+      ]
+    },
+    {
+      "article": "Mathematics/CoarseProjection.md",
+      "location": "§2.5, Lemma 2.6 and Corollary 2.7, pp. 10–11",
+      "role": "Projection detects accumulation in a quasiconvex limit set for hyperbolic groups. Here the input is Gromov and projection can vary by a fixed additive error in the minimum distance.",
+      "module": "GGT/Ends/CoarseProjection.lean",
+      "declarations": [
+        "represented_iff_unbounded",
+        "projected_iff",
+        "shares_of_represented"
+      ]
+    },
+    {
+      "article": "Mathematics/LimitSet.md",
+      "location": "§2.5, pp. 10–11",
+      "role": "Compare accumulation in the boundary. We use existence of representatives in an arbitrary subset and include a criterion for quasiconvex images.",
+      "module": "GGT/Ends/LimitSet.lean",
+      "declarations": [
+        "represented_image_iff",
+        "projected_image_iff"
+      ]
+    },
+    {
+      "article": "Mathematics/Accumulation.md",
+      "location": "§2.5, Corollary 2.7, p. 11",
+      "role": "Unbounded nearest projections detect accumulation for arbitrary sequences in hyperbolic groups. We allow a fixed error and use local finiteness.",
+      "module": "GGT/Ends/Accumulation.lean",
+      "declarations": [
+        "AccumulatesIn",
+        "accumulates_iff",
+        "common_iff_unbounded"
+      ]
+    },
+    {
+      "article": "Mathematics/InfiniteIntersection.md",
+      "location": "Corollary 2.7 and proof of Proposition 2.14, pp. 11 and 18",
+      "role": "Disjoint limit sets bound projections in the amalgam argument. Here use a fixed additive error and test for infinite subgroup intersection.",
+      "module": "GGT/Ends/InfiniteIntersection.lean",
+      "declarations": [
+        "infinite_inf_iff_unbounded"
+      ]
+    }
+  ]
+}

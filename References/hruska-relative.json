@@ -1,0 +1,21 @@
+{
+  "authors": [
+    "G. Christopher Hruska"
+  ],
+  "title": "Relative hyperbolicity and relative quasiconvexity for countable groups",
+  "year": 2010,
+  "venue": "Algebraic & Geometric Topology 10. Locations in arXiv:0801.4596v3",
+  "doi": "10.2140/agt.2010.10.1807",
+  "url": "https://arxiv.org/pdf/0801.4596",
+  "uses": [
+    {
+      "article": "Mathematics/SubgroupLimit.md",
+      "location": "Proposition 9.4, pp. 34–35",
+      "role": "Proximity to intersections for left cosets and proper left invariant metrics. Here we use subgroups and finite word balls.",
+      "module": "GGT/Ends/SubgroupLimit.lean",
+      "declarations": [
+        "near_inf"
+      ]
+    }
+  ]
+}

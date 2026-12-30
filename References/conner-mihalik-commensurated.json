@@ -1,0 +1,42 @@
+{
+  "authors": [
+    "Greg Conner",
+    "Michael Mihalik"
+  ],
+  "title": "Commensurated subgroups and ends of groups",
+  "year": 2013,
+  "venue": "Journal of Group Theory 16(1), 107–139",
+  "doi": "10.1515/jgt-2012-0035",
+  "url": "https://cdn.vanderbilt.edu/t2-my/my-prd/wp-content/uploads/sites/3054/2019/01/Commensurated2.pdf",
+  "uses": [
+    {
+      "article": "Mathematics/CoarseIndex.md",
+      "location": "Author manuscript, Corollary 2.4, p. 6. Compare arXiv:0912.5357, Corollary 5, p. 5.",
+      "role": "Finite Hausdorff distance to a left coset detects the commensurator. The earlier version uses the term quasi-normal.",
+      "module": "GGT/Ends/CoarseIndex.lean",
+      "declarations": [
+        "coarselyEqual_coset_iff"
+      ]
+    },
+    {
+      "article": "Mathematics/CoarseIndex.md",
+      "location": "Author manuscript, Corollary 2.4, p. 6",
+      "role": "Apply the criterion to pairs of cosets with independent bounds. Coverage of the target suffices for forward transfer.",
+      "module": "GGT/Ends/CommensuratorMap.lean",
+      "declarations": [
+        "commensurator_eq_top_of_target_matches",
+        "commensurator_eq_top_of_source_matches",
+        "commensurator_eq_top_iff_of_matches"
+      ]
+    },
+    {
+      "article": "Mathematics/HNNIndex.md",
+      "location": "Author manuscript, Lemma 3.9, p. 13",
+      "role": "Sufficient condition for an ascending HNN extension. Compare our equivalence for arbitrary associated subgroups, with the stable letter chosen to conjugate the domain onto the image.",
+      "module": "GGT/BassSerre/HNNIndex.lean",
+      "declarations": [
+        "commensurator_base_iff"
+      ]
+    }
+  ]
+}

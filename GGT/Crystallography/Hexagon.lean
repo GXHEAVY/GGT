@@ -49,10 +49,10 @@ open Multiplicative
 theorem point_inj (x y u v : ℤ) : point x y = point u v ↔ x = u ∧ y = v := by
   simp [point]
 
-private theorem point_mul (x y u v : ℤ) :
+theorem point_mul (x y u v : ℤ) :
     point x y * point u v = point (x + u) (y + v) := rfl
 
-private theorem point_inv (x y : ℤ) : (point x y)⁻¹ = point (-x) (-y) := rfl
+theorem point_inv (x y : ℤ) : (point x y)⁻¹ = point (-x) (-y) := rfl
 
 /-- A₂ balls are intersections of three strips. -/
 theorem a2_le (x y : ℤ) (n : ℕ) :

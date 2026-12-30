@@ -1,0 +1,79 @@
+{
+  "authors": [
+    "Clara Löh"
+  ],
+  "title": "Geometric Group Theory",
+  "year": 2022,
+  "venue": "Lecture notes, Universität Regensburg, summer semester 2022",
+  "doi": null,
+  "url": "https://loeh.app.uni-regensburg.de/teaching/ggt_ss22/lecture_notes.pdf",
+  "uses": [
+    {
+      "article": "Mathematics/HoneycombOrbits.md",
+      "location": "Proposition 4.1.10, PDF p. 97",
+      "role": "Quasi-density criterion. The specific inclusion preserves distances but fails coarse density. We allow radius zero in the criterion.",
+      "module": "GGT/Crystallography/HoneycombOrbits.lean",
+      "declarations": [
+        "coords_dist",
+        "not_quasiIsometry"
+      ]
+    },
+    {
+      "article": "Mathematics/HoneycombRank.md",
+      "location": "Proposition 5.2.4(1), p. 131",
+      "role": "Growth comparison under quasi-isometric embeddings supplies the necessary inequality after changing metrics. We also transport coordinate inclusions for sufficiency.",
+      "module": "GGT/Metric/GridRank.lean",
+      "declarations": [
+        "cube_bounds",
+        "lattice_grid",
+        "grid_embeds_diamond_iff"
+      ]
+    },
+    {
+      "article": "Mathematics/HoneycombRank.md",
+      "location": "Example 5.2.8, p. 133",
+      "role": "The lattice rank classification motivates this comparison of the honeycomb with its dual.",
+      "module": "GGT/Crystallography/HoneycombRank.lean",
+      "declarations": [
+        "no_quasiIsometry_to_dual"
+      ]
+    },
+    {
+      "article": "Mathematics/HoneycombRank.md",
+      "location": "Proposition 5.2.4(1), p. 131",
+      "role": "We apply the resulting embedding obstruction to all wall presentations, then take a quasi-inverse for the other direction.",
+      "module": "GGT/Crystallography/HoneycombRank.lean",
+      "declarations": [
+        "no_dual_embedding",
+        "no_quasiIsometry_to_dual"
+      ]
+    },
+    {
+      "article": "Mathematics/StarProduct.md",
+      "location": "Proposition 4.1.10, PDF p. 97",
+      "role": "Quasi-density criterion. The first projection is onto and changes distances by at most two.",
+      "module": "GGT/Examples/StarProduct.lean",
+      "declarations": [
+        "quasiIsometry_fst"
+      ]
+    },
+    {
+      "article": "Mathematics/CoarseProjection.md",
+      "location": "Theorem 2.3.1, p. 47",
+      "role": "The free Cayley tree supplies the setting for the test with tips of branches of increasing length.",
+      "module": "GGT/FreeGroup/CayleyTree.lean",
+      "declarations": [
+        "isTree_mulCayley"
+      ]
+    },
+    {
+      "article": "Mathematics/Accumulation.md",
+      "location": "Theorem 2.3.1, p. 47",
+      "role": "A free Cayley tree with infinitely many generators supplies the counterexample without finite balls.",
+      "module": "GGT/FreeGroup/CayleyTree.lean",
+      "declarations": [
+        "isTree_mulCayley"
+      ]
+    }
+  ]
+}

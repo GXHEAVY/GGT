@@ -1,0 +1,21 @@
+{
+  "authors": [
+    "Topology by Example"
+  ],
+  "title": "Topological characterisations from existing Lean theorems",
+  "year": null,
+  "venue": "Topology by Example, Lean library",
+  "doi": null,
+  "url": "https://topologybyexample.com/lean/Theorems/ExistingCharacterisations.html",
+  "uses": [
+    {
+      "article": "Mathematics/CantorEnds.md",
+      "module": "GGT/Topology/Cantor.lean",
+      "location": "Characterisations.brouwer_cantorSet",
+      "role": "Parallel formalisation for a nonempty compact second countable zero-dimensional T1 space without isolated points. We give an independent proof using total separation.",
+      "declarations": [
+        "CantorCoding.nonempty_homeomorph"
+      ]
+    }
+  ]
+}

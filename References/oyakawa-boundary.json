@@ -1,0 +1,53 @@
+{
+  "authors": [
+    "Koichi Oyakawa"
+  ],
+  "title": "Hyperfiniteness of the boundary action of virtually special groups",
+  "year": 2026,
+  "venue": "Preprint, arXiv:2509.04613v2, 2 June 2026",
+  "doi": null,
+  "url": "https://arxiv.org/pdf/2509.04613v2",
+  "uses": [
+    {
+      "article": "Mathematics/WallClass.md",
+      "location": "Lemma 5.3, pp. 21–22",
+      "role": "Ray map in the hyperbolic setting. Our construction uses sequences in median graphs, including graphs without a thin-triangle bound.",
+      "module": "GGT/Ends/WallClass.lean",
+      "declarations": [
+        "toGromov",
+        "toGromov_eq",
+        "toBallEnd_toGromov"
+      ]
+    },
+    {
+      "article": "Mathematics/WallClass.md",
+      "location": "Lemma 5.4, p. 22",
+      "role": "Surjectivity under hyperbolicity and uniform local finiteness. We use an ultrafilter and finite requests to prove surjectivity for the sequence quotient.",
+      "module": "GGT/Ends/WallLimit.lean",
+      "declarations": [
+        "exists_limit",
+        "toGromov_surjective"
+      ]
+    },
+    {
+      "article": "Mathematics/WallFibre.md",
+      "location": "Definition 2.31, p. 9 and Lemma 5.3, pp. 21–22",
+      "role": "Finite Roller distance characterises a fibre. We use the vertex thin-triangle constant and bound disagreement by a detour through a gate.",
+      "module": "GGT/Ends/WallFibre.lean",
+      "declarations": [
+        "card_le_of_toGromov_eq",
+        "toGromov_eq_iff",
+        "ncard_le_of_toGromov_eq"
+      ]
+    },
+    {
+      "article": "Mathematics/GateClass.md",
+      "location": "Lemma 5.3, pp. 21–22",
+      "role": "The hyperbolic finite-difference criterion. We use it to show survival under projection depends only on the class.",
+      "module": "GGT/Ends/GateClass.lean",
+      "declarations": [
+        "gateRow_notMem_iff_represented"
+      ]
+    }
+  ]
+}

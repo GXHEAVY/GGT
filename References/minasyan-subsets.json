@@ -1,0 +1,64 @@
+{
+  "authors": [
+    "Ashot Minasyan"
+  ],
+  "title": "On Quasiconvex Subsets of Hyperbolic Groups",
+  "year": 2005,
+  "venue": "PhD dissertation, Vanderbilt University",
+  "doi": null,
+  "url": "https://www.personal.soton.ac.uk/am4x07/rs/pdfthesis.pdf",
+  "uses": [
+    {
+      "article": "Mathematics/LimitIntersection.md",
+      "location": "Lemma 9.1, pp. 42–43, after Swenson, Theorem 8",
+      "role": "The thin triangle step motivates a fixed-depth comparison and a test on any geodesic representative.",
+      "module": "GGT/Ends/LimitRay.lean",
+      "declarations": [
+        "near_prefix",
+        "near_at_depth",
+        "represented_iff_near_ray"
+      ]
+    },
+    {
+      "article": "Mathematics/LimitIntersection.md",
+      "location": "Lemma 9.1, pp. 42–43, after Swenson, Theorem 8",
+      "role": "A geometric version with two neighbourhoods, arbitrary quasiconvex subsets and no local finiteness.",
+      "module": "GGT/Ends/LimitIntersection.lean",
+      "declarations": [
+        "represented_neighbourhoods_iff"
+      ]
+    },
+    {
+      "article": "Mathematics/SubgroupLimit.md",
+      "location": "Definition 5.3 and Lemma 9.1, pp. 42–43 for the lemma, after Swenson, Theorem 8",
+      "role": "Intersection of the limit sets of quasiconvex subgroups. We use ambient sequence classes and a fixed bound on displacements.",
+      "module": "GGT/Ends/SubgroupLimit.lean",
+      "declarations": [
+        "near_inf",
+        "represented_inf_iff"
+      ]
+    },
+    {
+      "article": "Mathematics/SubgroupLimit.md",
+      "location": "Definition 3.1 and Lemma 3.9, after Short, Proposition 3",
+      "role": "Intersection of quasiconvex subgroups for the all-geodesics convention. Under thinness we also recover the one-path version.",
+      "module": "GGT/Ends/QuasiconvexInf.lean",
+      "declarations": [
+        "IsIntervalQuasiconvex",
+        "interval",
+        "intervalQuasiconvex_inf",
+        "quasiconvex_inf"
+      ]
+    },
+    {
+      "article": "Mathematics/InfiniteIntersection.md",
+      "location": "Lemmas 5.3(a) and 9.1",
+      "role": "Apply the finiteness and intersection properties to common ambient sequence classes. Finiteness alone is treated for any locally finite connected graph.",
+      "module": "GGT/Ends/InfiniteIntersection.lean",
+      "declarations": [
+        "infinite_iff_represented",
+        "infinite_inf_iff_common"
+      ]
+    }
+  ]
+}

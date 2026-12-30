@@ -1,0 +1,55 @@
+{
+  "authors": [
+    "Hans-Jürgen Bandelt",
+    "Marcel van de Vel"
+  ],
+  "title": "Embedding Topological Median Algebras in Products of Dendrons",
+  "year": 1989,
+  "venue": "Proceedings of the London Mathematical Society (3) 58(3), 439–453",
+  "doi": "10.1112/plms/s3-58.3.439",
+  "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1112/plms/s3-58.3.439",
+  "uses": [
+    {
+      "article": "Mathematics/Simplex.md",
+      "location": "§2.1 and Proposition 2.2, p. 444",
+      "role": "The finite-clique model, distances and median closure. We use distinct endpoints for edges and classify the boundary choices by infinite cliques.",
+      "module": "GGT/Metric/Simplex.lean",
+      "declarations": [
+        "Vertex",
+        "graph",
+        "distance",
+        "walls",
+        "median",
+        "consistent_iff",
+        "boundary_iff",
+        "boundary_empty_of_locallyFinite"
+      ]
+    },
+    {
+      "article": "Mathematics/CliqueChain.md",
+      "location": "§2.1 and Proposition 2.2, p. 444",
+      "role": "Supplies the median graph construction. The growing intervals on the natural numbers and the failure of surjectivity are our example.",
+      "module": "GGT/Examples/CliqueChain.lean",
+      "declarations": [
+        "base",
+        "level",
+        "interval_far",
+        "direction",
+        "empty_boundary",
+        "not_surjective"
+      ]
+    },
+    {
+      "article": "Mathematics/Sublinear.md",
+      "location": "§2.1 and Proposition 2.2, p. 444",
+      "role": "Metric on finite cliques. We use their shared labels to keep a shortest path away from the empty clique.",
+      "module": "GGT/Ends/Overlap.lean",
+      "declarations": [
+        "dist_origin",
+        "inter_subset_of_interval",
+        "overlap_far",
+        "ofOverlap"
+      ]
+    }
+  ]
+}

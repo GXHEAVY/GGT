@@ -1,0 +1,173 @@
+{
+  "authors": [
+    "Carolyn Abbott",
+    "Eduardo Martínez-Pedroza"
+  ],
+  "title": "The quasi-isometry invariance of the coset intersection complex",
+  "year": 2026,
+  "venue": "Algebraic & Geometric Topology 26(2), 659–698",
+  "doi": "10.2140/agt.2026.26.659",
+  "url": "https://arxiv.org/pdf/2404.16628",
+  "uses": [
+    {
+      "article": "Mathematics/CoarseMeet.md",
+      "location": "arXiv:2404.16628v3, §2, pp. 7–8",
+      "role": "Compare finite Hausdorff distance in the definition of a match. We keep the two directed estimates separate.",
+      "module": "GGT/Ends/CoarseContainment.lean",
+      "declarations": [
+        "CoarselyEqual"
+      ]
+    },
+    {
+      "article": "Mathematics/CosetIntersection.md",
+      "location": "arXiv:2404.16628v3, Lemmas 4.4–4.5, p. 15",
+      "role": "Compare left cosets with intersections of their stabilisers. Right translation replaces each coset by its stabiliser up to bounded distance.",
+      "module": "GGT/Ends/CosetIntersection.lean",
+      "declarations": [
+        "coset_coarselyEqual",
+        "coset_coarseIntersection"
+      ]
+    },
+    {
+      "article": "Mathematics/CosetIntersection.md",
+      "location": "arXiv:2404.16628v3, Lemma 4.6, p. 16",
+      "role": "Infinitude comparison for group pairs. We need only a quasi-isometric embedding and the selected finite nonempty family of matches.",
+      "module": "GGT/Ends/IntersectionMap.lean",
+      "declarations": [
+        "coset_intersection_infinite_iff"
+      ]
+    },
+    {
+      "article": "Mathematics/QNormalMap.md",
+      "location": "arXiv:2404.16628v3, Lemma 4.6, p. 16",
+      "role": "Adapt the two-coset comparison to a separate bound for each match.",
+      "module": "GGT/Ends/QNormalMap.lean",
+      "declarations": [
+        "MatchesCosets",
+        "overlap_iff_of_matches"
+      ]
+    },
+    {
+      "article": "Mathematics/QNormalMap.md",
+      "location": "arXiv:2404.16628v3, Theorem 1.4(1), p. 3",
+      "role": "Homotopy equivalence implies preservation of connectivity in the group pair setting. Here chains suffice for q-normality under individual matches.",
+      "module": "GGT/Ends/QNormalMap.lean",
+      "declarations": [
+        "qNormal_iff_of_matches"
+      ]
+    },
+    {
+      "article": "Mathematics/HNNOverlap.md",
+      "location": "arXiv:2404.16628v3, Lemma 4.6, p. 16",
+      "role": "Infinitude of intersections under a pair quasi-isometry. Here the q-normality comparison for matches with individual bounds detects infinite edge groups.",
+      "module": "GGT/BassSerre/HNNOverlap.lean",
+      "declarations": [
+        "infinite_iff_of_base_matches",
+        "oneEnded_iff_of_base_matches"
+      ]
+    },
+    {
+      "article": "Mathematics/CoarseIndex.md",
+      "location": "arXiv:2404.16628v3, Lemma 3.7, p. 11",
+      "role": "Compare finite Hausdorff distance between cosets and commensurability of conjugates. Transport the comparison through separate matches.",
+      "module": "GGT/Ends/CommensuratorMap.lean",
+      "declarations": [
+        "commensurable_iff_of_matches"
+      ]
+    },
+    {
+      "article": "Mathematics/MatchFibres.md",
+      "location": "arXiv:2404.16628v3, Definition 3.8 and Lemma 3.12, pp. 11–12",
+      "role": "Identify each class with a quotient of the commensurator for a single subgroup. Transfer finiteness using the selected partners.",
+      "module": "GGT/Ends/CosetMultiplicity.lean",
+      "declarations": [
+        "commensurableCosetsEquiv",
+        "finite_commensurableCosets_iff",
+        "finiteRelIndex_of_finite_cosetPartners"
+      ]
+    },
+    {
+      "article": "Mathematics/MatchFibres.md",
+      "location": "arXiv:2404.16628v3, Lemma 3.3 and Proposition 3.4, p. 10",
+      "role": "Compare uniform finiteness of fibres with bounds allowed to depend on a single point.",
+      "module": "GGT/Ends/MatchFibres.lean",
+      "declarations": [
+        "target_index_iff_image_bound",
+        "source_index_iff_coset_bound"
+      ]
+    },
+    {
+      "article": "Mathematics/MatchFibres.md",
+      "location": "arXiv:2404.16628v3, Theorem 3.9 and Lemma 3.12, pp. 11–12",
+      "role": "Compare reducibility under quasi-isometries of pairs. We separate the directions and characterise transfer for an embedding and a selected relation.",
+      "module": "GGT/Ends/MatchFibres.lean",
+      "declarations": [
+        "coarselyEqual_cosets_iff",
+        "target_index_iff_finite_partners",
+        "source_index_iff_finite_partners"
+      ]
+    },
+    {
+      "article": "Mathematics/HeightWidth.md",
+      "location": "arXiv:2404.16628v3, Lemma 5.5, p. 22",
+      "role": "Compare the bound on the number of lifts under refinement. We use finite fibres of an equivariant map and count the full preimage for a subgroup inclusion.",
+      "module": "GGT/GroupAction/FiniteLifts.lean",
+      "declarations": [
+        "infinite_fixingSubgroup_image_iff",
+        "ncard_quotientMapOfLE_preimage"
+      ]
+    },
+    {
+      "article": "Mathematics/HeightWidth.md",
+      "location": "arXiv:2404.16628v3, Lemma 5.5, p. 22",
+      "role": "Finiteness under refinement motivates the comparison. Lifting the whole family yields exact scaling for nested subgroups in the same ambient group.",
+      "module": "GGT/GroupAction/HeightWidth.lean",
+      "declarations": [
+        "heightLE_iff_div",
+        "widthLE_iff_div"
+      ]
+    },
+    {
+      "article": "Mathematics/HeightComparison.md",
+      "location": "arXiv:2404.16628v3, Lemma 5.4, p. 22",
+      "role": "Finite height gives finite index in the commensurator for infinite subgroups. Count the cosets in one class to bound that index by height.",
+      "module": "GGT/GroupAction/HeightIndex.lean",
+      "declarations": [
+        "infinite_fixing_of_commensurable",
+        "HeightLE.commensurator_index"
+      ]
+    },
+    {
+      "article": "Mathematics/HeightComparison.md",
+      "location": "arXiv:2404.16628v3, Lemma 4.6, p. 16",
+      "role": "Apply the comparison of finite intersections to matched lifts, using an embedding and individual bounds.",
+      "module": "GGT/Ends/HeightMap.lean",
+      "declarations": [
+        "fixingSubgroup_cosets",
+        "infinite_fixing_commensurator_iff",
+        "exists_commensurator_intersection_equiv"
+      ]
+    },
+    {
+      "article": "Mathematics/HeightComparison.md",
+      "location": "arXiv:2404.16628v3, Proposition 4.9(3), p. 17",
+      "role": "Compare the isomorphism of complexes for reduced pairs with the bijection of commensurator cosets for one subgroup on each side.",
+      "module": "GGT/Ends/HeightMap.lean",
+      "declarations": [
+        "commensurator_coset_eq_iff",
+        "exists_commensurator_coset_equiv"
+      ]
+    },
+    {
+      "article": "Mathematics/HeightComparison.md",
+      "location": "arXiv:2404.16628v3, Lemmas 5.5–5.6, p. 22",
+      "role": "Compare finiteness by passing to refinements. Exact scaling gives equivalent bounds at the respective multiples of the two finite indices.",
+      "module": "GGT/Ends/HeightComparison.lean",
+      "declarations": [
+        "height_width_iff_of_coset_equiv",
+        "height_width_commensurator_iff",
+        "height_width_iff_of_matches"
+      ]
+    }
+  ]
+}

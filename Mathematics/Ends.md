@@ -120,7 +120,9 @@ vertex, obtained by removing the union of the two cuts.
 This gives a unique target end. Composing maps composes these assignments,
 and a map moving every vertex by a bounded distance fixes every end.
 A quasi-isometry has a quasi-inverse, so the induced functions on ends
-are inverse bijections. We make no claim here about a topology on ends.
+are inverse bijections. For the topology of agreement on finite cuts
+they are [homeomorphisms](EndTopology.md), a graph version of
+[Druţu and Kapovich, Proposition 9.18](https://www.math.ucdavis.edu/~kapovich/EPR/ggt.pdf#page=314).
 
 For a finitely generated group the identity between word metrics for
 two finite generating families is a quasi-isometry. Consequently the

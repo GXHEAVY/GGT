@@ -1,0 +1,24 @@
+{
+  "authors": [
+    "Jan Kurkofka",
+    "Max Pitz"
+  ],
+  "title": "A representation theorem for end spaces of infinite graphs",
+  "year": 2026,
+  "venue": "Mathematical Proceedings of the Cambridge Philosophical Society 181, 1021–1047",
+  "doi": "10.1017/S0305004126101996",
+  "url": "https://arxiv.org/pdf/2111.12670",
+  "uses": [
+    {
+      "article": "Mathematics/EndTopology.md",
+      "location": "§2.1, preprint p. 4",
+      "role": "Clopen basis given by one finite cut. We use compatible components directly, with no choice of representative ray.",
+      "module": "GGT/Ends/EndTopology.lean",
+      "declarations": [
+        "endCylinder",
+        "isClopen_endCylinder",
+        "mem_nhds_end_iff"
+      ]
+    }
+  ]
+}

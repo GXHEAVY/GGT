@@ -1,0 +1,79 @@
+{
+  "authors": [
+    "Brian H. Bowditch"
+  ],
+  "title": "Median Algebras",
+  "year": 2024,
+  "venue": "Author's manuscript revised 12 May 2024",
+  "doi": null,
+  "url": "https://bhbowditch.com/papers/median-algebras.pdf",
+  "uses": [
+    {
+      "article": "Mathematics/CubeEnd.md",
+      "location": "Example 11.5, p. 113",
+      "role": "Identifies the boundary of the finite-subset cube with the infinite subsets. We count the positive coordinates requested by a sector and determine the first round that can reach it.",
+      "module": "GGT/Ends/SectorDepth.lean",
+      "declarations": [
+        "infinite_support",
+        "boundaryEquiv",
+        "positives",
+        "depth_iff",
+        "no_uniform_round"
+      ]
+    },
+    {
+      "article": "Mathematics/CubeEnd.md",
+      "location": "Lemma 11.12.2 and preceding paragraph, p. 113",
+      "role": "Uses finite coordinate tests for closure. We ask which sectors meet the median closure of a prescribed subset using finite tests directly.",
+      "module": "GGT/Ends/SectorDepth.lean",
+      "declarations": [
+        "sector_round",
+        "pairWitnesses_iff"
+      ]
+    },
+    {
+      "article": "Mathematics/Undominated.md",
+      "location": "Lemma 11.12.2 and preceding paragraph, p. 113",
+      "role": "Finite wall tests describe neighbourhoods. Our proof excludes a vertex as a possible limit via a cut sparing the vertex.",
+      "module": "GGT/Ends/WallEnd.lean",
+      "declarations": [
+        "separate_component",
+        "exists_adherent_iff",
+        "not_adherent_neighbors",
+        "undominated_iff"
+      ]
+    },
+    {
+      "article": "Mathematics/GateEnd.md",
+      "location": "Example 11.4, p. 113",
+      "role": "Describes product directions and the boundary of the square grid. We distinguish approaching one direction from approaching its end.",
+      "module": "GGT/Examples/GridGateEnd.lean",
+      "declarations": [
+        "north",
+        "eastChoice",
+        "northEast",
+        "north_missed"
+      ]
+    },
+    {
+      "article": "Mathematics/GateEnd.md",
+      "location": "Lemma 11.12.2 and preceding paragraph, p. 113",
+      "role": "Supplies the finite coordinate tests. We characterise the directions approached by a nonempty convex subset using fixed points of the gate projection.",
+      "module": "GGT/Ends/GateEnd.lean",
+      "declarations": [
+        "gateRow_fixed_iff",
+        "exists_fixed_iff"
+      ]
+    },
+    {
+      "article": "Mathematics/FactorGate.md",
+      "location": "Example 11.4, p. 113",
+      "role": "Product decomposition of orientations in discrete median algebras. Our calculation with two sets of labels only needs consistent pairs of choices.",
+      "module": "GGT/Ends/FactorGate.lean",
+      "declarations": [
+        "gateRow_slice",
+        "gateRow_slice_iff"
+      ]
+    }
+  ]
+}

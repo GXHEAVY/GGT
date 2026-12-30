@@ -61,3 +61,5 @@ starting point after $4s$ steps. Increasing $s$ defeats any fixed window
 and quasi-geodesic constant. The [square construction](../GGT/Examples/SquareLoops.lean)
 and [importing examples](../GGTTest/Tree/LocalGeodesic.lean) check this
 obstruction, the tree test and the consequence for finite-order elements.
+The same [axial grid has unique medians](Medians.md#start-with-a-tree-and-a-grid)
+for all vertex triples, so this property also permits arbitrarily long square loops.

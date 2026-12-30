@@ -1,0 +1,64 @@
+{
+  "authors": [
+    "Bernhard Krön",
+    "Rögnvaldur G. Möller"
+  ],
+  "title": "Quasi-isometries between graphs and trees",
+  "year": 2008,
+  "venue": "Journal of Combinatorial Theory, Series B 98(5), 994–1013",
+  "doi": "10.1016/j.jctb.2007.06.008",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0095895607001396/pdf",
+  "uses": [
+    {
+      "article": "Mathematics/CliqueSpeed.md",
+      "location": "Definition 3.8, p. 1002",
+      "role": "The comparison between path and ambient distances for simple rays. Our interval sequence permits jumps of length three and reaches a ball direction without a geodesic from the root.",
+      "module": "GGT/Examples/CliqueSpeed.lean",
+      "declarations": [
+        "radius",
+        "jump",
+        "bounds",
+        "embedding",
+        "reaches"
+      ]
+    },
+    {
+      "article": "Mathematics/Sublinear.md",
+      "location": "Definition 3.8, p. 1002 and Example 3.12, pp. 1005–1006",
+      "role": "A sublinear strip excludes simple quasi-geodesic rays. Our median example uses cliques on two consecutive layers.",
+      "module": "GGT/Examples/SlowChain.lean",
+      "declarations": [
+        "base",
+        "layer",
+        "level",
+        "overlap",
+        "direction",
+        "height_step",
+        "size_bound"
+      ]
+    },
+    {
+      "article": "Mathematics/Sublinear.md",
+      "location": "Example 3.12, pp. 1005–1006",
+      "role": "We obtain sublinear progress by bounding changes in height on fixed blocks. This excludes arbitrary quasi-isometric embeddings of the natural numbers.",
+      "module": "GGT/Examples/Sublinear.lean",
+      "declarations": [
+        "height_of_close",
+        "block_dist",
+        "block_bound",
+        "sublinear",
+        "no_embedding"
+      ]
+    },
+    {
+      "article": "Mathematics/Shortcuts.md",
+      "location": "Definition 3.8, p. 1002",
+      "role": "A lower distance bound on a simple ray. We work with arbitrary quasi-isometric embeddings and require eventual membership in each chosen component.",
+      "module": "GGT/Ends/QuasiVisible.lean",
+      "declarations": [
+        "QuasiVisible",
+        "quasiVisible_iff"
+      ]
+    }
+  ]
+}

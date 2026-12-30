@@ -1,0 +1,42 @@
+{
+  "authors": [
+    "Gian Michele Graf",
+    "Marcello Porta"
+  ],
+  "title": "Bulk-Edge Correspondence for Two-Dimensional Topological Insulators",
+  "year": 2013,
+  "venue": "Communications in Mathematical Physics 324(3), 851–895",
+  "doi": "10.1007/s00220-013-1819-6",
+  "url": "https://arxiv.org/pdf/1207.5989",
+  "uses": [
+    {
+      "article": "Mathematics/HoneycombDual.md",
+      "location": "Preprint, §3.1, Figure 2 and equation (7), p. 6",
+      "role": "Gives the unweighted adjacency data used here. We compare the periodic moves and translations with the integer grid.",
+      "module": "GGT/Crystallography/HoneycombDual.lean",
+      "declarations": [
+        "coords_translate",
+        "step_iff"
+      ]
+    },
+    {
+      "article": "Mathematics/HoneycombShell.md",
+      "module": "GGT/Crystallography/HoneycombShell.lean",
+      "location": "Preprint, §3.1, Figure 2 and equation (7), p. 6",
+      "role": "Use only the three unweighted neighbours in the periodic cell model. Test the shell count from both types of site.",
+      "declarations": [
+        "shell_card"
+      ]
+    },
+    {
+      "article": "Mathematics/HoneycombFaces.md",
+      "module": "GGT/Crystallography/HoneycombFaces.lean",
+      "location": "arXiv:1207.5989, §3.1, Figure 2 and equation (7), p. 6",
+      "role": "Cell coordinates for the net. We colour the two types of site by shifted parities.",
+      "declarations": [
+        "shade",
+        "twoColoring"
+      ]
+    }
+  ]
+}

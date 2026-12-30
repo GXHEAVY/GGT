@@ -1,0 +1,24 @@
+{
+  "authors": [
+    "Maya Stein",
+    "José Zamora"
+  ],
+  "title": "Forcing large complete (topological) minors in infinite graphs",
+  "year": 2013,
+  "venue": "SIAM Journal on Discrete Mathematics 27(2), 697–707",
+  "doi": "10.1137/100819722",
+  "url": "https://repositorio.uchile.cl/bitstream/handle/2250/126282/FORCING%20LARGE.pdf?sequence=1",
+  "uses": [
+    {
+      "article": "Mathematics/Undominated.md",
+      "location": "Lemma 7, p. 702",
+      "role": "Connects the usual domination condition to finite separators. We take the separator condition as definition and prove the neighbour test, without formalising the equivalence to fans.",
+      "module": "GGT/Ends/Domination.lean",
+      "declarations": [
+        "DominatesEnd",
+        "dominatesEnd_iff",
+        "not_dominatesEnd"
+      ]
+    }
+  ]
+}

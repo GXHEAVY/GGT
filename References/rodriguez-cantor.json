@@ -1,0 +1,21 @@
+{
+  "authors": [
+    "Saúl Rodríguez Martín"
+  ],
+  "title": "What are Cantor Spaces?",
+  "year": 2023,
+  "venue": "What is...? Seminar, Ohio State University, 20 June",
+  "doi": null,
+  "url": "https://math.osu.edu/sites/default/files/2023-06/what_is_a_cantor_space_0.pdf",
+  "uses": [
+    {
+      "article": "Mathematics/CantorEnds.md",
+      "module": "GGT/Topology/Cantor.lean",
+      "location": "Slides 4–5, Brouwer’s theorem and construction",
+      "role": "Refine by successive clopen tests, keeping both answers possible. We enumerate all clopens and code points by the answers.",
+      "declarations": [
+        "CantorCoding.nonempty_homeomorph"
+      ]
+    }
+  ]
+}

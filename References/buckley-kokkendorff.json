@@ -1,0 +1,42 @@
+{
+  "authors": [
+    "Stephen M. Buckley",
+    "Simon L. Kokkendorff"
+  ],
+  "title": "Comparing the Floyd and ideal boundaries of a metric space",
+  "year": 2009,
+  "venue": "Transactions of the American Mathematical Society 361(2), 715–734. Locations in the Maynooth manuscript",
+  "doi": "10.1090/S0002-9947-08-04580-7",
+  "url": "https://mural.maynoothuniversity.ie/id/eprint/1571/1/SBFloyd.pdf",
+  "uses": [
+    {
+      "article": "Mathematics/ProductBoundary.md",
+      "location": "§1.5, pp. 4–5",
+      "role": "Mixed products may fail transitivity in the Euclidean plane. Our grid example uses graph distance and a diagonal sequence.",
+      "module": "GGT/Ends/ProductBoundary.lean",
+      "declarations": [
+        "GromovBoundary",
+        "sound"
+      ]
+    },
+    {
+      "article": "Mathematics/ProductBoundary.md",
+      "location": "Theorem 2.2(b), p. 8 and proof on pp. 13–14",
+      "role": "Surjectivity from ideal to Gromov boundary for proper unbounded geodesic spaces. Here a cofinal reindexing gives ray representatives using modularity and finite intervals.",
+      "module": "GGT/Ends/ProductBoundary.lean",
+      "declarations": [
+        "exists_ray"
+      ]
+    },
+    {
+      "article": "Mathematics/ProperRay.md",
+      "location": "Proofs of Theorems 2.1(b) and 2.2(b), pp. 12–14",
+      "role": "Gromov subsequences and geodesic rays by compactness without a hyperbolicity assumption. Here an ultrafilter chooses vertices in finite balls.",
+      "module": "GGT/Ends/ProperRay.lean",
+      "declarations": [
+        "subsequence_ray",
+        "exists_ray_of_locallyFinite"
+      ]
+    }
+  ]
+}

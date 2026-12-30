@@ -1,0 +1,73 @@
+{
+  "authors": [
+    "Carl Bürger",
+    "Jan Kurkofka"
+  ],
+  "title": "Duality theorems for stars and combs III: Undominated combs",
+  "year": 2022,
+  "venue": "Journal of Graph Theory 100(1), 127–139. Locations refer to arXiv:2004.00592v2",
+  "doi": "10.1002/jgt.22781",
+  "url": "https://arxiv.org/pdf/2004.00592",
+  "uses": [
+    {
+      "article": "Mathematics/Contraction.md",
+      "location": "Preprint v2, p. 8 before Lemma 2.11, and Lemma 3.5, p. 12",
+      "role": "Definition of contraction with fixed branch sets and the direction bijection. We prove it using a representative from each fibre and compatible components.",
+      "module": "GGT/Ends/Contraction.lean",
+      "declarations": [
+        "IsFiniteContraction",
+        "exists_forward",
+        "exists_backward",
+        "maps_section",
+        "ends_equiv"
+      ]
+    },
+    {
+      "article": "Mathematics/Contraction.md",
+      "location": "Preprint v2, Lemma 3.6 and proof, pp. 12–13",
+      "role": "Preservation of approach by a vertex set and of domination. We use a finite union of neighbourhoods to find a single dominating vertex in a fibre.",
+      "module": "GGT/Ends/Contraction.lean",
+      "declarations": [
+        "adherent_iff",
+        "dominatesEnd_iff_exists",
+        "dominated_iff"
+      ]
+    },
+    {
+      "article": "Mathematics/Contraction.md",
+      "location": "Preprint v2, proof of Lemma 3.6, pp. 12–13",
+      "role": "Supplies the component conditions. We compare domination with approach by neighbours and prove a finite union test.",
+      "module": "GGT/Ends/Domination.lean",
+      "declarations": [
+        "DominatesEnd",
+        "ApproachesEnd",
+        "dominatesEnd_iff",
+        "approachesEnd_iUnion_iff"
+      ]
+    },
+    {
+      "article": "Mathematics/Undominated.md",
+      "location": "Preprint v2, proof of Lemma 3.6, pp. 12–13",
+      "role": "Gives the component tests for domination and approach. We show that domination is exactly the obstruction to lifting approach for every vertex set over an individual end.",
+      "module": "GGT/Ends/WallEnd.lean",
+      "declarations": [
+        "Adherent",
+        "Adherent.meets",
+        "exists_adherent_iff_of_undominated",
+        "undominated_iff"
+      ]
+    },
+    {
+      "article": "Mathematics/GateFibres.md",
+      "location": "Preprint v2, Lemma 3.5, p. 12",
+      "role": "Direction bijection for finite branch sets. We apply it to a gate retraction and prove the converse criterion for connected locally finite graphs.",
+      "module": "GGT/Ends/GateFibres.lean",
+      "declarations": [
+        "finite_contraction",
+        "mapsEnd_of_finite",
+        "mapsEnd_iff",
+        "Connected.finite_fibres_of_mapsEnd"
+      ]
+    }
+  ]
+}
